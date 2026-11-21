@@ -1,0 +1,148 @@
+{
+ "titolo_lezione": "Grundlagen: Das ist dein Gehirn",
+ "sottotitolo": "Wie der Geist das sein kann, was das Gehirn tut: von Descartes' Dualismus zu den Neuronen, den Teilen des Gehirns und dem schwierigen Problem des Bewusstseins.",
+ "orientamento": {
+  "obiettivi": [
+   "Erklären, was Dualismus ist und mit welchen zwei Argumenten Descartes ihn begründete.",
+   "Die drei Gründe nennen, warum die Wissenschaft heute sagt: Der Geist ist das, was das Gehirn tut.",
+   "Beschreiben, wie ein Neuron funktioniert und wie Neuronen über Neurotransmitter kommunizieren.",
+   "Die wichtigsten Teile des Gehirns benennen und erklären, was die Untersuchung von Hirnschäden über sie verrät.",
+   "Das schwierige Problem des Bewusstseins und die Spannung zwischen Wissenschaft und freiem Willen diskutieren."
+  ],
+  "concetto_fondamentale": "Alles, was wir Geist nennen, von Erinnerungen und Entscheidungen bis zu Liebe und Moral, ist die Tätigkeit eines physischen Gehirns: rund hundert Milliarden Nervenzellen, die chemische Signale austauschen. Das ist Francis Cricks „erstaunliche Hypothese“.",
+  "nota_extra": "Dies ist eine Beispiellektion, die auf einer echten Vorlesung beruht: Paul Bloom, Einführung in die Psychologie (PSYC 110), Open Yale Courses, Lizenz CC BY-NC-SA 3.0. Dieselbe Lektion erscheint in allen Kursen dieser Demo.",
+  "domande_autovalutazione": [
+   "Was ist Cricks erstaunliche Hypothese, in einem Satz?",
+   "Warum glaubte Descartes, dass eine Maschine Sprache nie so verwenden könnte wie Menschen?",
+   "Welche Gewohnheiten der Sprache und des Erzählens zeigen, dass der gesunde Menschenverstand dualistisch ist?",
+   "Was ist ein Existenzbeweis, und warum schwächt er Descartes' Position?",
+   "Was geschieht an einer Synapse, und was unterscheidet einen Agonisten von einem Antagonisten?",
+   "Warum entspricht die Größe eines Körperteils auf der motorischen Karte nicht seiner wirklichen Größe?",
+   "Was ist das schwierige Problem des Bewusstseins?"
+  ]
+ },
+ "punti_chiave": [
+  {"id": "dualismo", "titolo_breve": "1. Dualismus", "sottotitolo": "Der gesunde Menschenverstand sagt, wir seien Seelen, die in Körpern wohnen.", "titolo_esteso": "1. Dualismus und Descartes",
+   "testo_modale": "<p><strong>Dualismus</strong> ist die Auffassung, dass ein Mensch aus zwei getrennten Dingen besteht: einem physischen Körper und einem immateriellen Geist oder einer Seele. Er zieht sich durch fast alle Religionen und durch die Philosophie seit Platon.</p><p>Sein bekanntester Verteidiger, <strong>René Descartes</strong>, brachte zwei Argumente:</p><ul><li><strong>Verhalten:</strong> Maschinen reagieren nur, wie die wassergetriebenen Statuen in den königlichen Gärten, während Menschen frei und schöpferisch handeln, etwa im Gebrauch der Sprache.</li><li><strong>Zweifel:</strong> Er konnte bezweifeln, einen Körper zu haben, aber nicht, dass er dachte. Also muss das denkende Ich etwas anderes sein als der Körper.</li></ul>"},
+  {"id": "consenso", "titolo_breve": "2. Der Geist ist, was das Gehirn tut", "sottotitolo": "Drei Gründe, warum die Wissenschaft den Dualismus ablehnt.", "titolo_esteso": "2. Der wissenschaftliche Konsens gegen den Dualismus",
+   "testo_modale": "<p>Heute sind sich Psychologie und Neurowissenschaft einig: <strong>Der Geist ist das, was das Gehirn tut</strong>, so wie Rechnen das ist, was ein Computer tut. Drei Gründe:</p><ul><li><strong>Dualismus erklärt nichts:</strong> Wer sagt, Lernen oder psychische Krankheit geschähen in einem nicht physischen Bereich, beendet die Forschung, und niemand kann sagen, wie eine Seele mit dem Körper verbunden wäre.</li><li><strong>Existenzbeweis:</strong> Maschinen spielen heute Schach und verarbeiten Symbole, also können physische Dinge offenbar Intelligentes leisten.</li><li><strong>Belege aus dem Gehirn:</strong> Verletzungen, Krankheiten und Substanzen verändern den Geist, und Hirnbilder zeigen für verschiedene geistige Aufgaben verschiedene aktive Bereiche.</li></ul>"},
+  {"id": "neurone", "titolo_breve": "3. Das Neuron", "sottotitolo": "Der Grundbaustein des Denkens.", "titolo_esteso": "3. Neuronen, Synapsen und Neurotransmitter",
+   "testo_modale": "<p>Ein <strong>Neuron</strong> sammelt Signale über seine <strong>Dendriten</strong>, addiert sie im <strong>Zellkörper</strong> und feuert ab einer Schwelle entlang seines <strong>Axons</strong>, das von einer isolierenden <strong>Myelinscheide</strong> umhüllt ist.</p><ul><li>Das Feuern folgt dem <strong>Alles-oder-nichts-Prinzip</strong>; die Stärke wird über die Zahl der feuernden Neuronen und die Häufigkeit kodiert.</li><li>Neuronen berühren sich nicht: Sie geben <strong>Neurotransmitter</strong> über einen winzigen Spalt weiter, die <strong>Synapse</strong>.</li><li><strong>Agonisten</strong> verstärken einen Neurotransmitter, <strong>Antagonisten</strong> blockieren ihn. So wirken viele Medikamente und Drogen auf den Geist.</li></ul>"},
+  {"id": "parti", "titolo_breve": "4. Die Teile des Gehirns", "sottotitolo": "Vom verlängerten Mark zur Großhirnrinde, und was Hirnschäden lehren.", "titolo_esteso": "4. Die Teile des Gehirns und die zwei Hemisphären",
+   "testo_modale": "<p>Tiefe <strong>subkortikale Strukturen</strong> halten uns am Leben: das verlängerte Mark (Herzschlag und Atmung), das Kleinhirn (Gleichgewicht und Koordination), der Hypothalamus (Hunger, Durst, Schlaf). Die gefaltete <strong>Großhirnrinde</strong>, etwa 80 % des menschlichen Gehirns, gliedert sich in Frontal-, Parietal-, Okzipital- und Temporallappen.</p><ul><li>Motorischer und sensorischer Kortex enthalten <strong>Karten des Körpers</strong>.</li><li>Schäden zeigen Funktionen: <strong>Apraxie</strong>, <strong>Agnosie</strong>, <strong>Aphasie</strong>.</li><li>Die beiden <strong>Hemisphären</strong> arbeiten über Kreuz und sind durch den <strong>Balken</strong> verbunden.</li></ul>"}
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {"titolo": "1. Die erstaunliche Hypothese und der Dualismus",
+   "testo": "Die Vorlesung beginnt mit einer Idee, die der Biologe und Nobelpreisträger Francis Crick die erstaunliche Hypothese nannte: Unsere Freuden und Sorgen, Erinnerungen und Ziele, unser Gefühl von Identität und unser freier Wille sind nichts anderes als das Verhalten einer riesigen Ansammlung von Nervenzellen und der Moleküle um sie herum. Die meisten Menschen können das kaum glauben, denn die meisten Menschen sind Dualisten. Dualismus ist die Lehre, dass ein Mensch aus zwei getrennten Dingen besteht, einem materiellen Körper und einem immateriellen Geist oder einer Seele. Er findet sich in fast allen Religionen und in der Philosophie seit Platon, und sein klarster Verteidiger war René Descartes. Descartes nahm an, dass Tiere Maschinen sind, die er Tiermaschinen nannte, behauptete aber, dass Menschen anders sind. Sein erstes Argument kam aus dem Verhalten. In den königlichen Gärten Frankreichs setzten sich wassergetriebene Statuen in Bewegung, wenn Besucher auf verborgene Platten traten, und unsere Reflexe funktionieren ähnlich. Doch Menschen sind nicht auf Reflexe beschränkt: Sie handeln koordiniert, schöpferisch und spontan, vor allem im Gebrauch der Sprache, und keine Maschine könnte das. Sein zweites Argument kam aus der Methode des Zweifels. Descartes stellte fest, dass er an fast allem zweifeln konnte, sogar daran, einen Körper zu haben, denn ein böser Dämon könnte ihn täuschen, dieselbe Sorge, auf der der Film Matrix beruht. Das Einzige, woran er nicht zweifeln konnte, war, dass er dachte. Daraus schloss er, dass das denkende Ich eine vom Körper völlig verschiedene Substanz ist.",
+   "check_points": [
+    {"domanda": "Was besagt Cricks erstaunliche Hypothese?", "risposta": "Dass alles, was wir für uns selbst halten, einschließlich Identität und freiem Willen, das Verhalten einer riesigen Ansammlung von Nervenzellen und ihrer Moleküle ist."},
+    {"domanda": "Was ist Dualismus?", "risposta": "Die Lehre, dass ein Mensch aus zwei getrennten Dingen besteht: einem materiellen Körper und einem immateriellen Geist oder einer Seele."},
+    {"domanda": "Was folgerte Descartes aus der Methode des Zweifels?", "risposta": "Dass er bezweifeln konnte, einen Körper zu haben, aber nicht, dass er dachte; also muss das denkende Ich vom Körper verschieden sein."}
+   ]},
+  {"titolo": "2. Warum der Dualismus selbstverständlich wirkt",
+   "testo": "Dualismus ist nicht nur eine philosophische Position: Er steckt in unserer Art zu sprechen und in den Geschichten, die wir erzählen. Wir sagen mein Arm und mein Auto, aber auch mein Körper und mein Gehirn, als wären wir die Besitzer unseres Gehirns und nicht das Gehirn selbst. Unsere Intuitionen über persönliche Identität weisen in dieselbe Richtung. Mühelos folgen wir Filmen, in denen eine Jugendliche im Körper einer Erwachsenen aufwacht oder jemand stirbt und als Kind wiedergeboren wird, und niemand verlässt das Kino verwirrt. Kafkas Erzählung beginnt damit, dass Gregor Samsa als riesiges Insekt erwacht, und lange davor erzählte Homer, wie eine Zauberin die Gefährten des Odysseus in Schweinekörper sperrte, während ihr Geist unverändert blieb. All das können wir uns nur vorstellen, weil wir uns als getrennt von dem Körper denken, in dem wir leben. Wir akzeptieren auch, dass sich mehrere Personen einen Körper teilen könnten, wie in Komödien, in einer verbreiteten Deutung der multiplen Persönlichkeitsstörung und in der Vorstellung von Besessenheit, die hinter Exorzismen steht. Schließlich glauben in fast allen Kulturen die meisten Menschen, dass ein Mensch die Zerstörung seines Körpers überleben kann, im Himmel, in einem anderen Körper oder in einer Geisterwelt. In einer Umfrage in Chicago sagten die meisten Christen, die meisten jüdischen Befragten und sogar die meisten Menschen ohne Religion, dass sie nach dem Tod in den Himmel kommen würden.",
+   "check_points": [
+    {"domanda": "Wie verrät die Alltagssprache den Dualismus?", "risposta": "Wir sagen mein Körper und mein Gehirn, als würden wir sie besitzen, statt sie zu sein."},
+    {"domanda": "Warum ergeben Geschichten über Körpertausch oder Verwandlung für uns Sinn?", "risposta": "Weil wir uns die Person getrennt vom Körper vorstellen, sodass dieselbe Person in einem anderen Körper landen kann."},
+    {"domanda": "Was zeigte die Umfrage in Chicago?", "risposta": "Dass die meisten Menschen, auch viele ohne Religion, glaubten, in den Himmel zu kommen, also den Tod des Körpers zu überleben."}
+   ]},
+  {"titolo": "3. Der Geist ist, was das Gehirn tut",
+   "testo": "Der heutige wissenschaftliche Konsens lautet, dass der Dualismus falsch ist: Es gibt kein Du, das von deinem Gehirn getrennt wäre. Wie Neurowissenschaftler sagen: Der Geist ist das, was das Gehirn tut, so wie Rechnen das ist, was ein Computer tut. Dafür gibt es drei Gründe. Erstens hatte der Dualismus schon immer Probleme. Er erklärt nichts, denn wer sagt, Spracherwerb oder psychische Krankheit geschähen in einem nicht physischen Bereich, beendet einfach die Forschung, und Dualisten wie Descartes konnten nie sagen, wie eine immaterielle Seele mit einem physischen Körper verbunden ist, obwohl ein gestoßener Zeh schmerzt und Alkohol das Denken verändert. Zweitens haben wir heute einen Existenzbeweis. Descartes glaubte, kein physisches Objekt könne Schach spielen, doch heutige Maschinen spielen Schach, verarbeiten Symbole und erkennen Dinge: Physische Dinge können offensichtlich intelligente Arbeit leisten, und es wird möglich, dass auch wir solche Dinge sind. Drittens gibt es starke Belege dafür, dass das Gehirn am geistigen Leben beteiligt ist. Ein Schlag auf den Kopf, Syphilis, Koffein oder Alkohol verändern den Geist. Bildgebende Verfahren wie CT, PET und funktionelle MRT zeigen verschiedene aktive Bereiche, wenn wir Wörter sehen, hören, lesen oder bilden, und können sogar erkennen, ob jemand an Musik denkt oder ein moralisches Dilemma löst. Dennoch wirkt das Gehirn selbst unscheinbar, grau und weich wie ein alter Hackbraten, sobald es aus dem Schädel genommen ist, und deshalb ist es das Ziel der Neurowissenschaft zu erklären, wie so etwas Denken hervorbringt.",
+   "check_points": [
+    {"domanda": "Was bedeutet der Satz Der Geist ist, was das Gehirn tut?", "risposta": "Dass geistiges Leben die Tätigkeit des Gehirns ist, so wie Rechnen die Tätigkeit eines Computers ist."},
+    {"domanda": "Was ist der Existenzbeweis gegen Descartes?", "risposta": "Maschinen, die Schach spielen und Symbole verarbeiten, zeigen, dass physische Dinge intelligente Arbeit leisten können; also können auch Menschen physische Dinge sein."},
+    {"domanda": "Welche Verfahren zeigen das Gehirn bei geistigen Aufgaben?", "risposta": "Bildgebende Verfahren wie CT, PET und funktionelle MRT."}
+   ]},
+  {"titolo": "4. Neuronen, Synapsen und Neurotransmitter",
+   "testo": "Die Grundeinheit des Gehirns ist das Neuron. Seine Dendriten empfangen Signale von anderen Neuronen; manche Signale sind erregend und machen ein Feuern wahrscheinlicher, andere sind hemmend und machen es unwahrscheinlicher. Der Zellkörper addiert sie, und ab einer Schwelle feuert das Neuron entlang seines Axons, das sehr lang sein kann und von einer Myelinscheide umhüllt ist, die das Signal beschleunigt. Die Vorlesung nennt etwa tausend Milliarden Neuronen, jedes mit Tausenden anderen verbunden; heutige Schätzungen liegen eher bei hundert Milliarden, was immer noch eine außerordentlich komplexe Maschine ergibt. Sensorische Neuronen bringen Informationen aus der Welt herein, motorische Neuronen sagen den Muskeln, was sie tun sollen, und Interneuronen verbinden beide und leisten das Denken. Das Feuern folgt dem Alles-oder-nichts-Prinzip, wie ein Schuss, deshalb wird die Stärke über die Zahl der feuernden Neuronen und die Häufigkeit kodiert. Neuronen berühren sich nicht: Zwischen dem Axon des einen und dem Dendriten des nächsten liegt ein winziger Spalt, die Synapse, den chemische Stoffe namens Neurotransmitter überqueren. Hier wirken viele Medikamente und Drogen. Agonisten verstärken die Wirkung eines Neurotransmitters, Antagonisten schwächen sie ab. Curare blockiert die motorischen Neuronen und lähmt; Alkohol hemmt zuerst die Hemmungen des Gehirns; Amphetamine erhöhen das Noradrenalin; Prozac macht Serotonin besser verfügbar; L-DOPA erhöht das Dopamin bei der Parkinson-Krankheit. Weil das Gehirn aus langsamem Gewebe besteht, aber Schäden verkraftet und schnell arbeitet, kann es nicht wie ein Heimcomputer verdrahtet sein: Es beruht auf massiv paralleler Verarbeitung, der Idee hinter künstlichen neuronalen Netzen.",
+   "check_points": [
+    {"domanda": "Was sind die drei Hauptteile eines Neurons?", "risposta": "Die Dendriten, die Signale empfangen; der Zellkörper, der sie addiert; und das Axon, entlang dessen das Neuron feuert."},
+    {"domanda": "Was unterscheidet einen Agonisten von einem Antagonisten?", "risposta": "Ein Agonist verstärkt die Wirkung eines Neurotransmitters; ein Antagonist schwächt oder blockiert sie."},
+    {"domanda": "Warum kann das Gehirn nicht wie ein Personal Computer verdrahtet sein?", "risposta": "Sein Gewebe ist langsam, und doch ist es schnell und robust gegen Schäden, was nur mit massiv paralleler Verarbeitung möglich ist."}
+   ]},
+  {"titolo": "5. Die Teile des Gehirns und das schwierige Problem",
+   "testo": "Manche Handlungen brauchen gar kein Gehirn, etwa das Saugen eines Neugeborenen oder das Zurückziehen eines Arms bei Schmerz. Tiefe subkortikale Strukturen halten uns am Leben: Das verlängerte Mark steuert Herzschlag und Atmung, das Kleinhirn mit rund dreißig Milliarden Neuronen steuert Gleichgewicht und Koordination, und der Hypothalamus regelt Hunger, Durst und teilweise den Schlaf. Die meiste interessante Arbeit geschieht in der Großhirnrinde, der gefalteten äußeren Schicht, die ausgebreitet etwa sechzig mal sechzig Zentimeter bedecken würde und rund 80 Prozent des menschlichen Gehirns ausmacht. Sie gliedert sich in Frontal-, Parietal-, Okzipital- und Temporallappen. Wilder Penfield zeigte, dass motorischer und sensorischer Kortex Karten des Körpers enthalten. Diese Karten sind topografisch, benachbarte Körperteile liegen also nebeneinander, und jeder Teil nimmt so viel Platz ein, wie fein wir ihn steuern oder spüren; deshalb sind Zunge und Gesicht groß. Hirnschäden zeigen weitere Funktionen: Apraxie zerstört koordinierte Bewegungen, Agnosie nimmt das Erkennen von Gegenständen oder Gesichtern, Aphasie trifft die Sprache, wie bei Paul Brocas Patient, der nur noch tan sagen konnte. Die beiden Hemisphären unterscheiden sich: Sprache sitzt meist links, jede Seite steuert die gegenüberliegende Körperhälfte, und der Balken verbindet sie. Die Vorlesung endet mit Bescheidenheit. Den Geist wie einen Computer zu behandeln erklärt viel, aber nicht das schwierige Problem des Bewusstseins, also wie Gewebe Empfinden hervorbringt. Und eine mechanistische Sicht des Geistes verträgt sich schwer mit freiem Willen und Verantwortung: Wir können die Wissenschaft ablehnen, diese Werte ablehnen oder versuchen, beides zu versöhnen.",
+   "check_points": [
+    {"domanda": "Was tun das verlängerte Mark, das Kleinhirn und der Hypothalamus?", "risposta": "Das verlängerte Mark steuert Herzschlag und Atmung, das Kleinhirn Gleichgewicht und Koordination, der Hypothalamus Hunger, Durst und teilweise den Schlaf."},
+    {"domanda": "Warum sind Zunge und Gesicht auf den Körperkarten des Kortex so groß?", "risposta": "Weil der Platz auf der Karte davon abhängt, wie fein wir einen Körperteil steuern oder spüren, nicht von seiner wirklichen Größe."},
+    {"domanda": "Was ist das schwierige Problem des Bewusstseins?", "risposta": "Zu erklären, wie das physische Gewebe des Gehirns subjektives Erleben und Empfinden hervorbringt."}
+   ]}
+ ],
+ "flashcards": [
+  {"front": "Was ist Francis Cricks erstaunliche Hypothese?", "back": "Dass unsere Freuden, Sorgen, Erinnerungen, Identität und unser freier Wille nichts anderes sind als das Verhalten einer riesigen Ansammlung von Nervenzellen und ihrer Moleküle."},
+  {"front": "Was ist Dualismus?", "back": "Die Auffassung, dass ein Mensch aus zwei getrennten Dingen besteht: einem materiellen Körper und einem immateriellen Geist oder einer Seele."},
+  {"front": "Was waren Descartes' zwei Argumente für den Dualismus?", "back": "Verhalten: Menschen handeln schöpferisch, etwa mit Sprache, während Maschinen nur reagieren. Zweifel: Er konnte an seinem Körper zweifeln, aber nicht daran, dass er dachte."},
+  {"front": "Was bedeutet Der Geist ist, was das Gehirn tut?", "back": "Geistiges Leben ist die Tätigkeit des Gehirns, so wie Rechnen die Tätigkeit eines Computers ist."},
+  {"front": "Was ist in dieser Vorlesung ein Existenzbeweis?", "back": "Maschinen, die Schach spielen und Symbole verarbeiten, beweisen, dass physische Dinge intelligente Arbeit leisten können."},
+  {"front": "Was geschieht an einer Synapse?", "back": "Das Axon eines Neurons schüttet Neurotransmitter über einen winzigen Spalt zu den Dendriten des nächsten aus."},
+  {"front": "Wie wird Stärke kodiert, wenn das Feuern alles oder nichts ist?", "back": "Über die Zahl der feuernden Neuronen und über die Häufigkeit, mit der sie feuern."},
+  {"front": "Agonist oder Antagonist: Was ist der Unterschied?", "back": "Ein Agonist verstärkt die Wirkung eines Neurotransmitters; ein Antagonist schwächt oder blockiert sie."},
+  {"front": "Was sind Apraxie, Agnosie und Aphasie?", "back": "Apraxie: Verlust koordinierter Bewegung. Agnosie: Verlust des Erkennens von Gegenständen oder Gesichtern. Aphasie: eine Sprachstörung."},
+  {"front": "Was ist das schwierige Problem des Bewusstseins?", "back": "Zu erklären, wie physisches Gewebe subjektives Erleben hervorbringt."}
+ ],
+ "il_super_quiz": [
+  {"domanda": "Was unterscheidet laut Descartes Menschen von Maschinen?", "opzioni": [
+   {"testo": "Menschen haben einen Körper aus Fleisch, Maschinen nicht.", "corretta": false},
+   {"testo": "Menschen handeln schöpferisch und spontan, zum Beispiel im Gebrauch der Sprache.", "corretta": true},
+   {"testo": "Menschen reagieren schneller als jede Maschine.", "corretta": false}],
+   "spiegazione": "Descartes akzeptierte, dass der Körper wie eine Maschine funktioniert. Was Maschinen fehlt, war für ihn freies, schöpferisches Handeln, etwa die Wahl dessen, was man sagt."},
+  {"domanda": "Woran konnte Descartes als Einziges nicht zweifeln?", "opzioni": [
+   {"testo": "Dass er einen Körper hatte.", "corretta": false},
+   {"testo": "Dass Gott existiert.", "corretta": false},
+   {"testo": "Dass er dachte.", "corretta": true}],
+   "spiegazione": "Zu bezweifeln, dass man denkt, ist selbst schon ein Gedanke und widerlegt sich daher selbst. Descartes nutzte das, um den denkenden Geist vom Körper zu trennen."},
+  {"domanda": "Ein Freund sagt: Ich besitze mein Gehirn wie mein Auto. Welche Idee verrät diese Redeweise?", "opzioni": [
+   {"testo": "Den Dualismus.", "corretta": true},
+   {"testo": "Die Parallelverarbeitung.", "corretta": false},
+   {"testo": "Die Lateralisierung.", "corretta": false}],
+   "spiegazione": "Vom eigenen Gehirn wie von einem Besitz zu sprechen, behandelt das Ich als etwas vom Gehirn Getrenntes: die dualistische Intuition."},
+  {"domanda": "Warum schwächt ein Schach spielender Computer Descartes' Position?", "opzioni": [
+   {"testo": "Er zeigt, dass Computer eine Seele haben.", "corretta": false},
+   {"testo": "Er ist ein Existenzbeweis dafür, dass physische Dinge intelligente Arbeit leisten können.", "corretta": true},
+   {"testo": "Er zeigt, dass Schach keine Intelligenz erfordert.", "corretta": false}],
+   "spiegazione": "Descartes glaubte, kein physisches Objekt könne Schach spielen. Maschinen, die es können, zeigen, dass physische Systeme intelligent sein können; also könnten auch Menschen physisch sein."},
+  {"domanda": "Welcher Teil des Neurons empfängt Signale von anderen Neuronen?", "opzioni": [
+   {"testo": "Das Axon.", "corretta": false},
+   {"testo": "Die Myelinscheide.", "corretta": false},
+   {"testo": "Die Dendriten.", "corretta": true}],
+   "spiegazione": "Dendriten empfangen Signale; der Zellkörper addiert sie; das Neuron feuert entlang des Axons, das die Myelinscheide isoliert."},
+  {"domanda": "Ein Neuron feuert gleich, ob es schwach oder stark angeregt wird. Wie unterscheidet das Gehirn eine leichte von einer starken Berührung?", "opzioni": [
+   {"testo": "Über die Zahl der feuernden Neuronen und ihre Häufigkeit.", "corretta": true},
+   {"testo": "Über die Stärke, mit der jedes einzelne Neuron feuert.", "corretta": false},
+   {"testo": "Über die Länge des Axons.", "corretta": false}],
+   "spiegazione": "Das Feuern folgt dem Alles-oder-nichts-Prinzip, wie ein Schuss. Stärke wird über die Zahl der feuernden Neuronen und die Häufigkeit des Feuerns kodiert."},
+  {"domanda": "Warum enthemmt Alkohol, obwohl er eine hemmende Substanz ist?", "opzioni": [
+   {"testo": "Weil er das ganze Gehirn erregt.", "corretta": false},
+   {"testo": "Weil er zuerst die Teile des Gehirns hemmt, die das Verhalten bremsen.", "corretta": true},
+   {"testo": "Weil er das Dopamin erhöht.", "corretta": false}],
+   "spiegazione": "Alkohol hemmt die hemmenden Teile des Gehirns, vor allem in den Frontallappen. In größeren Mengen hemmt er auch die erregenden Teile."},
+  {"domanda": "Welches Medikament wirkt bei der Parkinson-Krankheit, indem es das Dopamin erhöht?", "opzioni": [
+   {"testo": "Curare.", "corretta": false},
+   {"testo": "Prozac.", "corretta": false},
+   {"testo": "L-DOPA.", "corretta": true}],
+   "spiegazione": "Bei Parkinson ist zu wenig Dopamin vorhanden; L-DOPA erhöht es. Prozac wirkt auf Serotonin, Curare blockiert motorische Neuronen."},
+  {"domanda": "Eine Patientin sieht einwandfrei, erkennt aber die Gesichter ihrer Familie nicht. Welche Störung ist am wahrscheinlichsten?", "opzioni": [
+   {"testo": "Prosopagnosie.", "corretta": true},
+   {"testo": "Apraxie.", "corretta": false},
+   {"testo": "Aphasie.", "corretta": false}],
+   "spiegazione": "Prosopagnosie ist eine Form der Agnosie, des Verlusts des Erkennens bei intakten Augen. Apraxie betrifft koordinierte Bewegung, Aphasie die Sprache."},
+  {"domanda": "Was ist das schwierige Problem des Bewusstseins?", "opzioni": [
+   {"testo": "Einen Computer zu bauen, der Gesichter erkennt.", "corretta": false},
+   {"testo": "Die Sprache in der linken Hemisphäre zu verorten.", "corretta": false},
+   {"testo": "Zu erklären, wie das physische Gewebe des Gehirns subjektives Erleben hervorbringt.", "corretta": true}],
+   "spiegazione": "Computer lösen viele Aufgaben, die auch der Geist löst, doch es bleibt unklar, wie ein physischer Prozess Empfinden erzeugt. Diese Lücke ist das schwierige Problem."}
+ ],
+ "mappa": {
+  "titolo": "Grundlagen: Das ist dein Gehirn",
+  "rami": [
+   {"tema": "Dualismus", "sotto": ["Körper und Seele als zwei Dinge", "Descartes: Verhalten und Zweifel", "Verankert in Sprache und Geschichten", "Glaube an ein Leben nach dem Tod"]},
+   {"tema": "Die wissenschaftliche Sicht", "sotto": ["Der Geist ist, was das Gehirn tut", "Dualismus erklärt nichts", "Existenzbeweis: denkende Maschinen", "Belege aus Schäden und Bildgebung"]},
+   {"tema": "Neuronen", "sotto": ["Dendriten, Zellkörper, Axon", "Feuern nach dem Alles-oder-nichts-Prinzip", "Synapsen und Neurotransmitter", "Agonisten und Antagonisten"]},
+   {"tema": "Teile des Gehirns", "sotto": ["Verlängertes Mark, Kleinhirn, Hypothalamus", "Die Großhirnrinde und ihre vier Lappen", "Körperkarten", "Apraxie, Agnosie, Aphasie"]},
+   {"tema": "Offene Fragen", "sotto": ["Zwei Hemisphären, Balken", "Das schwierige Problem des Bewusstseins", "Freier Wille und Verantwortung"]}
+  ]
+ },
+ "assistente_ia": {"nome": "KI-Assistent", "sottotesto": "Stelle nur Fragen zu dieser Lektion. Im vollen Angebot verfügbar.", "url": ""}
+}

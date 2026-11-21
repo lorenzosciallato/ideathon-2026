@@ -1,0 +1,148 @@
+{
+ "titolo_lezione": "Fondements : voici votre cerveau",
+ "sottotitolo": "Comment l'esprit peut être ce que fait le cerveau : du dualisme de Descartes aux neurones, aux parties du cerveau et au problème difficile de la conscience.",
+ "orientamento": {
+  "obiettivi": [
+   "Expliquer ce qu'est le dualisme et les deux arguments que Descartes avançait en sa faveur.",
+   "Donner les trois raisons pour lesquelles la science affirme aujourd'hui que l'esprit est ce que fait le cerveau.",
+   "Décrire le fonctionnement d'un neurone et la façon dont les neurones communiquent par les neurotransmetteurs.",
+   "Nommer les principales parties du cerveau et ce que l'étude des lésions révèle à leur sujet.",
+   "Discuter le problème difficile de la conscience et la tension entre science et libre arbitre."
+  ],
+  "concetto_fondamentale": "Tout ce que nous appelons l'esprit, des souvenirs aux choix, de l'amour à la morale, est l'activité d'un cerveau physique : environ cent milliards de cellules nerveuses qui échangent des signaux chimiques. C'est « l'hypothèse stupéfiante » de Francis Crick.",
+  "nota_extra": "Il s'agit d'une leçon d'exemple construite à partir d'un vrai cours : Paul Bloom, Introduction à la psychologie (PSYC 110), Open Yale Courses, licence CC BY-NC-SA 3.0. La même leçon figure dans tous les cours de cette démo.",
+  "domande_autovalutazione": [
+   "Qu'est-ce que l'hypothèse stupéfiante de Crick, en une phrase ?",
+   "Pourquoi Descartes pensait-il qu'une machine ne pourrait jamais utiliser le langage comme les humains ?",
+   "Quelles habitudes du langage et du récit montrent que le sens commun est dualiste ?",
+   "Qu'est-ce qu'une preuve d'existence, et pourquoi affaiblit-elle la position de Descartes ?",
+   "Que se passe-t-il dans une synapse, et quelle différence y a-t-il entre un agoniste et un antagoniste ?",
+   "Pourquoi la taille d'une partie du corps sur la carte motrice ne correspond-elle pas à sa taille réelle ?",
+   "Qu'est-ce que le problème difficile de la conscience ?"
+  ]
+ },
+ "punti_chiave": [
+  {"id": "dualismo", "titolo_breve": "1. Le dualisme", "sottotitolo": "Le sens commun dit que nous sommes des âmes qui habitent un corps.", "titolo_esteso": "1. Le dualisme et Descartes",
+   "testo_modale": "<p>Le <strong>dualisme</strong> est l'idée qu'une personne est faite de deux choses séparées : un corps physique et un esprit, ou une âme, immatériel. On le trouve dans presque toutes les religions et dans la philosophie depuis Platon.</p><p>Son défenseur le plus connu, <strong>René Descartes</strong>, avançait deux arguments :</p><ul><li><strong>Le comportement :</strong> les machines ne font que réagir, comme les statues mues par l'eau dans les jardins royaux, alors que les humains agissent librement et de façon créative, par exemple dans leur usage du langage.</li><li><strong>Le doute :</strong> il pouvait douter d'avoir un corps, mais pas d'être en train de penser. Le moi qui pense doit donc être autre chose que le corps.</li></ul>"},
+  {"id": "consenso", "titolo_breve": "2. L'esprit est ce que fait le cerveau", "sottotitolo": "Trois raisons pour lesquelles la science rejette le dualisme.", "titolo_esteso": "2. Le consensus scientifique contre le dualisme",
+   "testo_modale": "<p>Aujourd'hui, psychologues et neuroscientifiques s'accordent : <strong>l'esprit est ce que fait le cerveau</strong>, comme le calcul est ce que fait un ordinateur. Trois raisons :</p><ul><li><strong>Le dualisme n'explique rien :</strong> dire que l'apprentissage ou la maladie mentale se passent dans un domaine non physique arrête la recherche, et personne ne sait dire comment une âme serait reliée au corps.</li><li><strong>Une preuve d'existence :</strong> les machines jouent aux échecs et manipulent des symboles, donc des choses physiques peuvent clairement accomplir des tâches intelligentes.</li><li><strong>Les preuves venant du cerveau :</strong> les lésions, les maladies et les substances modifient l'esprit, et l'imagerie montre des zones différentes à l'œuvre selon les tâches mentales.</li></ul>"},
+  {"id": "neurone", "titolo_breve": "3. Le neurone", "sottotitolo": "La brique de base de la pensée.", "titolo_esteso": "3. Neurones, synapses et neurotransmetteurs",
+   "testo_modale": "<p>Un <strong>neurone</strong> recueille des signaux par ses <strong>dendrites</strong>, les additionne dans le <strong>corps cellulaire</strong> et, au-delà d'un seuil, décharge le long de son <strong>axone</strong>, entouré d'une <strong>gaine de myéline</strong> isolante.</p><ul><li>La décharge est en <strong>tout ou rien</strong> ; l'intensité est codée par le nombre de neurones qui déchargent et par leur fréquence.</li><li>Les neurones ne se touchent pas : ils se transmettent des <strong>neurotransmetteurs</strong> à travers un espace minuscule, la <strong>synapse</strong>.</li><li>Les <strong>agonistes</strong> renforcent un neurotransmetteur, les <strong>antagonistes</strong> le bloquent. C'est ainsi que beaucoup de médicaments et de drogues agissent sur l'esprit.</li></ul>"},
+  {"id": "parti", "titolo_breve": "4. Les parties du cerveau", "sottotitolo": "Du bulbe rachidien au cortex, et ce que nous apprennent les lésions.", "titolo_esteso": "4. Les parties du cerveau et les deux hémisphères",
+   "testo_modale": "<p>Les <strong>structures sous-corticales</strong> profondes nous maintiennent en vie : le bulbe rachidien (rythme cardiaque et respiration), le cervelet (équilibre et coordination), l'hypothalamus (faim, soif, sommeil). Le <strong>cortex</strong> plissé, environ 80 % du cerveau humain, se divise en lobes frontal, pariétal, occipital et temporal.</p><ul><li>Le cortex moteur et le cortex sensoriel contiennent des <strong>cartes du corps</strong>.</li><li>Les lésions révèlent des fonctions : <strong>apraxie</strong>, <strong>agnosie</strong>, <strong>aphasie</strong>.</li><li>Les deux <strong>hémisphères</strong> se croisent et sont reliés par le <strong>corps calleux</strong>.</li></ul>"}
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {"titolo": "1. L'hypothèse stupéfiante et le dualisme",
+   "testo": "Le cours s'ouvre sur une idée que le biologiste et prix Nobel Francis Crick a appelée l'hypothèse stupéfiante : nos joies et nos peines, nos souvenirs et nos ambitions, notre sentiment d'identité et notre libre arbitre ne sont rien de plus que le comportement d'un immense ensemble de cellules nerveuses et des molécules qui les entourent. La plupart des gens ont du mal à le croire, car la plupart des gens sont dualistes. Le dualisme est la doctrine selon laquelle une personne est faite de deux choses séparées, un corps matériel et un esprit ou une âme immatériels. On le trouve dans presque toutes les religions et dans la philosophie depuis Platon, et son défenseur le plus clair fut René Descartes. Descartes admettait que les animaux sont des machines, qu'il appelait des bêtes-machines, mais soutenait que les humains sont différents. Son premier argument venait du comportement. Dans les jardins royaux de France, des statues mues par l'eau s'animaient quand les visiteurs marchaient sur des dalles cachées, et nos réflexes fonctionnent de façon semblable. Mais les humains ne se limitent pas aux réflexes : ils agissent de façon coordonnée, créative et spontanée, surtout dans leur usage du langage, et aucune machine ne pourrait le faire. Son second argument venait de la méthode du doute. Descartes découvrit qu'il pouvait douter de presque tout, même d'avoir un corps, puisqu'un malin génie pouvait le tromper, la même inquiétude qui inspire le film Matrix. La seule chose dont il ne pouvait douter était qu'il pensait. Il en conclut que le moi pensant est une substance entièrement distincte du corps.",
+   "check_points": [
+    {"domanda": "Que dit l'hypothèse stupéfiante de Crick ?", "risposta": "Que tout ce que nous considérons comme nous-mêmes, identité et libre arbitre compris, est le comportement d'un immense ensemble de cellules nerveuses et de leurs molécules."},
+    {"domanda": "Qu'est-ce que le dualisme ?", "risposta": "La doctrine selon laquelle une personne est faite de deux choses séparées : un corps matériel et un esprit ou une âme immatériels."},
+    {"domanda": "Qu'a conclu Descartes de la méthode du doute ?", "risposta": "Qu'il pouvait douter d'avoir un corps mais pas qu'il pensait, donc le moi pensant doit être distinct du corps."}
+   ]},
+  {"titolo": "2. Pourquoi le dualisme semble aller de soi",
+   "testo": "Le dualisme n'est pas seulement une position philosophique : il est inscrit dans notre façon de parler et dans les histoires que nous racontons. Nous disons mon bras et ma voiture, mais aussi mon corps et mon cerveau, comme si nous étions les propriétaires de notre cerveau plutôt que ce cerveau lui-même. Nos intuitions sur l'identité personnelle vont dans le même sens. Nous suivons sans peine des films où une adolescente se réveille dans le corps d'une adulte, ou où quelqu'un meurt et renaît enfant, et personne ne sort du cinéma perdu. La nouvelle de Kafka commence avec Gregor Samsa qui se réveille transformé en insecte géant, et bien avant, Homère racontait comment une magicienne avait enfermé les compagnons d'Ulysse dans des corps de porcs tout en laissant leur esprit intact. Nous pouvons imaginer tout cela uniquement parce que nous nous pensons séparés du corps que nous habitons. Nous acceptons aussi que plusieurs personnes puissent partager un corps, comme dans les comédies, dans une lecture courante du trouble de la personnalité multiple et dans l'idée de possession qui sous-tend les exorcismes. Enfin, dans la plupart des cultures, la plupart des gens croient qu'une personne peut survivre à la destruction de son corps, au paradis, dans un autre corps ou dans un monde des esprits. Dans une enquête à Chicago, la plupart des chrétiens, la plupart des personnes de confession juive et même la plupart des personnes sans religion ont dit qu'elles iraient au paradis après leur mort.",
+   "check_points": [
+    {"domanda": "Comment le langage courant révèle-t-il le dualisme ?", "risposta": "Nous disons mon corps et mon cerveau, comme si nous les possédions au lieu de l'être."},
+    {"domanda": "Pourquoi les histoires d'échanges de corps ou de métamorphoses ont-elles un sens pour nous ?", "risposta": "Parce que nous imaginons la personne séparée du corps, si bien que la même personne peut se retrouver dans un autre corps."},
+    {"domanda": "Qu'a montré l'enquête de Chicago ?", "risposta": "Que la plupart des gens, y compris beaucoup de personnes sans religion, pensaient aller au paradis, c'est-à-dire survivre à la mort du corps."}
+   ]},
+  {"titolo": "3. L'esprit est ce que fait le cerveau",
+   "testo": "Le consensus scientifique est aujourd'hui que le dualisme est faux : il n'existe pas de vous séparé de votre cerveau. Comme le disent les neuroscientifiques, l'esprit est ce que fait le cerveau, comme le calcul est ce que fait un ordinateur. Il y a trois raisons à cela. D'abord, le dualisme a toujours posé problème. Il n'explique rien, car dire que l'apprentissage du langage ou la maladie mentale se déroulent dans un domaine non physique met simplement fin à la recherche, et des dualistes comme Descartes n'ont jamais su dire comment une âme immatérielle se relie à un corps physique, alors même qu'un orteil cogné fait mal et que l'alcool modifie le raisonnement. Ensuite, nous disposons d'une preuve d'existence. Descartes pensait qu'aucun objet physique ne pourrait jouer aux échecs, mais les machines d'aujourd'hui jouent aux échecs, manipulent des symboles et reconnaissent des choses : des choses physiques peuvent clairement accomplir un travail intelligent, et il devient possible que nous en soyons. Enfin, il existe de solides preuves que le cerveau intervient dans la vie mentale. Un coup sur la tête, la syphilis, la caféine ou l'alcool modifient l'esprit. Des techniques comme le scanner, la TEP et l'IRM fonctionnelle montrent des zones différentes actives quand nous voyons, entendons, lisons ou produisons des mots, et peuvent même indiquer si quelqu'un pense à la musique ou résout un dilemme moral. Pourtant, le cerveau lui-même n'impressionne guère : hors du crâne, il est gris et mou comme un vieux pain de viande, et c'est pourquoi le but des neurosciences est d'expliquer comment une telle chose donne naissance à la pensée.",
+   "check_points": [
+    {"domanda": "Que signifie la formule l'esprit est ce que fait le cerveau ?", "risposta": "Que la vie mentale est l'activité du cerveau, de la même façon que le calcul est l'activité d'un ordinateur."},
+    {"domanda": "Quelle est la preuve d'existence contre Descartes ?", "risposta": "Les machines qui jouent aux échecs et manipulent des symboles montrent que des choses physiques peuvent accomplir un travail intelligent, donc les humains peuvent être des choses physiques aussi."},
+    {"domanda": "Quelles techniques montrent le cerveau au travail pendant les tâches mentales ?", "risposta": "Les méthodes d'imagerie comme le scanner, la TEP et l'IRM fonctionnelle."}
+   ]},
+  {"titolo": "4. Neurones, synapses et neurotransmetteurs",
+   "testo": "L'unité de base du cerveau est le neurone. Ses dendrites reçoivent des signaux d'autres neurones ; certains signaux sont excitateurs et rendent la décharge plus probable, d'autres sont inhibiteurs et la rendent moins probable. Le corps cellulaire les additionne et, au-delà d'un seuil, le neurone décharge le long de son axone, qui peut être très long et qui est entouré d'une gaine de myéline accélérant le signal. Le cours avance le chiffre d'environ mille milliards de neurones, chacun relié à des milliers d'autres ; les estimations actuelles parlent plutôt de cent milliards, ce qui reste une machine d'une extraordinaire complexité. Les neurones sensoriels font entrer l'information venue du monde, les neurones moteurs disent aux muscles quoi faire, et les interneurones relient les deux et assurent la pensée. La décharge est en tout ou rien, comme un coup de feu, donc l'intensité est codée par le nombre de neurones qui déchargent et par leur fréquence. Les neurones ne se touchent pas : entre l'axone de l'un et la dendrite du suivant, il y a un espace minuscule, la synapse, que franchissent des substances chimiques appelées neurotransmetteurs. Beaucoup de médicaments et de drogues agissent ici. Les agonistes augmentent l'effet d'un neurotransmetteur et les antagonistes le réduisent. Le curare bloque les neurones moteurs et paralyse ; l'alcool inhibe d'abord les inhibitions du cerveau ; les amphétamines augmentent la noradrénaline ; le Prozac rend la sérotonine plus disponible ; la L-DOPA augmente la dopamine dans la maladie de Parkinson. Comme le cerveau est fait d'un tissu lent mais résiste aux lésions et travaille vite, il ne peut pas être câblé comme un ordinateur personnel : il repose sur un traitement massivement parallèle, l'idée à l'origine des réseaux de neurones artificiels.",
+   "check_points": [
+    {"domanda": "Quelles sont les trois parties principales d'un neurone ?", "risposta": "Les dendrites, qui reçoivent les signaux ; le corps cellulaire, qui les additionne ; l'axone, le long duquel le neurone décharge."},
+    {"domanda": "Quelle est la différence entre un agoniste et un antagoniste ?", "risposta": "Un agoniste augmente l'effet d'un neurotransmetteur ; un antagoniste le réduit ou le bloque."},
+    {"domanda": "Pourquoi le cerveau ne peut-il pas être câblé comme un ordinateur personnel ?", "risposta": "Son tissu est lent, et pourtant il est rapide et résiste aux lésions, ce qui n'est possible qu'avec un traitement massivement parallèle."}
+   ]},
+  {"titolo": "5. Les parties du cerveau et le problème difficile",
+   "testo": "Certaines actions ne demandent pas de cerveau du tout, comme la succion du nouveau-né ou le retrait d'un membre face à la douleur. Les structures sous-corticales profondes nous maintiennent en vie : le bulbe rachidien contrôle le rythme cardiaque et la respiration, le cervelet, avec environ trente milliards de neurones, contrôle l'équilibre et la coordination, et l'hypothalamus règle la faim, la soif et en partie le sommeil. L'essentiel du travail intéressant se fait dans le cortex, la couche externe plissée qui, dépliée, couvrirait environ soixante centimètres de côté et représente quelque 80 % du cerveau humain. Il se divise en lobes frontal, pariétal, occipital et temporal. Wilder Penfield a montré que le cortex moteur et le cortex sensoriel contiennent des cartes du corps. Ces cartes sont topographiques, si bien que des parties voisines du corps sont voisines sur la carte, et chaque partie occupe une place selon la finesse avec laquelle nous la contrôlons ou la sentons, d'où la grande taille de la langue et du visage. Les lésions révèlent d'autres fonctions : l'apraxie ruine les mouvements coordonnés, l'agnosie fait perdre la reconnaissance des objets ou des visages, l'aphasie touche le langage, comme chez le patient de Paul Broca qui ne pouvait dire que tan. Les deux hémisphères diffèrent : le langage se trouve en général à gauche, chaque côté contrôle la moitié opposée du corps, et le corps calleux les relie. Le cours se termine sur une note d'humilité. Traiter l'esprit comme un ordinateur explique beaucoup, mais pas le problème difficile de la conscience, c'est-à-dire comment un tissu donne naissance au ressenti. Et une vision mécaniste de l'esprit s'accorde mal avec le libre arbitre et la responsabilité : nous pouvons rejeter la science, rejeter ces valeurs, ou chercher à les concilier.",
+   "check_points": [
+    {"domanda": "Que font le bulbe rachidien, le cervelet et l'hypothalamus ?", "risposta": "Le bulbe contrôle le rythme cardiaque et la respiration, le cervelet l'équilibre et la coordination, l'hypothalamus la faim, la soif et en partie le sommeil."},
+    {"domanda": "Pourquoi la langue et le visage sont-ils si grands sur les cartes du corps du cortex ?", "risposta": "Parce que la place sur la carte dépend de la finesse avec laquelle nous contrôlons ou sentons une partie du corps, pas de sa taille réelle."},
+    {"domanda": "Qu'est-ce que le problème difficile de la conscience ?", "risposta": "Expliquer comment le tissu physique du cerveau donne naissance à l'expérience subjective et au ressenti."}
+   ]}
+ ],
+ "flashcards": [
+  {"front": "Qu'est-ce que l'hypothèse stupéfiante de Francis Crick ?", "back": "Que nos joies, nos peines, nos souvenirs, notre identité et notre libre arbitre ne sont que le comportement d'un immense ensemble de cellules nerveuses et de leurs molécules."},
+  {"front": "Qu'est-ce que le dualisme ?", "back": "L'idée qu'une personne est deux choses séparées : un corps matériel et un esprit ou une âme immatériels."},
+  {"front": "Quels étaient les deux arguments de Descartes en faveur du dualisme ?", "back": "Le comportement : les humains agissent de façon créative, par exemple avec le langage, alors que les machines ne font que réagir. Le doute : il pouvait douter de son corps mais pas qu'il pensait."},
+  {"front": "Que signifie l'esprit est ce que fait le cerveau ?", "back": "La vie mentale est l'activité du cerveau, comme le calcul est l'activité d'un ordinateur."},
+  {"front": "Qu'est-ce qu'une preuve d'existence dans ce cours ?", "back": "Les machines qui jouent aux échecs et manipulent des symboles prouvent que des choses physiques peuvent accomplir un travail intelligent."},
+  {"front": "Que se passe-t-il dans une synapse ?", "back": "L'axone d'un neurone libère des neurotransmetteurs à travers un espace minuscule vers les dendrites du neurone suivant."},
+  {"front": "Comment l'intensité est-elle codée si la décharge est en tout ou rien ?", "back": "Par le nombre de neurones qui déchargent et par la fréquence de leurs décharges."},
+  {"front": "Agoniste ou antagoniste : quelle différence ?", "back": "Un agoniste renforce l'effet d'un neurotransmetteur ; un antagoniste le réduit ou le bloque."},
+  {"front": "Que sont l'apraxie, l'agnosie et l'aphasie ?", "back": "Apraxie : perte des mouvements coordonnés. Agnosie : perte de la reconnaissance des objets ou des visages. Aphasie : trouble du langage."},
+  {"front": "Qu'est-ce que le problème difficile de la conscience ?", "back": "Expliquer comment un tissu physique donne naissance à l'expérience subjective."}
+ ],
+ "il_super_quiz": [
+  {"domanda": "Selon Descartes, qu'est-ce qui distingue les humains des machines ?", "opzioni": [
+   {"testo": "Les humains ont un corps de chair, les machines non.", "corretta": false},
+   {"testo": "Les humains agissent de façon créative et spontanée, par exemple dans leur usage du langage.", "corretta": true},
+   {"testo": "Les humains réagissent plus vite que n'importe quelle machine.", "corretta": false}],
+   "spiegazione": "Descartes admettait que le corps fonctionne comme une machine. Ce qui manque aux machines, selon lui, c'est l'action libre et créative, comme choisir ce que l'on dit."},
+  {"domanda": "Quelle était la seule chose dont Descartes ne pouvait pas douter ?", "opzioni": [
+   {"testo": "Qu'il avait un corps.", "corretta": false},
+   {"testo": "Que Dieu existe.", "corretta": false},
+   {"testo": "Qu'il était en train de penser.", "corretta": true}],
+   "spiegazione": "Douter que l'on pense est déjà une pensée, donc cela se réfute soi-même. Descartes s'en servit pour séparer l'esprit qui pense du corps."},
+  {"domanda": "Un ami dit : je possède mon cerveau comme je possède ma voiture. Quelle idée révèle cette façon de parler ?", "opzioni": [
+   {"testo": "Le dualisme.", "corretta": true},
+   {"testo": "Le traitement parallèle.", "corretta": false},
+   {"testo": "La latéralisation.", "corretta": false}],
+   "spiegazione": "Parler de mon cerveau comme d'un bien traite le moi comme quelque chose de séparé du cerveau : c'est l'intuition dualiste."},
+  {"domanda": "Pourquoi un ordinateur qui joue aux échecs affaiblit-il la position de Descartes ?", "opzioni": [
+   {"testo": "Il montre que les ordinateurs ont une âme.", "corretta": false},
+   {"testo": "C'est une preuve d'existence que des choses physiques peuvent accomplir un travail intelligent.", "corretta": true},
+   {"testo": "Il montre que les échecs ne demandent pas d'intelligence.", "corretta": false}],
+   "spiegazione": "Descartes pensait qu'aucun objet physique ne pourrait jouer aux échecs. Les machines qui le font montrent que des systèmes physiques peuvent être intelligents, donc les humains pourraient être physiques aussi."},
+  {"domanda": "Quelle partie du neurone reçoit les signaux des autres neurones ?", "opzioni": [
+   {"testo": "L'axone.", "corretta": false},
+   {"testo": "La gaine de myéline.", "corretta": false},
+   {"testo": "Les dendrites.", "corretta": true}],
+   "spiegazione": "Les dendrites reçoivent les signaux ; le corps cellulaire les additionne ; le neurone décharge le long de l'axone, isolé par la gaine de myéline."},
+  {"domanda": "Un neurone décharge de la même façon qu'on le pousse un peu ou beaucoup. Comment le cerveau distingue-t-il un contact léger d'un contact fort ?", "opzioni": [
+   {"testo": "Par le nombre de neurones qui déchargent et leur fréquence.", "corretta": true},
+   {"testo": "Par la force avec laquelle chaque neurone décharge.", "corretta": false},
+   {"testo": "Par la longueur de l'axone.", "corretta": false}],
+   "spiegazione": "La décharge est en tout ou rien, comme un coup de feu. L'intensité est codée par le nombre de neurones qui déchargent et par la fréquence des décharges."},
+  {"domanda": "Pourquoi l'alcool désinhibe-t-il si c'est une substance inhibitrice ?", "opzioni": [
+   {"testo": "Parce qu'il excite tout le cerveau.", "corretta": false},
+   {"testo": "Parce qu'il inhibe d'abord les parties du cerveau qui freinent le comportement.", "corretta": true},
+   {"testo": "Parce qu'il augmente la dopamine.", "corretta": false}],
+   "spiegazione": "L'alcool inhibe les parties inhibitrices du cerveau, surtout dans les lobes frontaux. À plus forte dose, il inhibe aussi les parties excitatrices."},
+  {"domanda": "Quel médicament agit en augmentant la dopamine dans la maladie de Parkinson ?", "opzioni": [
+   {"testo": "Le curare.", "corretta": false},
+   {"testo": "Le Prozac.", "corretta": false},
+   {"testo": "La L-DOPA.", "corretta": true}],
+   "spiegazione": "Parkinson implique un manque de dopamine ; la L-DOPA l'augmente. Le Prozac agit sur la sérotonine, le curare bloque les neurones moteurs."},
+  {"domanda": "Une patiente voit parfaitement mais ne reconnaît pas le visage de ses proches. Quel est le trouble le plus probable ?", "opzioni": [
+   {"testo": "La prosopagnosie.", "corretta": true},
+   {"testo": "L'apraxie.", "corretta": false},
+   {"testo": "L'aphasie.", "corretta": false}],
+   "spiegazione": "La prosopagnosie est une forme d'agnosie, la perte de la reconnaissance avec des yeux intacts. L'apraxie touche les mouvements coordonnés, l'aphasie le langage."},
+  {"domanda": "Qu'est-ce que le problème difficile de la conscience ?", "opzioni": [
+   {"testo": "Construire un ordinateur capable de reconnaître les visages.", "corretta": false},
+   {"testo": "Situer le langage dans l'hémisphère gauche.", "corretta": false},
+   {"testo": "Expliquer comment le tissu physique du cerveau donne naissance à l'expérience subjective.", "corretta": true}],
+   "spiegazione": "Les ordinateurs résolvent beaucoup de tâches que résout l'esprit, mais on ne sait toujours pas comment un processus physique produit le ressenti. Ce vide est le problème difficile."}
+ ],
+ "mappa": {
+  "titolo": "Fondements : voici votre cerveau",
+  "rami": [
+   {"tema": "Dualisme", "sotto": ["Le corps et l'âme comme deux choses", "Descartes : comportement et doute", "Inscrit dans le langage et les récits", "La croyance en une vie après la mort"]},
+   {"tema": "La vision scientifique", "sotto": ["L'esprit est ce que fait le cerveau", "Le dualisme n'explique rien", "Preuve d'existence : des machines qui pensent", "Les preuves des lésions et de l'imagerie"]},
+   {"tema": "Neurones", "sotto": ["Dendrites, corps cellulaire, axone", "Décharge en tout ou rien", "Synapses et neurotransmetteurs", "Agonistes et antagonistes"]},
+   {"tema": "Parties du cerveau", "sotto": ["Bulbe, cervelet, hypothalamus", "Le cortex et ses quatre lobes", "Cartes du corps", "Apraxie, agnosie, aphasie"]},
+   {"tema": "Questions ouvertes", "sotto": ["Deux hémisphères, corps calleux", "Le problème difficile de la conscience", "Libre arbitre et responsabilité"]}
+  ]
+ },
+ "assistente_ia": {"nome": "Assistant IA", "sottotesto": "Posez des questions sur cette leçon uniquement. Disponible dans le service complet.", "url": ""}
+}

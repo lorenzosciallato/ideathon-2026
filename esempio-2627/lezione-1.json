@@ -1,0 +1,425 @@
+{
+ "titolo_lezione": "The Need for Design Cases: Disseminating Design Knowledge",
+ "sottotitolo": "What a precedent is, how designers use it, and how design cases differ from traditional models of research.",
+ "orientamento": {
+  "obiettivi": [
+   "Understand the definition and basic structure of a design case.",
+   "Clearly distinguish design cases from other forms of scientific and evaluative research.",
+   "Analyse the four key characteristics of how precedent is used in the design process.",
+   "Evaluate the relationship between methodological rigour and practical usefulness in academic dissemination."
+  ],
+  "concetto_fondamentale": "The design case is the primary vehicle for storing and sharing design knowledge in the form of authentic precedent: an episodic memory of moves and affordances that guides a designer's concrete reasoning.",
+  "nota_extra": "To study this lesson well, focus on being able to explain the key differences between research 'on' design, research 'in' design and the documentation of a 'design case'.",
+  "domande_autovalutazione": [
+   "What exactly is a 'precedent' according to Lawson and Oxman?",
+   "How do design cases differ from design-based research (DBR)?",
+   "What does it mean that the use of precedent is proactive rather than reactive?",
+   "What role do general principles play compared with reasoning from concrete cases?",
+   "Why can a case be useful to its reader even when its formal rigour is limited?",
+   "What does the publication of rigorous cases bring to the field of instructional design?"
+  ]
+ },
+ "punti_chiave": [
+  {
+   "id": "definizione-precedente",
+   "titolo_breve": "1. The Design Case and Precedent",
+   "sottotitolo": "Design knowledge held in episodic experiences and real artefacts.",
+   "titolo_esteso": "1. The Design Case and Precedent",
+   "testo_modale": "<p>A <strong>design case</strong> is an accurate, in-depth description of a real artefact or experience that was intentionally designed. It is an essential tool for preserving and disseminating <strong>precedent</strong>: the special, unique kind of knowledge built into existing designs and stored as episodic memory.</p><p>The basic building blocks of design precedent are:</p><ul><li><strong>Design moves:</strong> the decisions and strategies a designer recognises and interprets in work created by someone else.</li><li><strong>Affordances:</strong> the possibilities for action and solution that an artefact's structure offers to future design problems.</li><li><strong>Repertoire:</strong> a steadily growing store of direct or vicarious experiences that a designer draws on freely and by association while creating.</li></ul>"
+  },
+  {
+   "id": "distinzione-tipologie",
+   "titolo_breve": "2. Mapping What Is Not a Design Case",
+   "sottotitolo": "Where design cases end and scientific, evaluative and teaching research begin.",
+   "titolo_esteso": "2. Mapping What Is Not a Design Case",
+   "testo_modale": "<p>Design cases are clearly distinct from other kinds of inquiry with different scientific, evaluative or generalising goals:</p><ul><li><strong>Research ON design:</strong> social-science inquiry into the thinking and behaviour of designers.</li><li><strong>Research IN design:</strong> context analysis, usability testing, cultural probes and formative evaluation that support one specific project.</li><li><strong>Design and Development Research:</strong> research that aims to establish general process models or empirical guidelines.</li><li><strong>Validation studies:</strong> summative evaluations meant to prove that a theory or principle works as prescribed.</li><li><strong>Design-Based Research (DBR):</strong> using a design only as a stimulus or tool to study human learning.</li><li><strong>Teaching cases:</strong> narratives adapted or invented for students to analyse in class.</li></ul>"
+  },
+  {
+   "id": "uso-del-precedente",
+   "titolo_breve": "3. How Precedent Is Used",
+   "sottotitolo": "Design reasoning is proactive, synthetic, concrete and fluid.",
+   "titolo_esteso": "3. How Precedent Is Used",
+   "testo_modale": "<p>Expert designers use precedent in ways that set it apart from traditional research:</p><ul><li><strong>Proactive, not reactive:</strong> episodic memories are collected continuously and with discipline, well before any need arises.</li><li><strong>Synthetic, not linear:</strong> moves and gambits are recalled by association and applied together to the problem space.</li><li><strong>Concrete and situated, not theoretical:</strong> reasoning starts mainly from real cases, not from abstract principles.</li><li><strong>Fluid, not fixed:</strong> the affordances of a case are reinterpreted again and again across contexts, times and perspectives.</li></ul>"
+  },
+  {
+   "id": "rigore-e-utilita",
+   "titolo_breve": "4. Rigour, Usefulness and Academic Dissemination",
+   "sottotitolo": "Building trust, transparency and equal standing for design knowledge.",
+   "titolo_esteso": "4. Rigour, Usefulness and Academic Dissemination",
+   "testo_modale": "<p>The value of a design case depends mainly on its <strong>usefulness to the reader</strong>, which changes with the situation and the moment of use. Publishing rigorous cases matters because it brings:</p><ul><li><strong>Transparency and trust:</strong> rich, explicit context that lets readers judge the case for themselves.</li><li><strong>Cross-disciplinary exchange:</strong> design languages made explicit, so that ideas can travel between fields.</li><li><strong>Academic standing:</strong> proof of intellectual standards equal to those of the sciences and the arts.</li></ul>"
+  }
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {
+   "titolo": "1. What a Design Case Is and the Nature of Design Precedent",
+   "testo": "In the theory and methodology of design, Elizabeth Boling describes the design case as the primary vehicle for preserving, formalising and disseminating design precedent. Precedent is not a passive collection of information or pictures. It is the unique, complex and structured knowledge built into an existing artefact or designed experience. Following the work of scholars such as Bryan Lawson and Rivka Oxman, precedent lives in the designer's episodic memory, which stores both experiences lived first-hand and experiences met second-hand. This memory holds two kinds of essential information. The first is design moves: the logical, strategic and practical reading that one designer makes of the decisions and steps another author took to bring a work to life. The second is affordances: the possibilities for action, the functional potential and the solution opportunities that a design's form offers to future challenges. Successful expert designers build up, over time, a very large repertoire of precedents, which they consult freely and by association to find unexpected conceptual links, spot structural analogies and generate strongly innovative solutions. In formal terms, a design case can take very different shapes. It can be as small as a single detailed photograph of a commercial product, a building, a poster or a school setting. It can also be as large as a whole monograph that records in detail the origin of an idea, how it was built, how it was actually used, how it changed and even how the artefact was finally retired. Whatever its form, what defines a design case is its constant and exclusive focus on a real artefact or experience, intentionally designed and described in its concrete, situated detail. This gives the reader direct access to the practical reasoning, the deeper motives and the real context of the original author.",
+   "check_points": [
+    {
+     "domanda": "What exactly is a precedent according to Lawson and Oxman?",
+     "risposta": "Precedent is the unique, situated knowledge built into an existing design and stored in the designer's episodic memory. It includes an understanding of the moves made by the original author and of the affordances the artefact's structure offers to future design problems. Designers explore this knowledge by association to generate new insights."
+    },
+    {
+     "domanda": "How big or small can a design case be?",
+     "risposta": "A design case has no fixed length; it is defined by what it describes. It can range from a single photograph of a designed object or space, published in a catalogue, to a full book-length monograph that follows the artefact's whole life cycle, from the first idea to its final use."
+    },
+    {
+     "domanda": "What role does episodic memory play in an expert designer's repertoire?",
+     "risposta": "Episodic memory lets expert designers keep a wide range of design experiences, both lived directly and observed indirectly. They consult this mental archive dynamically during the design process to draw analogies, transfer solutions and spot opportunities that a purely theoretical analysis would miss."
+    }
+   ]
+  },
+  {
+   "titolo": "2. Drawing the Line: What a Design Case Is Not",
+   "testo": "To understand the design case fully, it helps to draw a clear line between it and other methods of inquiry that look similar on the surface but differ in purpose, intellectual aims and method. First, design cases are not research on design in the social-science sense. Research on design studies designing as a natural phenomenon, asking questions about designers' thinking or about what happens while they sketch, and it follows the rules and standards of the traditional scientific method. Second, design cases should not be confused with research in design, which covers context analysis, usability testing, cultural probes and formative evaluation carried out to guide one specific project. A design case may report on such activities, but its main goal remains an in-depth description of the final artefact and of the choices that shaped it. Third, design cases differ from design and development research, which aims to establish, on empirical grounds, general rules, guiding principles or development models for whole classes of design. Nor are they validation studies or summative evaluations, which set out to prove a scientific theory or the prescriptive power of a learning principle. Another key distinction concerns Design-Based Research (DBR), an approach in which the designed object or environment serves only as a stimulus or methodological tool for investigating something else, mostly human learning, while the detailed record of design decisions stays in the background. Finally, design cases are clearly separate from teaching cases: narratives or scenarios invented or reworked to prompt reflection and discussion among students. Teaching cases lack the authenticity of a real, historically situated design precedent.",
+   "check_points": [
+    {
+     "domanda": "How does a design case differ from research 'on' design?",
+     "risposta": "Research 'on' design uses the social-science model to study designers' behaviour or thinking and to build general theories. A design case instead focuses on describing the artefact in detail and the specific decisions that produced it, without claiming universal laws about the design process."
+    },
+    {
+     "domanda": "Why is Design-Based Research (DBR) not a design case?",
+     "risposta": "In Design-Based Research the designed artefact is only the tool or pretext for investigating an underlying learning phenomenon. The researcher's attention is on developing pedagogical theory, while the design choices and the detailed structure of the object often stay marginal or poorly documented."
+    },
+    {
+     "domanda": "What is the limit of 'teaching cases' compared with precedent?",
+     "risposta": "Teaching cases are scenarios built or adapted to make students reflect on specific problems. They are useful in teaching, but they are not authentic precedent, because they lack the complex reality and historical concreteness of a real artefact that was actually made."
+    }
+   ]
+  },
+  {
+   "titolo": "3. How Precedent Works in Design Practice",
+   "testo": "The way expert designers use and manage precedent has a set of cognitive and practical features that make it methodologically distinctive and drive its effectiveness in real practice. The first feature is that observing and storing are proactive rather than reactive. Over time, designers develop a steady, disciplined habit of watching the designed world and keeping episodic memories, long before any conscious need or specific problem appears. As Erik Stolterman puts it, this is a real form of preparation for action: systematic, open-ended observation builds a rich reserve of knowledge ready to be used in future projects that are not yet defined. Second, precedent is used in a strongly synthetic, non-linear way. Instead of following a sequential or deterministic process, the designer recalls stored knowledge by association and brings affordances and design moves straight into the problem space as ready-made gambits. The third dimension is the deeply concrete and situated nature of design reasoning, which stands in direct contrast to an approach based on theoretical abstraction and generalisation. As the work of Goldschmidt and Cross shows, designers reason from real cases, not from abstract principles. In Krippendorff's well-known formulation, general principles mainly set limits or give warnings about what cannot be changed, keeping the context stable, but they cannot say which practical actions to take in a given situation. Relying rigidly or exclusively on abstract criteria and theories risks creating terminological cages that pull attention away from what really matters in the artefact. Finally, the use of precedent is fluid rather than fixed: the same past experience or project can be read, reworked and applied in completely different ways over time, both by different designers and by the same designer facing new and changing challenges.",
+   "check_points": [
+    {
+     "domanda": "What does Stolterman mean by the 'proactive' use of precedent?",
+     "risposta": "Proactive use means the designer keeps observing and remembering design solutions in the surrounding world, whether or not there is an immediate problem. This habit is a preparation for action that builds a store of episodic memories ready for future, unforeseen needs."
+    },
+    {
+     "domanda": "What role do general theoretical principles play in design reasoning?",
+     "risposta": "General principles do not produce design solutions directly; they define the limits and stable conditions of the context. As Krippendorff points out, they tell the designer what cannot be changed, leaving reasoning from concrete cases to guide specific choices."
+    },
+    {
+     "domanda": "Why is the use of precedent called 'fluid' rather than 'fixed'?",
+     "risposta": "It is fluid because the meaning and affordances drawn from a case are not permanent. The same past project can offer completely different ideas depending on the current context, the needs of the team or how the designer's sensibility has evolved."
+    }
+   ]
+  },
+  {
+   "titolo": "4. Rigour, Usefulness and How Design Cases Are Judged",
+   "testo": "Judging the quality of a design case requires a deep shift in perspective compared with the usual criteria of positivist or social-science research, moving the centre of gravity from abstract formal rigour to situated usefulness for the reader. In the traditional scientific model, a research report is judged in advance and universally on how strictly it follows specific procedures and on how much it adds, cumulatively and generalisably, to theory. By contrast, the value of a design case depends mainly on how useful it is to its readers. That usefulness cannot be fixed or the same for everyone: it varies from one person to another and changes for the same professional across moments and contexts. This explains why even cases with very little information or limited methodological detail can be extremely valuable to expert designers, who are already immersed in practice and can decode the implications on their own. When the goal is to structure and publish a rigorous design case, however, the model to follow is not laboratory experimentation but naturalistic inquiry and action research, as described by authors such as Lincoln, Guba and Argyris. In design cases, rigour does not mean reducing data to universal laws or claiming detached objectivity. It means building trustworthiness, being transparent about how the account was reconstructed and providing rich context. A rigorous case explains as clearly as possible the reasons behind the decisions taken and the surrounding conditions, giving readers what they need to form their own independent, situated judgement of the design described.",
+   "check_points": [
+    {
+     "domanda": "What is the main criterion for judging a design case?",
+     "risposta": "The core value of a design case is measured by its practical usefulness to the reader. Unlike scientific reports, judged mainly on methodological rigour and generalisability, a design case is judged on how well it sheds light on concrete decisions and enriches the reader's repertoire."
+    },
+    {
+     "domanda": "What does 'rigour' mean when documenting a case?",
+     "risposta": "In design cases, rigour means a transparent reconstruction and a rich, contextual account. Rather than seeking neutrality or abstract laws, rigour means giving enough detail about decisions and motives for readers to judge for themselves and trust the case."
+    },
+    {
+     "domanda": "How does naturalistic inquiry connect to documenting a design?",
+     "risposta": "Naturalistic inquiry refuses to reduce observed complexity to a single rigid perspective or an unchanging truth. This fits design cases well, where the reality of the context and the way readers' interpretations evolve are central to situated learning."
+    }
+   ]
+  },
+  {
+   "titolo": "5. Why Academic Publication Matters Across Disciplines",
+   "testo": "There is a pressing need to promote, develop and systematically publish design cases with a high level of rigour and transparency, both for ongoing professional education and for the academic community as a whole. In many established design disciplines, such as architecture, urban planning, communication design and industrial design, producing, analysing and consulting richly documented precedents is a long-standing, institutional habit. In emerging or specialised fields such as instructional design, by contrast, there is still a marked shortage of authentic, published and freely accessible precedents. Building a solid, steadily growing body of design cases that combine detailed, accurate and multidimensional descriptions of artefacts with honest, in-depth reflection on decisions, constraints and processes offers learning opportunities that abstract textbooks cannot replace, and it is decisive for the professional growth of students and novice designers. Sharing these cases in recognised journals and publications also encourages cross-fertilisation between different disciplines, making explicit the languages, cultural assumptions and logic of action of different design specialists, and so fostering deeper mutual understanding across the wider design community. Finally, from an institutional and academic point of view, making the standards of rigour for design cases explicit and refining them over time gives design knowledge its own recognised value, distinguishes it from other models of scientific knowledge and places it on an equal footing with traditional forms of academic inquiry. As Nigel Cross memorably argued, the intellectual culture of design has a duty to show that its own standards of rigour and excellence can fully match those of both the sciences and the arts.",
+   "check_points": [
+    {
+     "domanda": "Why does instructional design need published design cases?",
+     "risposta": "Instructional design has long lacked authentic, published and accessible precedents. Rigorous cases let students and professionals study the decisions of experienced colleagues, bridging the gap between abstract learning theories and the complex reality of designing instruction."
+    },
+    {
+     "domanda": "How does publishing cases encourage cross-disciplinary exchange?",
+     "risposta": "By making the contexts, languages and motives behind design choices explicit, cases let designers from different fields understand each other's moves. This dialogue lowers disciplinary barriers and makes it easier for affordances and ideas to travel between fields."
+    },
+    {
+     "domanda": "What is Nigel Cross's message about the academic standing of design?",
+     "risposta": "Nigel Cross stresses that the design community must show that its standards of intellectual rigour fully match those of the sciences and the arts. Formalising design cases is a way to assert the independent value of design knowledge in academia."
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the exact definition of a design case according to Elizabeth Boling?",
+   "back": "According to Elizabeth Boling, a design case is a detailed, accurate, concrete and in-depth description of a real artefact or experience that was intentionally designed and built in real practice. It is the primary vehicle for preserving and spreading design precedent, giving students, teachers, researchers and practitioners direct access to experiences stored in episodic memory. Its main value is that it makes the design moves and the artefact's affordances explicit, with rich, transparent and situated context, so that readers understand the reasons behind the original author's decisions and can carry those insights responsibly into future design work."
+  },
+  {
+   "front": "What does 'precedent' mean in design theory?",
+   "back": "Scholars such as Lawson and Oxman define precedent as the unique, structured, complex and situated knowledge built into an existing, known and documented design. It is kept in the designer's episodic memory as vivid memories of experiences lived directly or observed second-hand in the designed world. Precedent includes both a critical reading of the 'design moves' the original author made and the 'affordances' the artefact's form offers for solving similar or unexpected problems in future. Expert designers explore their repertoire of precedents freely and by association, finding links and innovative solutions that would never emerge from applying abstract rules mechanically."
+  },
+  {
+   "front": "How do design cases differ from research 'on' design?",
+   "back": "Research 'on' design explicitly adopts the social-science model to study designing as an empirical, human phenomenon. It asks systematic questions about designers' thinking and actions, for example what happens in their minds while they sketch, ideate or model, and it follows the standards of sampling, measurement, data analysis and generalisation of traditional science. A design case, by contrast, does not try to state universal laws about the design process or to analyse the designer's psychology. Its sole purpose is to describe in full the concrete artefact that was made, the specific decisions taken and the real motives that shaped the final design."
+  },
+  {
+   "front": "Why is Design-Based Research (DBR) not a design case?",
+   "back": "Design-Based Research uses the design process and the resulting artefact only as a means, a pretext or a methodological tool for investigating another phenomenon, mostly human learning and classroom dynamics. In typical DBR publications, the researcher's attention is almost entirely on developing, validating and refining the underlying pedagogical theory, while the detailed description of the artefact and the analysis of design choices stay in the background, brief or marginal. In a true design case, the focus and the value of the account lie exactly in the artefact's structure, its real development context and the explicit design decisions behind it."
+  },
+  {
+   "front": "What does it mean that designers use precedent 'proactively'?",
+   "back": "Proactive use of precedent is the steady, disciplined habit of expert designers to keep observing the designed world and storing episodic memories systematically, long before any conscious need or specific problem appears. Erik Stolterman describes this as a real form of 'preparation for action'. Unlike a reactive approach, in which examples are searched for only when a problem arises, the proactive designer builds up a large and varied repertoire of affordances and solutions over time, knowing they may prove decisive for future challenges that are not yet foreseen."
+  },
+  {
+   "front": "How do general theoretical principles relate to case-based reasoning?",
+   "back": "In real design practice, experts reason from concrete, specific and situated cases rather than deducing solutions from general principles or abstract rules. As Krippendorff explains, theories and general principles mainly play a protective, boundary-setting role: they tell the designer what cannot be changed and confirm the stable conditions of the context, but they cannot say which practical actions or inventive moves to make in a given situation. Relying rigidly on general principles risks creating terminological cages that distract from the artefact's real needs, which are best met by analysing and creatively adapting precedents."
+  },
+  {
+   "front": "How is the quality of a design case judged compared with a scientific paper?",
+   "back": "A traditional scientific report is judged in peer review mainly on how strictly it follows formal methodological standards and on its cumulative, generalisable contribution to theory. The quality of a design case depends mainly on its situated usefulness to the reader. That usefulness is not fixed or universal: it varies from reader to reader and changes over time for the same person, depending on context and on the challenges they face. As a result, a design case can be extremely valuable even with minimal information or without a classic scientific apparatus, as long as it sheds light on real practice and transfers usable knowledge."
+  },
+  {
+   "front": "What does 'fluidity' mean in the use of design precedent?",
+   "back": "Fluidity means that the value, meaning and potential uses drawn from a design case are not fixed or permanent. The same past experience or project can be reworked, reinterpreted and applied in completely different ways at different times, by different designers or by the same designer at later, more mature stages of their career. How the affordances and moves in a real artefact are appreciated adapts dynamically to new situations, which shows that design knowledge is a living heritage that can be renegotiated and reapplied to the problem at hand."
+  },
+  {
+   "front": "Why is there a strong need to publish design cases in instructional design?",
+   "back": "In established fields such as architecture, urban planning, graphic design and industrial design, documenting, publishing and critically discussing past projects is a long-standing, institutional habit. Instructional design, by contrast, still has a marked shortage of authentic, published and freely accessible precedents. Systematically publishing rigorous design cases is therefore essential to let students, teachers and novice designers study the real reasoning, motives and moves of experienced colleagues. It helps close the gap between abstract models of learning and the concrete, complex decisions needed to build effective learning environments and materials."
+  },
+  {
+   "front": "How do design cases contribute to the academic standing of design?",
+   "back": "Defining, formalising and rigorously publishing design cases makes it possible to distinguish design knowledge from other forms of knowledge and to give it equal standing with conventional scientific research. Echoing Nigel Cross, the design community has a duty to show that its standards of intellectual, theoretical and cultural rigour fully match those of the sciences and the arts. Dedicated peer review for design cases formalises how knowledge is passed on, makes the motives behind decisions explicit and strengthens the institutional reputation of the design disciplines."
+  }
+ ],
+ "il_super_quiz": [
+  {
+   "domanda": "A researcher designs an online course whose main goal is to study how adults process mathematical content. The final report analyses learning theory in detail and says very little about how the interface was configured. How should this study be classified?",
+   "opzioni": [
+    {
+     "testo": "As research on design, because it analyses users' cognitive processes with the scientific method of the social sciences.",
+     "corretta": false
+    },
+    {
+     "testo": "As Design-Based Research (DBR), in which the artefact serves only as a stimulus for investigating learning.",
+     "corretta": true
+    },
+    {
+     "testo": "As a short design case, focused on overall teaching effectiveness rather than on describing the object.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The correct answer is Design-Based Research, because in DBR the intellectual focus is on pedagogical theory and the artefact is only a tool or pretext for the investigation. The option about research 'on' design is a tempting trap because it mentions cognitive processes, but research on design studies the act of designing and the designer's behaviour, not students' learning. The 'short design case' option is wrong because a design case always requires an in-depth description of the artefact and of the design decisions."
+  },
+  {
+   "domanda": "Comparing research 'on' design with a design case, what is the fundamental epistemological difference in object of study and purpose?",
+   "opzioni": [
+    {
+     "testo": "Research 'on' design studies the act of designing to draw scientific generalisations, while a design case describes a real artefact and the decisions that produced it.",
+     "corretta": true
+    },
+    {
+     "testo": "Research 'on' design analyses users in context, while a design case tests the usability of an interface before launch.",
+     "corretta": false
+    },
+    {
+     "testo": "Research 'on' design builds process models for the future, while a design case collects summative evaluations to validate principles.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The first option is correct: research 'on' design uses the social-science model to study how designers work and state general laws, while a design case documents the situated detail of a real artefact. The second option confuses research 'on' design with research 'in' design (usability and context analysis). The third mixes up design and development research with validation studies, giving the design case an evaluative purpose it does not have."
+  },
+  {
+   "domanda": "A developer browses architecture websites every day, studying the structure of buildings and noting spatial solutions, even though right now they only work on management software. Which dynamic of precedent use is this, according to Stolterman?",
+   "opzioni": [
+    {
+     "testo": "A reactive requirements analysis, aimed at solving immediate problems by studying competing products.",
+     "corretta": false
+    },
+    {
+     "testo": "A formative evaluation of context, useful for validating visual affordances before development.",
+     "corretta": false
+    },
+    {
+     "testo": "Proactive storing of episodic memories, a discipline of preparation for future challenges.",
+     "corretta": true
+    }
+   ],
+   "spiegazione": "The correct answer is the proactive use of precedent, which Stolterman describes as preparation for action: the professional keeps collecting episodic knowledge before any need appears. The first option is wrong because it confuses this attitude with reactive search, which happens only after a specific problem arises. The second misapplies a term from research 'in' design (formative evaluation) to a broad, open-ended habit of observation."
+  },
+  {
+   "domanda": "Why can a design case made of a single detailed photograph of a designed space still be highly valuable?",
+   "opzioni": [
+    {
+     "testo": "Because expert designers, immersed in practice, can read the moves and affordances directly from the image.",
+     "corretta": true
+    },
+    {
+     "testo": "Because single images guarantee more methodological rigour and neutrality than written accounts.",
+     "corretta": false
+    },
+    {
+     "testo": "Because a photograph lets you extract general theoretical rules that apply unchanged to any new project.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The correct option explains that experts have a rich repertoire that lets them interpret at once the affordances and design moves contained in a representative image. The second option is a trap: it credits the image with neutral methodological rigour, while a case's value lies in its usefulness to the reader, not in formal rigour. The third is wrong because precedent is concrete and situated, not a source of general rules."
+  },
+  {
+   "domanda": "In an instructional design company, a team decides to apply one learning theory rigidly to define every step of a learning platform. What problem do Krippendorff and Archer point out in this approach?",
+   "opzioni": [
+    {
+     "testo": "Theoretical principles have no scientific validity unless summative validation studies confirm them first.",
+     "corretta": false
+    },
+    {
+     "testo": "General principles set constraints but not the practical actions to take, and risk creating misleading terminological cages.",
+     "corretta": true
+    },
+    {
+     "testo": "Applying theories prevents objective measurement of the results students achieve during testing.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The correct answer reflects Krippendorff and Archer's position: general principles warn about constraints that cannot be changed, but they do not prescribe concrete moves and can pull attention away from what matters in the artefact. The first option mentions validation studies but wrongly claims that theories have no scientific value. The third shifts attention to measuring results, a summative-evaluation topic that is irrelevant to the critique of applying principles rigidly in design."
+  },
+  {
+   "domanda": "What is the fundamental difference between how a traditional scientific paper and a design case are judged?",
+   "opzioni": [
+    {
+     "testo": "A scientific paper is judged on how readable its narrative is, while a design case must demonstrate universal laws.",
+     "corretta": false
+    },
+    {
+     "testo": "A scientific paper is judged only after publication, while a design case must pass a peer review based on statistics.",
+     "corretta": false
+    },
+    {
+     "testo": "A scientific paper is judged on rigour and contribution to theory, while a design case is judged on its usefulness to the reader.",
+     "corretta": true
+    }
+   ],
+   "spiegazione": "The correct answer shows that traditional science judges contributions on methodological rigour and theoretical replicability, while a design case's value lies in its practical usefulness, which varies with the reader's context. The first option reverses the roles, giving the design case the search for universal laws. The second introduces wrong ideas about when evaluation happens and about statistical metrics in design cases."
+  },
+  {
+   "domanda": "A teacher reworks a real project, simplifying its story to create a fictional problem scenario for students to analyse. Why is this text not a design case?",
+   "opzioni": [
+    {
+     "testo": "Because it is a teaching case: having been adapted or invented, it lacks the authenticity of real precedent.",
+     "corretta": true
+    },
+    {
+     "testo": "Because the simplified story makes it impossible to run usability tests and formative evaluations in the field.",
+     "corretta": false
+    },
+    {
+     "testo": "Because the written account contains no drawings or high-resolution images of the artefact.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The first option is correct: teaching cases are scenarios created or adapted for teaching purposes; they help students reflect but are not authentic precedent. The second option brings in usability testing, which belongs to research 'in' design and is not why the scenario lacks authenticity. The third focuses on the absence of images, ignoring that the real difference is the fictional origin of the story."
+  },
+  {
+   "domanda": "How do the principles of naturalistic inquiry and action research redefine rigour in a design case?",
+   "opzioni": [
+    {
+     "testo": "By replacing the description of the artefact with a statistical analysis of the design team's behaviour.",
+     "corretta": false
+    },
+    {
+     "testo": "By focusing rigour on transparency, rich context and building the reader's trust.",
+     "corretta": true
+    },
+    {
+     "testo": "By guaranteeing the researcher's complete neutrality and removing every subjective interpretation of the process.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The correct answer draws on Lincoln, Guba and Argyris: in design cases, rigour moves away from claims of objectivity towards situated transparency, trustworthiness and rich context for the reader. The first option is wrong because statistical behavioural analysis belongs to the social sciences. The third is a subtle trap: it invokes the positivist ideal of 'complete neutrality', which both naturalistic inquiry and action research reject."
+  },
+  {
+   "domanda": "A designer studies a ten-year-old design case about a public building and borrows a lighting solution for the interface of a mobile app. Which property of precedent does this show?",
+   "opzioni": [
+    {
+     "testo": "Linearity, because past technical choices are transferred mechanically to the new medium.",
+     "corretta": false
+    },
+    {
+     "testo": "Generalisability, because the case proves a lighting rule to be universally valid.",
+     "corretta": false
+    },
+    {
+     "testo": "Fluidity, because a design's affordances can be reinterpreted in completely different contexts and fields.",
+     "corretta": true
+    }
+   ],
+   "spiegazione": "The correct option shows fluidity: the affordances of a case can be reworked at different times, in different fields and in ways the original never intended. The first option says 'linearity', but the use of precedent is synthetic and associative, not mechanical. The second mistakes creative adaptation for theoretical generalisability, while the designer's reasoning stays concrete and situated."
+  },
+  {
+   "domanda": "According to Nigel Cross, what is a key reason to promote the academic publication of rigorous design cases?",
+   "opzioni": [
+    {
+     "testo": "To show that the standards of rigour of design culture match those of the sciences and the arts.",
+     "corretta": true
+    },
+    {
+     "testo": "To replace theoretical research with commercial catalogues and do away with academic peer review.",
+     "corretta": false
+    },
+    {
+     "testo": "To provide unified prescriptive models that guarantee the success of any instructional design project.",
+     "corretta": false
+    }
+   ],
+   "spiegazione": "The first option is correct: Nigel Cross argues that design must show standards of intellectual rigour equal to those of the sciences and the arts to legitimise its own knowledge. The second is clearly wrong, since peer review is exactly what refines those standards. The third credits cases with 'unified prescriptive models', an idea contrary to the non-prescriptive nature of precedent."
+  }
+ ],
+ "mappa": {
+  "titolo": "The Need for Design Cases: Disseminating Design Knowledge",
+  "rami": [
+   {
+    "tema": "What a design case is",
+    "sotto": [
+     "A vehicle for spreading precedent knowledge",
+     "A description of a real artefact or experience",
+     "Knowledge kept in designers' episodic memory",
+     "Formats range from one image to whole books"
+    ]
+   },
+   {
+    "tema": "How it differs from other research",
+    "sotto": [
+     "Not social research on designers' minds",
+     "Not formative or usability evaluation",
+     "Not teaching cases invented for students",
+     "Focused on the artefact, not on general theory"
+    ]
+   },
+   {
+    "tema": "How precedent is used in design",
+    "sotto": [
+     "Proactive observation and steady collecting",
+     "Synthetic, combined reuse of past solutions",
+     "Situated, concrete reasoning driven by cases",
+     "Flexible, fluid reuse over time"
+    ]
+   },
+   {
+    "tema": "What rigour means in design cases",
+    "sotto": [
+     "Transparent, accurate account of decisions",
+     "Trustworthiness modelled on naturalistic inquiry",
+     "Detailed context for choices and constraints",
+     "Explicit reflection on the design process"
+    ]
+   },
+   {
+    "tema": "Why publishing cases matters",
+    "sotto": [
+     "Builds practical expertise for novices and experts",
+     "Cross-fertilisation between disciplines",
+     "Academic recognition of design knowledge",
+     "Shared understanding of motives and languages"
+    ]
+   }
+  ]
+ },
+ "assistente_ia": {
+  "nome": "AI Assistant",
+  "sottotesto": "Ask questions about this lesson only. Available on the full service.",
+  "url": ""
+ }
+}

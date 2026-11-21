@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css><style>
+body{background:#121D4F;color:#fff}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 80% at 62% 40%,#2A4396,transparent 70%)}
+.map{position:absolute;left:23vw;top:-9vh;width:86vw;aspect-ratio:1000/820}
+.map>img{width:100%;height:100%;opacity:.55}
+.dot{position:absolute;width:10px;height:10px;margin:-5px;border-radius:50%;background:#fff}
+.dot b{position:absolute;left:14px;top:-6px;font:700 11px Manrope;color:rgba(255,255,255,.7);white-space:nowrap}
+.dot.on{background:#48F89B;box-shadow:0 0 0 8px rgba(72,248,155,.22)}
+.lens{position:absolute;width:23vw;aspect-ratio:102.27/148.25;transform:translate(-112%,-62%);-webkit-mask:url(../img/brand/erua-mark.svg) center/contain no-repeat;background:url(../img/campus/unimc.jpg) center/cover}
+.cap{position:absolute;transform:translate(26px,-64px);font:700 13px Manrope;white-space:nowrap;padding-left:14px;border-left:2px solid #48F89B;line-height:1.5}.cap small{display:block;font-weight:500;color:rgba(255,255,255,.7)}
+svg.net{position:absolute;inset:0;width:100%;height:100%}svg.net path{fill:none;stroke:#48F89B;stroke-width:.2;opacity:.6}
+.t{position:absolute;left:44px;bottom:44px}
+.t img{height:64px;margin-bottom:22px;display:block}
+.t h1{font-size:8.6vw}.t h1 em{font-style:normal;color:#48F89B}
+.t p{margin:26px 0 30px;font:500 24px 'Bricolage Grotesque';letter-spacing:-.02em;color:rgba(255,255,255,.85)}
+</style>
+<div class=top><span></span><span>English<span>☾</span><span class=pill style="background:#fff;color:#121D4F">Sign in</span></span></div>
+<div class=map><img src=../img/brand/europe.svg><svg class=net viewBox="0 0 100 82" preserveAspectRatio=none>
+<path d="M58.57 44.5 Q50 36 42.86 32.9"/><path d="M42.86 32.9 Q52 28 58.65 25.9"/><path d="M58.65 25.9 Q63 26 66.7 25.1"/><path d="M66.7 25.1 Q70 22 70.8 19"/><path d="M58.57 44.5 Q66 46 73.27 43.9"/><path d="M73.27 43.9 Q77 46 79.69 50"/><path d="M42.86 32.9 Q22 46 8.13 70"/></svg>
+<i class=dot style="left:42.86%;top:40.14%"><b>Saint-Denis</b></i><i class=dot style="left:8.13%;top:85.34%"><b>Las Palmas</b></i><i class=dot style="left:58.65%;top:31.56%"><b>Frankfurt (Oder)</b></i><i class=dot style="left:66.7%;top:30.59%"><b>Warsaw</b></i><i class=dot style="left:70.8%;top:23.22%"><b>Vilnius</b></i><i class=dot style="left:73.27%;top:53.5%"><b>Sofia</b></i><i class=dot style="left:79.69%;top:60.98%"><b>Mytilene</b></i>
+<i class="dot on" style="left:58.57%;top:54.24%"></i><div class=lens style="left:58.57%;top:54.24%"></div><div class=cap style="left:58.57%;top:54.24%">University of Macerata<small>Macerata, Italy · 43.30° N 13.45° E</small></div></div>
+<div class=t><img src=../img/brand/erua-logo-dark.svg><h1 class=d>Open<br><em>Knowledge</em></h1><p>One lesson in. Every learner reached.</p><span class=go>Start <i>→</i></span></div>

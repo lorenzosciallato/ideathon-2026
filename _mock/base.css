@@ -1,0 +1,10 @@
+@import url(../css/manrope.css);
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+.d{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;letter-spacing:-.05em;line-height:.84}
+.top{position:fixed;top:0;left:0;right:0;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;z-index:9;font-weight:700;font-size:13px}
+.top img{height:36px}.top span{display:flex;gap:26px;align-items:center}
+.pill{padding:12px 20px;border-radius:99px}
+.go{display:inline-flex;align-items:center;gap:16px;height:64px;padding:0 10px 0 30px;border-radius:99px;background:#48F89B;color:#121D4F;font:700 19px 'Bricolage Grotesque'}
+.go i{width:44px;height:44px;border-radius:50%;background:#121D4F;display:grid;place-items:center;color:#48F89B;font-style:normal;font-size:20px}

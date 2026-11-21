@@ -1,0 +1,178 @@
+{
+ "titolo_lezione": "Foundations: This Is Your Brain",
+ "sottotitolo": "How the mind can be what the brain does: from Descartes' dualism to neurons, the parts of the brain and the hard problem of consciousness.",
+ "orientamento": {
+  "obiettivi": [
+   "Explain what dualism is and the two arguments Descartes gave for it.",
+   "Give the three reasons why science now holds that the mind is what the brain does.",
+   "Describe how a neuron works and how neurons talk to each other through neurotransmitters.",
+   "Name the main parts of the brain and what the study of brain damage reveals about them.",
+   "Discuss the hard problem of consciousness and the tension between science and free will."
+  ],
+  "concetto_fondamentale": "Everything we call the mind, from memories and choices to love and morality, is the activity of a physical brain: about a hundred billion nerve cells exchanging chemical signals. This is Francis Crick's \"astonishing hypothesis\".",
+  "nota_extra": "This is an example lesson built from a real lecture: Paul Bloom, Introduction to Psychology (PSYC 110), Open Yale Courses, licence CC BY-NC-SA 3.0. The same lesson appears under every course of this demo.",
+  "domande_autovalutazione": [
+   "What is Crick's astonishing hypothesis, in one sentence?",
+   "Why did Descartes think a machine could never use language the way people do?",
+   "Which everyday habits of language and storytelling show that common sense is dualist?",
+   "What is an existence proof, and why does it weaken Descartes' position?",
+   "What happens at a synapse, and what is the difference between an agonist and an antagonist?",
+   "Why is the size of a body part on the motor map not the same as its real size?",
+   "What is the hard problem of consciousness?"
+  ]
+ },
+ "punti_chiave": [
+  {
+   "id": "dualismo",
+   "titolo_breve": "1. Dualism",
+   "sottotitolo": "Common sense says we are souls that live in bodies.",
+   "titolo_esteso": "1. Dualism and Descartes",
+   "testo_modale": "<p><strong>Dualism</strong> is the view that a person is made of two separate things: a physical body and an immaterial mind or soul. It runs through almost every religion and through philosophy from Plato onwards.</p><p>Its best-known defender, <strong>René Descartes</strong>, gave two arguments:</p><ul><li><strong>Behaviour:</strong> machines only react, like the water-powered statues in the royal gardens, while humans can act freely and creatively, for example in the way they use language.</li><li><strong>Doubt:</strong> he could doubt he had a body, but not that he was thinking. So the thinking self must be something different from the body.</li></ul>"
+  },
+  {
+   "id": "consenso",
+   "titolo_breve": "2. The mind is what the brain does",
+   "sottotitolo": "Three reasons science rejects dualism.",
+   "titolo_esteso": "2. The scientific consensus against dualism",
+   "testo_modale": "<p>Today psychologists and neuroscientists agree that <strong>the mind is what the brain does</strong>, just as computing is what a computer does. Three reasons:</p><ul><li><strong>Dualism explains nothing:</strong> saying that learning or mental illness happen in a non-physical realm stops the inquiry, and no one can say how a soul would connect to a body.</li><li><strong>Existence proof:</strong> machines now play chess and handle symbols, so physical things clearly can do clever things.</li><li><strong>Evidence from the brain:</strong> injuries, illnesses and drugs change the mind, and brain scans show different areas at work for different mental tasks.</li></ul>"
+  },
+  {
+   "id": "neurone",
+   "titolo_breve": "3. The neuron",
+   "sottotitolo": "The basic building block of thought.",
+   "titolo_esteso": "3. Neurons, synapses and neurotransmitters",
+   "testo_modale": "<p>A <strong>neuron</strong> collects signals through its <strong>dendrites</strong>, adds them up in the <strong>cell body</strong> and, past a threshold, fires along its <strong>axon</strong>, which is wrapped in an insulating <strong>myelin sheath</strong>.</p><ul><li>Firing is <strong>all or nothing</strong>; intensity is coded by how many neurons fire and how often.</li><li>Neurons do not touch: they pass <strong>neurotransmitters</strong> across a tiny gap, the <strong>synapse</strong>.</li><li><strong>Agonists</strong> boost a neurotransmitter, <strong>antagonists</strong> block it. This is how many medicines and drugs act on the mind.</li></ul>"
+  },
+  {
+   "id": "parti",
+   "titolo_breve": "4. The parts of the brain",
+   "sottotitolo": "From the medulla to the cortex, and what damage teaches us.",
+   "titolo_esteso": "4. Parts of the brain and the two hemispheres",
+   "testo_modale": "<p>Deep <strong>subcortical structures</strong> keep us alive: the medulla (heartbeat and breathing), the cerebellum (balance and coordination), the hypothalamus (hunger, thirst, sleep). The wrinkled <strong>cortex</strong>, about 80% of the human brain, is divided into frontal, parietal, occipital and temporal lobes.</p><ul><li>The motor and sensory cortex hold <strong>maps of the body</strong>.</li><li>Damage reveals functions: <strong>apraxia</strong>, <strong>agnosia</strong>, <strong>aphasia</strong>.</li><li>The two <strong>hemispheres</strong> cross over and are joined by the <strong>corpus callosum</strong>.</li></ul>"
+  }
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {
+   "titolo": "1. The Astonishing Hypothesis and Dualism",
+   "testo": "The lecture opens with an idea that the Nobel Prize-winning biologist Francis Crick called the astonishing hypothesis: our joys and sorrows, memories and ambitions, our sense of identity and our free will are nothing more than the behaviour of a vast assembly of nerve cells and the molecules around them. Most people find this hard to believe, because most people are dualists. Dualism is the doctrine that a person is made of two separate things, a material body and an immaterial mind or soul. It appears in nearly every religion and in philosophy from Plato onwards, and its clearest defender was René Descartes. Descartes accepted that animals are machines, which he called beast machines, but argued that humans are different. His first argument came from behaviour. In the royal gardens of France, water-powered statues moved when visitors stepped on hidden panels, and our reflexes work in a similar way. But humans are not limited to reflexes: we act in coordinated, creative and spontaneous ways, above all in how we use language, and no machine could do that. His second argument came from the method of doubt. Descartes found he could doubt almost everything, even that he had a body, since an evil demon might be deceiving him, the same worry behind the film The Matrix. The one thing he could not doubt was that he was thinking. From this he concluded that the thinking self is a substance entirely distinct from the body.",
+   "check_points": [
+    {"domanda": "What does Crick's astonishing hypothesis claim?", "risposta": "That everything we think of as ourselves, including identity and free will, is the behaviour of a vast assembly of nerve cells and their molecules."},
+    {"domanda": "What is dualism?", "risposta": "The doctrine that a person is made of two separate things: a material body and an immaterial mind or soul."},
+    {"domanda": "What did Descartes conclude from the method of doubt?", "risposta": "That he could doubt having a body but not that he was thinking, so the thinking self must be distinct from the body."}
+   ]
+  },
+  {
+   "titolo": "2. Why Dualism Feels Like Common Sense",
+   "testo": "Dualism is not only a philosophical position: it is built into the way we speak and the stories we tell. We say my arm and my car, but also my body and my brain, as if we were the owners of our brain rather than the brain itself. Our intuitions about personal identity point the same way. We easily follow films in which a teenager wakes up in an adult's body, or in which someone dies and is reborn as a child, and nobody leaves the cinema confused. Kafka's story opens with Gregor Samsa waking up as a giant insect, and long before that Homer told how a witch trapped the companions of Odysseus in the bodies of pigs while their minds stayed unchanged. We can imagine all this only because we think of ourselves as separate from the body we live in. We also accept that several people might share one body, as in comedies, in one popular reading of multiple personality disorder, and in the idea of possession behind exorcisms. Finally, most people in most cultures believe that a person can survive the destruction of the body, whether in heaven, in another body or in a spirit world. In one survey in Chicago, most Christians, most Jewish respondents and even most people with no religion said that they would go to heaven when they died.",
+   "check_points": [
+    {"domanda": "How does everyday language reveal dualism?", "risposta": "We say my body and my brain, as if we owned them instead of being them."},
+    {"domanda": "Why do stories of body swaps or transformations make sense to us?", "risposta": "Because we imagine the person as separate from the body, so the same person can end up in a different body."},
+    {"domanda": "What did the Chicago survey show?", "risposta": "That most people, including many with no religion, believed they would go to heaven, that is, survive the death of the body."}
+   ]
+  },
+  {
+   "titolo": "3. The Mind Is What the Brain Does",
+   "testo": "The scientific consensus today is that dualism is wrong: there is no you separate from your brain. As neuroscientists put it, the mind is what the brain does, just as computing is what a computer does. There are three reasons for this view. First, dualism has always had problems. It explains nothing, because saying that language learning or mental illness happen in a non-physical realm simply ends the inquiry, and dualists like Descartes could never say how an immaterial soul connects to a physical body, even though stubbing a toe causes pain and alcohol changes our reasoning. Second, we now have an existence proof. Descartes thought no physical object could play chess, but machines today play chess, manipulate symbols and recognise things, so physical things can clearly do clever work, and it becomes possible that we are such things. Third, there is strong evidence that the brain is involved in mental life. A blow to the head, syphilis, caffeine or alcohol all change the mind. Scanning techniques such as CAT, PET and fMRI show different areas active when we see, hear, read or produce words, and can even tell whether someone is thinking about music or solving a moral dilemma. Yet the brain itself looks unimpressive, grey and soft like an old meat loaf once it is out of the skull, which is why the aim of neuroscience is to explain how such a thing gives rise to thought.",
+   "check_points": [
+    {"domanda": "What does the phrase the mind is what the brain does mean?", "risposta": "That mental life is the activity of the brain, in the same way that computing is the activity of a computer."},
+    {"domanda": "What is the existence proof against Descartes?", "risposta": "Machines that play chess and handle symbols show that physical things can do clever work, so humans may be physical things too."},
+    {"domanda": "Which techniques show the brain at work during mental tasks?", "risposta": "Imaging methods such as CAT scans, PET and fMRI."}
+   ]
+  },
+  {
+   "titolo": "4. Neurons, Synapses and Neurotransmitters",
+   "testo": "The basic unit of the brain is the neuron. Its dendrites receive signals from other neurons; some signals are excitatory and make firing more likely, others are inhibitory and make it less likely. The cell body adds them up, and past a threshold the neuron fires along its axon, which can be very long and is wrapped in a myelin sheath that speeds up the signal. The lecture gives a figure of about a thousand billion neurons, each linked to thousands of others; current estimates put the number nearer a hundred billion, which is still an extraordinarily complex machine. Sensory neurons bring in information from the world, motor neurons tell the muscles what to do, and interneurons connect the two and do the thinking. Firing is all or nothing, like a gun, so intensity is coded by how many neurons fire and how often. Neurons do not touch: between the axon of one and the dendrite of the next there is a tiny gap, the synapse, crossed by chemicals called neurotransmitters. Many medicines and drugs work here. Agonists increase the effect of a neurotransmitter and antagonists reduce it. Curare blocks motor neurons and paralyses; alcohol first inhibits the brain's inhibitions; amphetamines raise norepinephrine; Prozac makes serotonin more available; L-DOPA raises dopamine in Parkinson's disease. Because the brain is made of slow tissue yet resists damage and works fast, it cannot be wired like a home computer: it relies on massively parallel processing, the idea behind artificial neural networks.",
+   "check_points": [
+    {"domanda": "What are the three main parts of a neuron?", "risposta": "Dendrites, which receive signals; the cell body, which adds them up; and the axon, along which the neuron fires."},
+    {"domanda": "What is the difference between an agonist and an antagonist?", "risposta": "An agonist increases the effect of a neurotransmitter; an antagonist reduces or blocks it."},
+    {"domanda": "Why can the brain not be wired like a personal computer?", "risposta": "Its tissue is slow, yet it is fast and resistant to damage, which is only possible with massively parallel processing."}
+   ]
+  },
+  {
+   "titolo": "5. The Parts of the Brain and the Hard Problem",
+   "testo": "Some actions need no brain at all, such as a newborn's sucking or pulling a limb away from pain. Deep subcortical structures keep us alive: the medulla controls heart rate and breathing, the cerebellum, with around thirty billion neurons, controls balance and coordination, and the hypothalamus governs hunger, thirst and in part sleep. Most of the interesting work happens in the cortex, the crumpled outer layer that would cover about two square feet if flattened and makes up some 80 percent of the human brain. It is divided into frontal, parietal, occipital and temporal lobes. Wilder Penfield showed that the motor and sensory cortex hold maps of the body. These maps are topographical, so neighbouring body parts sit side by side, and each part takes space according to how finely we control or feel it, which is why the tongue and face are large. Brain damage reveals other functions: apraxia ruins coordinated movement, agnosia takes away recognition of objects or faces, aphasia attacks language, as in Paul Broca's patient who could only say tan. The two hemispheres differ: language usually sits on the left, each side controls the opposite half of the body, and the corpus callosum connects them. The lecture ends with humility. Treating the mind as a computer explains a lot, but not the hard problem of consciousness, how tissue gives rise to feeling. And a mechanistic view of the mind sits uneasily with free will and responsibility: we can reject science, reject those values, or try to reconcile the two.",
+   "check_points": [
+    {"domanda": "What do the medulla, the cerebellum and the hypothalamus do?", "risposta": "The medulla controls heart rate and breathing, the cerebellum balance and coordination, the hypothalamus hunger, thirst and in part sleep."},
+    {"domanda": "Why are the tongue and face so large on the body maps of the cortex?", "risposta": "Because space on the map depends on how finely we control or feel a body part, not on its real size."},
+    {"domanda": "What is the hard problem of consciousness?", "risposta": "Explaining how physical brain tissue gives rise to subjective experience and feeling."}
+   ]
+  }
+ ],
+ "flashcards": [
+  {"front": "What is Francis Crick's astonishing hypothesis?", "back": "That our joys, sorrows, memories, identity and free will are no more than the behaviour of a vast assembly of nerve cells and their molecules."},
+  {"front": "What is dualism?", "back": "The view that a person is two separate things: a material body and an immaterial mind or soul."},
+  {"front": "What were Descartes' two arguments for dualism?", "back": "Behaviour: humans act creatively, for example with language, while machines only react. Doubt: he could doubt his body but not that he was thinking."},
+  {"front": "What does the mind is what the brain does mean?", "back": "Mental life is the activity of the brain, as computing is the activity of a computer."},
+  {"front": "What is an existence proof in this lecture?", "back": "Machines that play chess and handle symbols prove that physical things can do intelligent work."},
+  {"front": "What happens at a synapse?", "back": "The axon of one neuron releases neurotransmitters across a tiny gap to the dendrites of the next."},
+  {"front": "How is intensity coded if firing is all or nothing?", "back": "By the number of neurons firing and by how often they fire."},
+  {"front": "Agonist or antagonist: what is the difference?", "back": "An agonist boosts the effect of a neurotransmitter; an antagonist reduces or blocks it."},
+  {"front": "What are apraxia, agnosia and aphasia?", "back": "Apraxia: loss of coordinated movement. Agnosia: loss of recognition of objects or faces. Aphasia: a disorder of language."},
+  {"front": "What is the hard problem of consciousness?", "back": "Explaining how physical tissue gives rise to subjective experience."}
+ ],
+ "il_super_quiz": [
+  {"domanda": "According to Descartes, what separates humans from machines?", "opzioni": [
+   {"testo": "Humans have bodies made of flesh, machines do not.", "corretta": false},
+   {"testo": "Humans can act creatively and spontaneously, for example in how they use language.", "corretta": true},
+   {"testo": "Humans react faster than any machine.", "corretta": false}],
+   "spiegazione": "Descartes accepted that bodies work like machines. What machines lack, he argued, is free and creative action, such as choosing what to say."},
+  {"domanda": "What was the one thing Descartes could not doubt?", "opzioni": [
+   {"testo": "That he had a body.", "corretta": false},
+   {"testo": "That God exists.", "corretta": false},
+   {"testo": "That he was thinking.", "corretta": true}],
+   "spiegazione": "Doubting that you are thinking is itself a thought, so it refutes itself. Descartes used this to separate the thinking mind from the body."},
+  {"domanda": "A friend says: I own my brain, just like I own my car. Which idea does this way of speaking reveal?", "opzioni": [
+   {"testo": "Dualism.", "corretta": true},
+   {"testo": "Parallel processing.", "corretta": false},
+   {"testo": "Lateralisation.", "corretta": false}],
+   "spiegazione": "Talking about my brain as a possession treats the self as something separate from the brain, which is the dualist intuition."},
+  {"domanda": "Why does a chess-playing computer weaken Descartes' position?", "opzioni": [
+   {"testo": "It shows that computers have souls.", "corretta": false},
+   {"testo": "It is an existence proof that physical things can do intelligent work.", "corretta": true},
+   {"testo": "It shows that chess does not need intelligence.", "corretta": false}],
+   "spiegazione": "Descartes thought no physical object could play chess. Machines that do it show that physical systems can be clever, so humans might be physical too."},
+  {"domanda": "Which part of the neuron receives signals from other neurons?", "opzioni": [
+   {"testo": "The axon.", "corretta": false},
+   {"testo": "The myelin sheath.", "corretta": false},
+   {"testo": "The dendrites.", "corretta": true}],
+   "spiegazione": "Dendrites receive signals; the cell body adds them up; the neuron fires along the axon, which the myelin sheath insulates."},
+  {"domanda": "A neuron fires the same way whether it is pushed a little or a lot. How does the brain tell a light touch from a strong one?", "opzioni": [
+   {"testo": "By how many neurons fire and how often they fire.", "corretta": true},
+   {"testo": "By how strongly each single neuron fires.", "corretta": false},
+   {"testo": "By how long the axon is.", "corretta": false}],
+   "spiegazione": "Firing is all or nothing, like a gun. Intensity is coded by the number of neurons firing and the frequency of firing."},
+  {"domanda": "Why does alcohol make people less inhibited if it is an inhibitory drug?", "opzioni": [
+   {"testo": "Because it excites the whole brain.", "corretta": false},
+   {"testo": "Because it first inhibits the parts of the brain that hold behaviour back.", "corretta": true},
+   {"testo": "Because it raises dopamine.", "corretta": false}],
+   "spiegazione": "Alcohol inhibits the inhibitory parts of the brain, largely in the frontal lobes. In larger amounts it also inhibits the excitatory parts."},
+  {"domanda": "Which drug works by raising the supply of dopamine in Parkinson's disease?", "opzioni": [
+   {"testo": "Curare.", "corretta": false},
+   {"testo": "Prozac.", "corretta": false},
+   {"testo": "L-DOPA.", "corretta": true}],
+   "spiegazione": "Parkinson's involves too little dopamine; L-DOPA increases it. Prozac acts on serotonin, curare blocks motor neurons."},
+  {"domanda": "A patient can see perfectly well but cannot recognise the faces of family members. What is the most likely condition?", "opzioni": [
+   {"testo": "Prosopagnosia.", "corretta": true},
+   {"testo": "Apraxia.", "corretta": false},
+   {"testo": "Aphasia.", "corretta": false}],
+   "spiegazione": "Prosopagnosia is a form of agnosia, the loss of recognition with intact eyes. Apraxia affects coordinated movement, aphasia affects language."},
+  {"domanda": "What is the hard problem of consciousness?", "opzioni": [
+   {"testo": "Building a computer that can recognise faces.", "corretta": false},
+   {"testo": "Locating language in the left hemisphere.", "corretta": false},
+   {"testo": "Explaining how physical brain tissue gives rise to subjective experience.", "corretta": true}],
+   "spiegazione": "Computers can solve many tasks the mind solves, but it is still unclear how any physical process produces feeling. That gap is the hard problem."}
+ ],
+ "mappa": {
+  "titolo": "Foundations: This Is Your Brain",
+  "rami": [
+   {"tema": "Dualism", "sotto": ["Body and soul as two things", "Descartes: behaviour and doubt", "Built into language and stories", "Belief in life after death"]},
+   {"tema": "The scientific view", "sotto": ["The mind is what the brain does", "Dualism explains nothing", "Existence proof: thinking machines", "Evidence from injuries and scans"]},
+   {"tema": "Neurons", "sotto": ["Dendrites, cell body, axon", "All-or-nothing firing", "Synapses and neurotransmitters", "Agonists and antagonists"]},
+   {"tema": "Parts of the brain", "sotto": ["Medulla, cerebellum, hypothalamus", "Cortex and its four lobes", "Body maps", "Apraxia, agnosia, aphasia"]},
+   {"tema": "Open questions", "sotto": ["Two hemispheres, corpus callosum", "The hard problem of consciousness", "Free will and responsibility"]}
+  ]
+ },
+ "assistente_ia": {"nome": "AI Assistant", "sottotesto": "Ask questions about this lesson only. Available on the full service.", "url": ""}
+}

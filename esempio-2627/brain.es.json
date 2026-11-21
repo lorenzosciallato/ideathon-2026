@@ -1,0 +1,148 @@
+{
+ "titolo_lezione": "Fundamentos: este es tu cerebro",
+ "sottotitolo": "Cómo la mente puede ser lo que hace el cerebro: del dualismo de Descartes a las neuronas, las partes del cerebro y el problema difícil de la conciencia.",
+ "orientamento": {
+  "obiettivi": [
+   "Explicar qué es el dualismo y los dos argumentos con los que Descartes lo defendía.",
+   "Dar las tres razones por las que hoy la ciencia sostiene que la mente es lo que hace el cerebro.",
+   "Describir cómo funciona una neurona y cómo se comunican las neuronas mediante neurotransmisores.",
+   "Nombrar las principales partes del cerebro y lo que el estudio de las lesiones revela sobre ellas.",
+   "Debatir el problema difícil de la conciencia y la tensión entre ciencia y libre albedrío."
+  ],
+  "concetto_fondamentale": "Todo lo que llamamos mente, desde los recuerdos y las decisiones hasta el amor y la moral, es la actividad de un cerebro físico: unos cien mil millones de células nerviosas que intercambian señales químicas. Es la \"hipótesis asombrosa\" de Francis Crick.",
+  "nota_extra": "Esta es una lección de ejemplo construida a partir de una clase real: Paul Bloom, Introducción a la psicología (PSYC 110), Open Yale Courses, licencia CC BY-NC-SA 3.0. La misma lección aparece en todos los cursos de esta demo.",
+  "domande_autovalutazione": [
+   "¿Qué es, en una frase, la hipótesis asombrosa de Crick?",
+   "¿Por qué pensaba Descartes que una máquina nunca podría usar el lenguaje como las personas?",
+   "¿Qué hábitos del lenguaje y de los relatos muestran que el sentido común es dualista?",
+   "¿Qué es una prueba de existencia y por qué debilita la postura de Descartes?",
+   "¿Qué ocurre en una sinapsis y qué diferencia hay entre un agonista y un antagonista?",
+   "¿Por qué el tamaño de una parte del cuerpo en el mapa motor no coincide con su tamaño real?",
+   "¿Qué es el problema difícil de la conciencia?"
+  ]
+ },
+ "punti_chiave": [
+  {"id": "dualismo", "titolo_breve": "1. El dualismo", "sottotitolo": "El sentido común dice que somos almas que habitan un cuerpo.", "titolo_esteso": "1. El dualismo y Descartes",
+   "testo_modale": "<p>El <strong>dualismo</strong> es la idea de que una persona está hecha de dos cosas separadas: un cuerpo físico y una mente o alma inmaterial. Recorre casi todas las religiones y la filosofía desde Platón.</p><p>Su defensor más conocido, <strong>René Descartes</strong>, daba dos argumentos:</p><ul><li><strong>La conducta:</strong> las máquinas solo reaccionan, como las estatuas movidas por agua en los jardines reales, mientras que los humanos actúan de forma libre y creativa, por ejemplo al usar el lenguaje.</li><li><strong>La duda:</strong> podía dudar de tener un cuerpo, pero no de estar pensando. Por tanto, el yo que piensa debe ser algo distinto del cuerpo.</li></ul>"},
+  {"id": "consenso", "titolo_breve": "2. La mente es lo que hace el cerebro", "sottotitolo": "Tres razones por las que la ciencia rechaza el dualismo.", "titolo_esteso": "2. El consenso científico contra el dualismo",
+   "testo_modale": "<p>Hoy psicólogos y neurocientíficos coinciden en que <strong>la mente es lo que hace el cerebro</strong>, igual que calcular es lo que hace un ordenador. Tres razones:</p><ul><li><strong>El dualismo no explica nada:</strong> decir que el aprendizaje o la enfermedad mental ocurren en un ámbito no físico detiene la investigación, y nadie sabe decir cómo se conectaría un alma con el cuerpo.</li><li><strong>Prueba de existencia:</strong> hoy las máquinas juegan al ajedrez y manejan símbolos, así que las cosas físicas pueden hacer tareas inteligentes.</li><li><strong>Las pruebas del cerebro:</strong> las lesiones, las enfermedades y las sustancias cambian la mente, y las imágenes cerebrales muestran zonas distintas activas para tareas mentales distintas.</li></ul>"},
+  {"id": "neurone", "titolo_breve": "3. La neurona", "sottotitolo": "El ladrillo básico del pensamiento.", "titolo_esteso": "3. Neuronas, sinapsis y neurotransmisores",
+   "testo_modale": "<p>Una <strong>neurona</strong> recoge señales a través de sus <strong>dendritas</strong>, las suma en el <strong>cuerpo celular</strong> y, pasado un umbral, se dispara a lo largo de su <strong>axón</strong>, envuelto en una <strong>vaina de mielina</strong> aislante.</p><ul><li>El disparo es de <strong>todo o nada</strong>; la intensidad se codifica por cuántas neuronas se disparan y con qué frecuencia.</li><li>Las neuronas no se tocan: se pasan <strong>neurotransmisores</strong> a través de un espacio diminuto, la <strong>sinapsis</strong>.</li><li>Los <strong>agonistas</strong> potencian un neurotransmisor y los <strong>antagonistas</strong> lo bloquean. Así actúan sobre la mente muchos fármacos y drogas.</li></ul>"},
+  {"id": "parti", "titolo_breve": "4. Las partes del cerebro", "sottotitolo": "Del bulbo raquídeo a la corteza, y lo que enseñan las lesiones.", "titolo_esteso": "4. Las partes del cerebro y los dos hemisferios",
+   "testo_modale": "<p>Las <strong>estructuras subcorticales</strong> profundas nos mantienen con vida: el bulbo raquídeo (latido y respiración), el cerebelo (equilibrio y coordinación), el hipotálamo (hambre, sed, sueño). La <strong>corteza</strong> plegada, cerca del 80 % del cerebro humano, se divide en lóbulos frontal, parietal, occipital y temporal.</p><ul><li>La corteza motora y la sensorial contienen <strong>mapas del cuerpo</strong>.</li><li>Las lesiones revelan funciones: <strong>apraxia</strong>, <strong>agnosia</strong>, <strong>afasia</strong>.</li><li>Los dos <strong>hemisferios</strong> se cruzan y están unidos por el <strong>cuerpo calloso</strong>.</li></ul>"}
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {"titolo": "1. La hipótesis asombrosa y el dualismo",
+   "testo": "La clase comienza con una idea que el biólogo y premio Nobel Francis Crick llamó la hipótesis asombrosa: nuestras alegrías y penas, recuerdos y ambiciones, nuestro sentido de identidad y nuestro libre albedrío no son más que el comportamiento de un enorme conjunto de células nerviosas y de las moléculas que las rodean. A la mayoría de la gente le cuesta creerlo, porque la mayoría de la gente es dualista. El dualismo es la doctrina según la cual una persona está hecha de dos cosas separadas, un cuerpo material y una mente o alma inmaterial. Aparece en casi todas las religiones y en la filosofía desde Platón, y su defensor más claro fue René Descartes. Descartes aceptaba que los animales son máquinas, a las que llamaba bestias máquina, pero sostenía que los humanos son diferentes. Su primer argumento venía de la conducta. En los jardines reales de Francia, unas estatuas movidas por agua se activaban cuando los visitantes pisaban losas ocultas, y nuestros reflejos funcionan de forma parecida. Pero los humanos no se limitan a los reflejos: actúan de forma coordinada, creativa y espontánea, sobre todo al usar el lenguaje, y ninguna máquina podría hacerlo. Su segundo argumento venía del método de la duda. Descartes descubrió que podía dudar de casi todo, incluso de tener un cuerpo, porque un genio maligno podría estar engañándolo, la misma inquietud que inspira la película Matrix. Lo único de lo que no podía dudar era de que estaba pensando. De ahí concluyó que el yo pensante es una sustancia totalmente distinta del cuerpo.",
+   "check_points": [
+    {"domanda": "¿Qué afirma la hipótesis asombrosa de Crick?", "risposta": "Que todo lo que consideramos nosotros mismos, incluidos la identidad y el libre albedrío, es el comportamiento de un enorme conjunto de células nerviosas y sus moléculas."},
+    {"domanda": "¿Qué es el dualismo?", "risposta": "La doctrina según la cual una persona está hecha de dos cosas separadas: un cuerpo material y una mente o alma inmaterial."},
+    {"domanda": "¿Qué concluyó Descartes del método de la duda?", "risposta": "Que podía dudar de tener un cuerpo pero no de estar pensando, así que el yo pensante debe ser distinto del cuerpo."}
+   ]},
+  {"titolo": "2. Por qué el dualismo parece de sentido común",
+   "testo": "El dualismo no es solo una postura filosófica: está inscrito en nuestra forma de hablar y en las historias que contamos. Decimos mi brazo y mi coche, pero también mi cuerpo y mi cerebro, como si fuéramos los dueños de nuestro cerebro y no el cerebro mismo. Nuestras intuiciones sobre la identidad personal apuntan en la misma dirección. Seguimos sin esfuerzo películas en las que una adolescente despierta en el cuerpo de una adulta, o en las que alguien muere y renace como niño, y nadie sale del cine confundido. El relato de Kafka empieza con Gregor Samsa despertando convertido en un insecto gigante, y mucho antes Homero contó cómo una hechicera encerró a los compañeros de Ulises en cuerpos de cerdo dejando intacta su mente. Podemos imaginar todo esto solo porque nos pensamos separados del cuerpo en el que vivimos. También aceptamos que varias personas puedan compartir un cuerpo, como en las comedias, en una lectura popular del trastorno de personalidad múltiple y en la idea de posesión que hay detrás de los exorcismos. Por último, en casi todas las culturas la mayoría de la gente cree que una persona puede sobrevivir a la destrucción de su cuerpo, en el cielo, en otro cuerpo o en un mundo de espíritus. En una encuesta en Chicago, la mayoría de los cristianos, la mayoría de los encuestados judíos e incluso la mayoría de las personas sin religión dijeron que irían al cielo al morir.",
+   "check_points": [
+    {"domanda": "¿Cómo revela el dualismo el lenguaje cotidiano?", "risposta": "Decimos mi cuerpo y mi cerebro, como si los poseyéramos en lugar de serlos."},
+    {"domanda": "¿Por qué tienen sentido para nosotros las historias de cambios de cuerpo o transformaciones?", "risposta": "Porque imaginamos a la persona separada del cuerpo, de modo que la misma persona puede acabar en otro cuerpo."},
+    {"domanda": "¿Qué mostró la encuesta de Chicago?", "risposta": "Que la mayoría de la gente, incluidas muchas personas sin religión, creía que iría al cielo, es decir, que sobreviviría a la muerte del cuerpo."}
+   ]},
+  {"titolo": "3. La mente es lo que hace el cerebro",
+   "testo": "El consenso científico actual es que el dualismo está equivocado: no existe un tú separado de tu cerebro. Como dicen los neurocientíficos, la mente es lo que hace el cerebro, igual que calcular es lo que hace un ordenador. Hay tres razones. Primero, el dualismo siempre ha tenido problemas. No explica nada, porque decir que el aprendizaje del lenguaje o la enfermedad mental ocurren en un ámbito no físico simplemente cierra la investigación, y dualistas como Descartes nunca supieron decir cómo un alma inmaterial se conecta con un cuerpo físico, aunque un golpe en el dedo del pie duela y el alcohol altere el razonamiento. Segundo, hoy tenemos una prueba de existencia. Descartes pensaba que ningún objeto físico podría jugar al ajedrez, pero las máquinas actuales juegan al ajedrez, manejan símbolos y reconocen cosas: las cosas físicas pueden hacer trabajo inteligente, y se vuelve posible que nosotros también lo seamos. Tercero, hay pruebas sólidas de que el cerebro interviene en la vida mental. Un golpe en la cabeza, la sífilis, la cafeína o el alcohol cambian la mente. Técnicas como la TAC, la PET y la resonancia magnética funcional muestran zonas distintas activas cuando vemos, oímos, leemos o producimos palabras, e incluso pueden indicar si alguien piensa en música o resuelve un dilema moral. Y, sin embargo, el cerebro en sí no impresiona: fuera del cráneo es gris y blando como un viejo pastel de carne, y por eso el objetivo de la neurociencia es explicar cómo algo así da lugar al pensamiento.",
+   "check_points": [
+    {"domanda": "¿Qué significa la frase la mente es lo que hace el cerebro?", "risposta": "Que la vida mental es la actividad del cerebro, igual que calcular es la actividad de un ordenador."},
+    {"domanda": "¿Cuál es la prueba de existencia contra Descartes?", "risposta": "Las máquinas que juegan al ajedrez y manejan símbolos muestran que las cosas físicas pueden hacer trabajo inteligente, así que los humanos también pueden ser cosas físicas."},
+    {"domanda": "¿Qué técnicas muestran el cerebro en acción durante las tareas mentales?", "risposta": "Métodos de imagen como la TAC, la PET y la resonancia magnética funcional."}
+   ]},
+  {"titolo": "4. Neuronas, sinapsis y neurotransmisores",
+   "testo": "La unidad básica del cerebro es la neurona. Sus dendritas reciben señales de otras neuronas; algunas señales son excitatorias y hacen más probable el disparo, otras son inhibitorias y lo hacen menos probable. El cuerpo celular las suma y, pasado un umbral, la neurona se dispara a lo largo del axón, que puede ser muy largo y está envuelto en una vaina de mielina que acelera la señal. La clase da la cifra de alrededor de un billón (un millón de millones) de neuronas, cada una conectada con miles de otras; las estimaciones actuales hablan más bien de cien mil millones, que siguen formando una máquina de una complejidad extraordinaria. Las neuronas sensoriales traen la información del mundo, las neuronas motoras dicen a los músculos qué hacer, y las interneuronas conectan ambas y se encargan de pensar. El disparo es de todo o nada, como un disparo de pistola, así que la intensidad se codifica por cuántas neuronas se disparan y con qué frecuencia. Las neuronas no se tocan: entre el axón de una y la dendrita de la siguiente hay un espacio diminuto, la sinapsis, que cruzan unas sustancias químicas llamadas neurotransmisores. Aquí actúan muchos fármacos y drogas. Los agonistas aumentan el efecto de un neurotransmisor y los antagonistas lo reducen. El curare bloquea las neuronas motoras y paraliza; el alcohol inhibe primero las inhibiciones del cerebro; las anfetaminas elevan la noradrenalina; el Prozac hace más disponible la serotonina; la L-DOPA eleva la dopamina en la enfermedad de Parkinson. Como el cerebro está hecho de un tejido lento pero resiste los daños y trabaja rápido, no puede estar cableado como un ordenador personal: se basa en un procesamiento masivamente paralelo, la idea detrás de las redes neuronales artificiales.",
+   "check_points": [
+    {"domanda": "¿Cuáles son las tres partes principales de una neurona?", "risposta": "Las dendritas, que reciben las señales; el cuerpo celular, que las suma; y el axón, a lo largo del cual se dispara la neurona."},
+    {"domanda": "¿Qué diferencia hay entre un agonista y un antagonista?", "risposta": "Un agonista aumenta el efecto de un neurotransmisor; un antagonista lo reduce o lo bloquea."},
+    {"domanda": "¿Por qué el cerebro no puede estar cableado como un ordenador personal?", "risposta": "Su tejido es lento y, aun así, es rápido y resistente a los daños, lo que solo es posible con un procesamiento masivamente paralelo."}
+   ]},
+  {"titolo": "5. Las partes del cerebro y el problema difícil",
+   "testo": "Algunas acciones no necesitan cerebro en absoluto, como la succión de un recién nacido o retirar una extremidad ante el dolor. Las estructuras subcorticales profundas nos mantienen con vida: el bulbo raquídeo controla el latido y la respiración, el cerebelo, con unos treinta mil millones de neuronas, controla el equilibrio y la coordinación, y el hipotálamo regula el hambre, la sed y en parte el sueño. Lo más interesante sucede en la corteza, la capa exterior plegada que, extendida, cubriría unos sesenta centímetros por lado y constituye cerca del 80 por ciento del cerebro humano. Se divide en lóbulos frontal, parietal, occipital y temporal. Wilder Penfield demostró que la corteza motora y la sensorial contienen mapas del cuerpo. Estos mapas son topográficos, de modo que las partes vecinas del cuerpo están juntas, y cada parte ocupa espacio según la precisión con que la controlamos o la sentimos, por eso la lengua y la cara son grandes. Las lesiones revelan otras funciones: la apraxia arruina el movimiento coordinado, la agnosia quita el reconocimiento de objetos o rostros, la afasia ataca el lenguaje, como en el paciente de Paul Broca que solo podía decir tan. Los dos hemisferios son distintos: el lenguaje suele estar a la izquierda, cada lado controla la mitad opuesta del cuerpo y el cuerpo calloso los une. La clase termina con humildad. Tratar la mente como un ordenador explica mucho, pero no el problema difícil de la conciencia: cómo un tejido da lugar a sentir. Y una visión mecanicista de la mente encaja mal con el libre albedrío y la responsabilidad: podemos rechazar la ciencia, rechazar esos valores o intentar reconciliarlos.",
+   "check_points": [
+    {"domanda": "¿Qué hacen el bulbo raquídeo, el cerebelo y el hipotálamo?", "risposta": "El bulbo controla el latido y la respiración, el cerebelo el equilibrio y la coordinación, el hipotálamo el hambre, la sed y en parte el sueño."},
+    {"domanda": "¿Por qué la lengua y la cara son tan grandes en los mapas del cuerpo de la corteza?", "risposta": "Porque el espacio en el mapa depende de la precisión con que controlamos o sentimos una parte del cuerpo, no de su tamaño real."},
+    {"domanda": "¿Qué es el problema difícil de la conciencia?", "risposta": "Explicar cómo el tejido físico del cerebro da lugar a la experiencia subjetiva y a sentir."}
+   ]}
+ ],
+ "flashcards": [
+  {"front": "¿Qué es la hipótesis asombrosa de Francis Crick?", "back": "Que nuestras alegrías, penas, recuerdos, identidad y libre albedrío no son más que el comportamiento de un enorme conjunto de células nerviosas y sus moléculas."},
+  {"front": "¿Qué es el dualismo?", "back": "La idea de que una persona son dos cosas separadas: un cuerpo material y una mente o alma inmaterial."},
+  {"front": "¿Cuáles eran los dos argumentos de Descartes a favor del dualismo?", "back": "La conducta: los humanos actúan de forma creativa, por ejemplo con el lenguaje, mientras que las máquinas solo reaccionan. La duda: podía dudar de su cuerpo, pero no de estar pensando."},
+  {"front": "¿Qué significa la mente es lo que hace el cerebro?", "back": "La vida mental es la actividad del cerebro, igual que calcular es la actividad de un ordenador."},
+  {"front": "¿Qué es una prueba de existencia en esta clase?", "back": "Las máquinas que juegan al ajedrez y manejan símbolos demuestran que las cosas físicas pueden hacer trabajo inteligente."},
+  {"front": "¿Qué ocurre en una sinapsis?", "back": "El axón de una neurona libera neurotransmisores a través de un espacio diminuto hacia las dendritas de la siguiente."},
+  {"front": "¿Cómo se codifica la intensidad si el disparo es de todo o nada?", "back": "Por el número de neuronas que se disparan y por la frecuencia de los disparos."},
+  {"front": "Agonista o antagonista: ¿qué diferencia hay?", "back": "Un agonista potencia el efecto de un neurotransmisor; un antagonista lo reduce o lo bloquea."},
+  {"front": "¿Qué son la apraxia, la agnosia y la afasia?", "back": "Apraxia: pérdida del movimiento coordinado. Agnosia: pérdida del reconocimiento de objetos o rostros. Afasia: un trastorno del lenguaje."},
+  {"front": "¿Qué es el problema difícil de la conciencia?", "back": "Explicar cómo un tejido físico da lugar a la experiencia subjetiva."}
+ ],
+ "il_super_quiz": [
+  {"domanda": "Según Descartes, ¿qué distingue a los humanos de las máquinas?", "opzioni": [
+   {"testo": "Los humanos tienen un cuerpo de carne y las máquinas no.", "corretta": false},
+   {"testo": "Los humanos actúan de forma creativa y espontánea, por ejemplo al usar el lenguaje.", "corretta": true},
+   {"testo": "Los humanos reaccionan más rápido que cualquier máquina.", "corretta": false}],
+   "spiegazione": "Descartes aceptaba que el cuerpo funciona como una máquina. Lo que les falta a las máquinas, según él, es la acción libre y creativa, como elegir qué decir."},
+  {"domanda": "¿Qué era lo único de lo que Descartes no podía dudar?", "opzioni": [
+   {"testo": "De que tenía un cuerpo.", "corretta": false},
+   {"testo": "De que Dios existe.", "corretta": false},
+   {"testo": "De que estaba pensando.", "corretta": true}],
+   "spiegazione": "Dudar de que uno piensa ya es un pensamiento, así que se refuta a sí mismo. Descartes lo usó para separar la mente que piensa del cuerpo."},
+  {"domanda": "Un amigo dice: poseo mi cerebro igual que poseo mi coche. ¿Qué idea revela esta forma de hablar?", "opzioni": [
+   {"testo": "El dualismo.", "corretta": true},
+   {"testo": "El procesamiento paralelo.", "corretta": false},
+   {"testo": "La lateralización.", "corretta": false}],
+   "spiegazione": "Hablar de mi cerebro como de una posesión trata al yo como algo separado del cerebro: es la intuición dualista."},
+  {"domanda": "¿Por qué un ordenador que juega al ajedrez debilita la postura de Descartes?", "opzioni": [
+   {"testo": "Demuestra que los ordenadores tienen alma.", "corretta": false},
+   {"testo": "Es una prueba de existencia de que las cosas físicas pueden hacer trabajo inteligente.", "corretta": true},
+   {"testo": "Demuestra que el ajedrez no requiere inteligencia.", "corretta": false}],
+   "spiegazione": "Descartes pensaba que ningún objeto físico podría jugar al ajedrez. Las máquinas que lo hacen muestran que los sistemas físicos pueden ser inteligentes, así que los humanos también podrían ser físicos."},
+  {"domanda": "¿Qué parte de la neurona recibe señales de otras neuronas?", "opzioni": [
+   {"testo": "El axón.", "corretta": false},
+   {"testo": "La vaina de mielina.", "corretta": false},
+   {"testo": "Las dendritas.", "corretta": true}],
+   "spiegazione": "Las dendritas reciben las señales; el cuerpo celular las suma; la neurona se dispara a lo largo del axón, aislado por la vaina de mielina."},
+  {"domanda": "Una neurona se dispara igual tanto si se la estimula poco como mucho. ¿Cómo distingue el cerebro un toque suave de uno fuerte?", "opzioni": [
+   {"testo": "Por cuántas neuronas se disparan y con qué frecuencia.", "corretta": true},
+   {"testo": "Por la fuerza con la que se dispara cada neurona.", "corretta": false},
+   {"testo": "Por la longitud del axón.", "corretta": false}],
+   "spiegazione": "El disparo es de todo o nada, como una pistola. La intensidad se codifica por el número de neuronas que se disparan y por la frecuencia de los disparos."},
+  {"domanda": "¿Por qué el alcohol desinhibe a las personas si es una sustancia inhibitoria?", "opzioni": [
+   {"testo": "Porque excita todo el cerebro.", "corretta": false},
+   {"testo": "Porque primero inhibe las partes del cerebro que frenan la conducta.", "corretta": true},
+   {"testo": "Porque eleva la dopamina.", "corretta": false}],
+   "spiegazione": "El alcohol inhibe las partes inhibitorias del cerebro, sobre todo en los lóbulos frontales. En cantidades mayores también inhibe las partes excitatorias."},
+  {"domanda": "¿Qué fármaco actúa aumentando el aporte de dopamina en la enfermedad de Parkinson?", "opzioni": [
+   {"testo": "El curare.", "corretta": false},
+   {"testo": "El Prozac.", "corretta": false},
+   {"testo": "La L-DOPA.", "corretta": true}],
+   "spiegazione": "El Parkinson implica muy poca dopamina; la L-DOPA la aumenta. El Prozac actúa sobre la serotonina y el curare bloquea las neuronas motoras."},
+  {"domanda": "Una paciente ve perfectamente pero no reconoce las caras de sus familiares. ¿Cuál es la condición más probable?", "opzioni": [
+   {"testo": "Prosopagnosia.", "corretta": true},
+   {"testo": "Apraxia.", "corretta": false},
+   {"testo": "Afasia.", "corretta": false}],
+   "spiegazione": "La prosopagnosia es una forma de agnosia, la pérdida del reconocimiento con los ojos intactos. La apraxia afecta al movimiento coordinado y la afasia al lenguaje."},
+  {"domanda": "¿Qué es el problema difícil de la conciencia?", "opzioni": [
+   {"testo": "Construir un ordenador capaz de reconocer caras.", "corretta": false},
+   {"testo": "Situar el lenguaje en el hemisferio izquierdo.", "corretta": false},
+   {"testo": "Explicar cómo el tejido físico del cerebro da lugar a la experiencia subjetiva.", "corretta": true}],
+   "spiegazione": "Los ordenadores resuelven muchas tareas que resuelve la mente, pero sigue sin estar claro cómo un proceso físico produce el sentir. Ese vacío es el problema difícil."}
+ ],
+ "mappa": {
+  "titolo": "Fundamentos: este es tu cerebro",
+  "rami": [
+   {"tema": "Dualismo", "sotto": ["Cuerpo y alma como dos cosas", "Descartes: conducta y duda", "Inscrito en el lenguaje y los relatos", "La creencia en la vida después de la muerte"]},
+   {"tema": "La visión científica", "sotto": ["La mente es lo que hace el cerebro", "El dualismo no explica nada", "Prueba de existencia: máquinas que piensan", "Pruebas de lesiones e imágenes"]},
+   {"tema": "Neuronas", "sotto": ["Dendritas, cuerpo celular, axón", "Disparo de todo o nada", "Sinapsis y neurotransmisores", "Agonistas y antagonistas"]},
+   {"tema": "Partes del cerebro", "sotto": ["Bulbo, cerebelo, hipotálamo", "La corteza y sus cuatro lóbulos", "Mapas del cuerpo", "Apraxia, agnosia, afasia"]},
+   {"tema": "Preguntas abiertas", "sotto": ["Dos hemisferios, cuerpo calloso", "El problema difícil de la conciencia", "Libre albedrío y responsabilidad"]}
+  ]
+ },
+ "assistente_ia": {"nome": "Asistente de IA", "sottotesto": "Haz preguntas solo sobre esta lección. Disponible en el servicio completo.", "url": ""}
+}

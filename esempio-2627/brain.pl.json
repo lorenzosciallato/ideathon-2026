@@ -1,0 +1,148 @@
+{
+ "titolo_lezione": "Podstawy: to jest twój mózg",
+ "sottotitolo": "Jak umysł może być tym, co robi mózg: od dualizmu Kartezjusza do neuronów, części mózgu i trudnego problemu świadomości.",
+ "orientamento": {
+  "obiettivi": [
+   "Wyjaśnić, czym jest dualizm, i podać dwa argumenty, którymi bronił go Kartezjusz.",
+   "Podać trzy powody, dla których nauka twierdzi dziś, że umysł jest tym, co robi mózg.",
+   "Opisać, jak działa neuron i jak neurony porozumiewają się za pomocą neuroprzekaźników.",
+   "Wymienić główne części mózgu i to, co mówi o nich badanie uszkodzeń mózgu.",
+   "Omówić trudny problem świadomości i napięcie między nauką a wolną wolą."
+  ],
+  "concetto_fondamentale": "Wszystko, co nazywamy umysłem, od wspomnień i decyzji po miłość i moralność, jest działaniem fizycznego mózgu: około stu miliardów komórek nerwowych, które wymieniają sygnały chemiczne. To „zdumiewająca hipoteza” Francisa Cricka.",
+  "nota_extra": "To lekcja przykładowa oparta na prawdziwym wykładzie: Paul Bloom, Wprowadzenie do psychologii (PSYC 110), Open Yale Courses, licencja CC BY-NC-SA 3.0. Ta sama lekcja pojawia się we wszystkich kursach tego demo.",
+  "domande_autovalutazione": [
+   "Czym jest, w jednym zdaniu, zdumiewająca hipoteza Cricka?",
+   "Dlaczego Kartezjusz uważał, że maszyna nigdy nie będzie używać języka tak jak ludzie?",
+   "Jakie nawyki językowe i opowieści pokazują, że zdrowy rozsądek jest dualistyczny?",
+   "Czym jest dowód istnienia i dlaczego osłabia stanowisko Kartezjusza?",
+   "Co dzieje się w synapsie i czym różni się agonista od antagonisty?",
+   "Dlaczego wielkość części ciała na mapie ruchowej nie odpowiada jej rzeczywistej wielkości?",
+   "Czym jest trudny problem świadomości?"
+  ]
+ },
+ "punti_chiave": [
+  {"id": "dualismo", "titolo_breve": "1. Dualizm", "sottotitolo": "Zdrowy rozsądek mówi, że jesteśmy duszami zamieszkującymi ciała.", "titolo_esteso": "1. Dualizm i Kartezjusz",
+   "testo_modale": "<p><strong>Dualizm</strong> to pogląd, że człowiek składa się z dwóch odrębnych rzeczy: fizycznego ciała i niematerialnego umysłu, czyli duszy. Przewija się przez niemal wszystkie religie i przez filozofię od czasów Platona.</p><p>Jego najsłynniejszy obrońca, <strong>René Descartes (Kartezjusz)</strong>, podawał dwa argumenty:</p><ul><li><strong>Zachowanie:</strong> maszyny tylko reagują, jak poruszane wodą posągi w królewskich ogrodach, a ludzie działają swobodnie i twórczo, na przykład posługując się językiem.</li><li><strong>Wątpienie:</strong> mógł wątpić, że ma ciało, ale nie w to, że myśli. Zatem myślące „ja” musi być czymś innym niż ciało.</li></ul>"},
+  {"id": "consenso", "titolo_breve": "2. Umysł to to, co robi mózg", "sottotitolo": "Trzy powody, dla których nauka odrzuca dualizm.", "titolo_esteso": "2. Naukowy konsensus przeciw dualizmowi",
+   "testo_modale": "<p>Dziś psycholodzy i neurobiolodzy zgadzają się, że <strong>umysł jest tym, co robi mózg</strong>, tak jak liczenie jest tym, co robi komputer. Trzy powody:</p><ul><li><strong>Dualizm niczego nie wyjaśnia:</strong> stwierdzenie, że uczenie się czy choroba psychiczna zachodzą w sferze niefizycznej, kończy badanie, a nikt nie potrafi powiedzieć, jak dusza miałaby łączyć się z ciałem.</li><li><strong>Dowód istnienia:</strong> maszyny grają dziś w szachy i przetwarzają symbole, więc rzeczy fizyczne z pewnością potrafią robić inteligentne rzeczy.</li><li><strong>Dowody z mózgu:</strong> urazy, choroby i substancje zmieniają umysł, a obrazowanie mózgu pokazuje różne aktywne obszary przy różnych zadaniach umysłowych.</li></ul>"},
+  {"id": "neurone", "titolo_breve": "3. Neuron", "sottotitolo": "Podstawowa cegiełka myślenia.", "titolo_esteso": "3. Neurony, synapsy i neuroprzekaźniki",
+   "testo_modale": "<p><strong>Neuron</strong> zbiera sygnały przez <strong>dendryty</strong>, sumuje je w <strong>ciele komórki</strong> i po przekroczeniu progu wysyła impuls wzdłuż <strong>aksonu</strong>, otoczonego izolującą <strong>osłonką mielinową</strong>.</p><ul><li>Impuls działa na zasadzie <strong>wszystko albo nic</strong>; natężenie koduje liczba pobudzonych neuronów i częstotliwość impulsów.</li><li>Neurony się nie stykają: przekazują sobie <strong>neuroprzekaźniki</strong> przez maleńką szczelinę, <strong>synapsę</strong>.</li><li><strong>Agoniści</strong> wzmacniają działanie neuroprzekaźnika, <strong>antagoniści</strong> je blokują. Tak wiele leków i substancji działa na umysł.</li></ul>"},
+  {"id": "parti", "titolo_breve": "4. Części mózgu", "sottotitolo": "Od rdzenia przedłużonego do kory, i czego uczą uszkodzenia.", "titolo_esteso": "4. Części mózgu i dwie półkule",
+   "testo_modale": "<p>Głębokie <strong>struktury podkorowe</strong> utrzymują nas przy życiu: rdzeń przedłużony (bicie serca i oddech), móżdżek (równowaga i koordynacja), podwzgórze (głód, pragnienie, sen). Pofałdowana <strong>kora</strong>, około 80% ludzkiego mózgu, dzieli się na płaty czołowy, ciemieniowy, potyliczny i skroniowy.</p><ul><li>Kora ruchowa i czuciowa zawierają <strong>mapy ciała</strong>.</li><li>Uszkodzenia ujawniają funkcje: <strong>apraksja</strong>, <strong>agnozja</strong>, <strong>afazja</strong>.</li><li>Dwie <strong>półkule</strong> działają na krzyż i łączy je <strong>ciało modzelowate</strong>.</li></ul>"}
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {"titolo": "1. Zdumiewająca hipoteza i dualizm",
+   "testo": "Wykład zaczyna się od idei, którą biolog i noblista Francis Crick nazwał zdumiewającą hipotezą: nasze radości i smutki, wspomnienia i ambicje, poczucie tożsamości i wolna wola to nic innego jak zachowanie ogromnego zbioru komórek nerwowych i otaczających je cząsteczek. Większości ludzi trudno w to uwierzyć, bo większość ludzi to dualiści. Dualizm to doktryna, według której człowiek składa się z dwóch odrębnych rzeczy, materialnego ciała i niematerialnego umysłu lub duszy. Pojawia się w niemal wszystkich religiach i w filozofii od czasów Platona, a jego najwyraźniejszym obrońcą był René Descartes. Kartezjusz przyjmował, że zwierzęta są maszynami, które nazywał zwierzętami-maszynami, ale twierdził, że ludzie są inni. Jego pierwszy argument dotyczył zachowania. W królewskich ogrodach Francji poruszane wodą posągi ożywały, gdy zwiedzający nadepnęli ukryte płyty, a nasze odruchy działają podobnie. Ludzie nie ograniczają się jednak do odruchów: działają w sposób skoordynowany, twórczy i spontaniczny, zwłaszcza posługując się językiem, a żadna maszyna by tego nie potrafiła. Drugi argument wynikał z metody wątpienia. Kartezjusz odkrył, że może wątpić niemal we wszystko, nawet w to, że ma ciało, bo zwodzić go mógłby złośliwy demon, ta sama obawa, na której opiera się film Matrix. Jedyną rzeczą, w którą nie mógł wątpić, było to, że myśli. Wywnioskował z tego, że myślące „ja” jest substancją całkowicie odrębną od ciała.",
+   "check_points": [
+    {"domanda": "Co głosi zdumiewająca hipoteza Cricka?", "risposta": "Że wszystko, co uważamy za nas samych, łącznie z tożsamością i wolną wolą, jest zachowaniem ogromnego zbioru komórek nerwowych i ich cząsteczek."},
+    {"domanda": "Czym jest dualizm?", "risposta": "Doktryną, według której człowiek składa się z dwóch odrębnych rzeczy: materialnego ciała i niematerialnego umysłu lub duszy."},
+    {"domanda": "Jaki wniosek wyciągnął Kartezjusz z metody wątpienia?", "risposta": "Że mógł wątpić, że ma ciało, ale nie w to, że myśli, więc myślące „ja” musi być odrębne od ciała."}
+   ]},
+  {"titolo": "2. Dlaczego dualizm wydaje się oczywisty",
+   "testo": "Dualizm to nie tylko stanowisko filozoficzne: jest wpisany w nasz sposób mówienia i w opowieści, które snujemy. Mówimy moje ramię i mój samochód, ale też moje ciało i mój mózg, jakbyśmy byli właścicielami mózgu, a nie samym mózgiem. Nasze intuicje dotyczące tożsamości osobowej idą w tym samym kierunku. Bez trudu śledzimy filmy, w których nastolatka budzi się w ciele dorosłej kobiety albo ktoś umiera i rodzi się na nowo jako dziecko, i nikt nie wychodzi z kina zdezorientowany. Opowiadanie Kafki zaczyna się od tego, że Gregor Samsa budzi się jako olbrzymi owad, a dużo wcześniej Homer opisał, jak czarodziejka zamknęła towarzyszy Odyseusza w ciałach świń, pozostawiając ich umysły nietknięte. Możemy to sobie wyobrazić tylko dlatego, że myślimy o sobie jako o kimś oddzielnym od ciała, w którym żyjemy. Przyjmujemy też, że kilka osób mogłoby dzielić jedno ciało, jak w komediach, w popularnym rozumieniu zaburzenia osobowości mnogiej i w idei opętania, na której opierają się egzorcyzmy. Wreszcie w niemal wszystkich kulturach większość ludzi wierzy, że człowiek może przetrwać zniszczenie ciała, w niebie, w innym ciele lub w świecie duchów. W badaniu przeprowadzonym w Chicago większość chrześcijan, większość respondentów wyznania żydowskiego, a nawet większość osób niewierzących powiedziała, że po śmierci trafi do nieba.",
+   "check_points": [
+    {"domanda": "Jak codzienny język zdradza dualizm?", "risposta": "Mówimy moje ciało i mój mózg, jakbyśmy je posiadali, zamiast nimi być."},
+    {"domanda": "Dlaczego opowieści o zamianie ciał lub przemianach mają dla nas sens?", "risposta": "Bo wyobrażamy sobie osobę jako oddzielną od ciała, więc ta sama osoba może trafić do innego ciała."},
+    {"domanda": "Co pokazało badanie w Chicago?", "risposta": "Że większość ludzi, w tym wiele osób niewierzących, sądziła, że trafi do nieba, czyli przetrwa śmierć ciała."}
+   ]},
+  {"titolo": "3. Umysł jest tym, co robi mózg",
+   "testo": "Obecny konsensus naukowy mówi, że dualizm jest błędny: nie ma ciebie oddzielnego od twojego mózgu. Jak mówią neurobiolodzy, umysł jest tym, co robi mózg, tak jak liczenie jest tym, co robi komputer. Są ku temu trzy powody. Po pierwsze, dualizm zawsze miał problemy. Niczego nie wyjaśnia, bo stwierdzenie, że nauka języka czy choroba psychiczna zachodzą w sferze niefizycznej, po prostu kończy badanie, a dualiści tacy jak Kartezjusz nigdy nie umieli powiedzieć, jak niematerialna dusza łączy się z fizycznym ciałem, choć uderzony palec boli, a alkohol zmienia rozumowanie. Po drugie, mamy dziś dowód istnienia. Kartezjusz sądził, że żaden fizyczny przedmiot nie zagra w szachy, ale dzisiejsze maszyny grają w szachy, przetwarzają symbole i rozpoznają przedmioty: rzeczy fizyczne najwyraźniej potrafią wykonywać inteligentną pracę, a więc możliwe jest, że i my jesteśmy takimi rzeczami. Po trzecie, istnieją mocne dowody, że mózg uczestniczy w życiu psychicznym. Uderzenie w głowę, kiła, kofeina czy alkohol zmieniają umysł. Techniki takie jak tomografia komputerowa, PET i funkcjonalny rezonans magnetyczny pokazują różne aktywne obszary, gdy widzimy, słyszymy, czytamy lub wypowiadamy słowa, a nawet pozwalają stwierdzić, czy ktoś myśli o muzyce, czy rozwiązuje dylemat moralny. A jednak sam mózg nie robi wrażenia: wyjęty z czaszki jest szary i miękki jak stara pieczeń rzymska, i dlatego celem neurobiologii jest wyjaśnienie, jak coś takiego rodzi myślenie.",
+   "check_points": [
+    {"domanda": "Co znaczy zdanie umysł jest tym, co robi mózg?", "risposta": "Że życie psychiczne jest działaniem mózgu, tak jak liczenie jest działaniem komputera."},
+    {"domanda": "Na czym polega dowód istnienia przeciw Kartezjuszowi?", "risposta": "Maszyny grające w szachy i przetwarzające symbole pokazują, że rzeczy fizyczne mogą wykonywać inteligentną pracę, więc ludzie też mogą być rzeczami fizycznymi."},
+    {"domanda": "Jakie techniki pokazują mózg podczas zadań umysłowych?", "risposta": "Metody obrazowania, takie jak tomografia komputerowa, PET i funkcjonalny rezonans magnetyczny."}
+   ]},
+  {"titolo": "4. Neurony, synapsy i neuroprzekaźniki",
+   "testo": "Podstawową jednostką mózgu jest neuron. Jego dendryty odbierają sygnały od innych neuronów; niektóre sygnały są pobudzające i zwiększają szansę wyładowania, inne są hamujące i ją zmniejszają. Ciało komórki je sumuje, a po przekroczeniu progu neuron wysyła impuls wzdłuż aksonu, który może być bardzo długi i jest otoczony osłonką mielinową przyspieszającą sygnał. Wykład podaje liczbę około biliona neuronów, z których każdy łączy się z tysiącami innych; dzisiejsze szacunki mówią raczej o stu miliardach, co wciąż daje niezwykle złożoną maszynę. Neurony czuciowe przekazują informacje ze świata, neurony ruchowe mówią mięśniom, co mają robić, a interneurony łączą jedne z drugimi i odpowiadają za myślenie. Impuls działa na zasadzie wszystko albo nic, jak wystrzał, więc natężenie koduje liczba pobudzonych neuronów i częstotliwość impulsów. Neurony się nie stykają: między aksonem jednego a dendrytem następnego jest maleńka szczelina, synapsa, przez którą przechodzą substancje chemiczne zwane neuroprzekaźnikami. Tu działa wiele leków i narkotyków. Agoniści zwiększają działanie neuroprzekaźnika, a antagoniści je osłabiają. Kurara blokuje neurony ruchowe i paraliżuje; alkohol najpierw hamuje zahamowania mózgu; amfetaminy zwiększają poziom noradrenaliny; Prozac zwiększa dostępność serotoniny; L-DOPA podnosi poziom dopaminy w chorobie Parkinsona. Ponieważ mózg zbudowany jest z wolnej tkanki, a mimo to jest odporny na uszkodzenia i działa szybko, nie może być okablowany jak domowy komputer: opiera się na masowo równoległym przetwarzaniu, idei, z której wyrosły sztuczne sieci neuronowe.",
+   "check_points": [
+    {"domanda": "Jakie są trzy główne części neuronu?", "risposta": "Dendryty, które odbierają sygnały; ciało komórki, które je sumuje; akson, wzdłuż którego neuron wysyła impuls."},
+    {"domanda": "Czym różni się agonista od antagonisty?", "risposta": "Agonista zwiększa działanie neuroprzekaźnika; antagonista je osłabia lub blokuje."},
+    {"domanda": "Dlaczego mózg nie może być okablowany jak komputer osobisty?", "risposta": "Jego tkanka jest wolna, a mimo to mózg jest szybki i odporny na uszkodzenia, co jest możliwe tylko dzięki masowo równoległemu przetwarzaniu."}
+   ]},
+  {"titolo": "5. Części mózgu i trudny problem",
+   "testo": "Niektóre czynności w ogóle nie wymagają mózgu, na przykład ssanie u noworodka czy cofnięcie kończyny przed bólem. Głębokie struktury podkorowe utrzymują nas przy życiu: rdzeń przedłużony kontroluje bicie serca i oddech, móżdżek, liczący około trzydziestu miliardów neuronów, kontroluje równowagę i koordynację, a podwzgórze reguluje głód, pragnienie i częściowo sen. Większość ciekawej pracy odbywa się w korze, pofałdowanej warstwie zewnętrznej, która po rozłożeniu zajęłaby mniej więcej sześćdziesiąt na sześćdziesiąt centymetrów i stanowi około 80 procent ludzkiego mózgu. Dzieli się na płaty czołowy, ciemieniowy, potyliczny i skroniowy. Wilder Penfield wykazał, że kora ruchowa i czuciowa zawierają mapy ciała. Mapy te są topograficzne, więc sąsiednie części ciała leżą obok siebie, a każda część zajmuje tyle miejsca, jak precyzyjnie ją kontrolujemy lub czujemy, dlatego język i twarz są duże. Uszkodzenia ujawniają inne funkcje: apraksja niszczy ruchy skoordynowane, agnozja odbiera rozpoznawanie przedmiotów lub twarzy, afazja uderza w język, jak u pacjenta Paula Broki, który potrafił powiedzieć tylko tan. Obie półkule się różnią: język zwykle znajduje się po lewej stronie, każda strona steruje przeciwną połową ciała, a łączy je ciało modzelowate. Wykład kończy się nutą pokory. Traktowanie umysłu jak komputera wiele wyjaśnia, ale nie trudny problem świadomości, czyli to, jak tkanka rodzi odczuwanie. A mechanistyczny obraz umysłu z trudem godzi się z wolną wolą i odpowiedzialnością: możemy odrzucić naukę, odrzucić te wartości albo próbować je pogodzić.",
+   "check_points": [
+    {"domanda": "Co robią rdzeń przedłużony, móżdżek i podwzgórze?", "risposta": "Rdzeń przedłużony kontroluje bicie serca i oddech, móżdżek równowagę i koordynację, podwzgórze głód, pragnienie i częściowo sen."},
+    {"domanda": "Dlaczego język i twarz są tak duże na mapach ciała w korze?", "risposta": "Bo miejsce na mapie zależy od tego, jak precyzyjnie kontrolujemy lub czujemy daną część ciała, a nie od jej rzeczywistej wielkości."},
+    {"domanda": "Czym jest trudny problem świadomości?", "risposta": "Wyjaśnieniem, jak fizyczna tkanka mózgu rodzi subiektywne doświadczenie i odczuwanie."}
+   ]}
+ ],
+ "flashcards": [
+  {"front": "Czym jest zdumiewająca hipoteza Francisa Cricka?", "back": "Twierdzeniem, że nasze radości, smutki, wspomnienia, tożsamość i wolna wola są tylko zachowaniem ogromnego zbioru komórek nerwowych i ich cząsteczek."},
+  {"front": "Czym jest dualizm?", "back": "Poglądem, że człowiek to dwie odrębne rzeczy: materialne ciało i niematerialny umysł lub dusza."},
+  {"front": "Jakie były dwa argumenty Kartezjusza za dualizmem?", "back": "Zachowanie: ludzie działają twórczo, na przykład posługując się językiem, a maszyny tylko reagują. Wątpienie: mógł wątpić w swoje ciało, ale nie w to, że myśli."},
+  {"front": "Co znaczy umysł jest tym, co robi mózg?", "back": "Życie psychiczne jest działaniem mózgu, tak jak liczenie jest działaniem komputera."},
+  {"front": "Czym jest dowód istnienia w tym wykładzie?", "back": "Maszyny grające w szachy i przetwarzające symbole dowodzą, że rzeczy fizyczne mogą wykonywać inteligentną pracę."},
+  {"front": "Co dzieje się w synapsie?", "back": "Akson jednego neuronu uwalnia neuroprzekaźniki przez maleńką szczelinę do dendrytów następnego."},
+  {"front": "Jak kodowane jest natężenie, skoro impuls działa na zasadzie wszystko albo nic?", "back": "Liczbą pobudzonych neuronów i częstotliwością ich impulsów."},
+  {"front": "Agonista czy antagonista: jaka jest różnica?", "back": "Agonista wzmacnia działanie neuroprzekaźnika; antagonista je osłabia lub blokuje."},
+  {"front": "Czym są apraksja, agnozja i afazja?", "back": "Apraksja: utrata ruchów skoordynowanych. Agnozja: utrata rozpoznawania przedmiotów lub twarzy. Afazja: zaburzenie języka."},
+  {"front": "Czym jest trudny problem świadomości?", "back": "Wyjaśnieniem, jak fizyczna tkanka rodzi subiektywne doświadczenie."}
+ ],
+ "il_super_quiz": [
+  {"domanda": "Co według Kartezjusza odróżnia ludzi od maszyn?", "opzioni": [
+   {"testo": "Ludzie mają ciało z krwi i kości, a maszyny nie.", "corretta": false},
+   {"testo": "Ludzie działają twórczo i spontanicznie, na przykład posługując się językiem.", "corretta": true},
+   {"testo": "Ludzie reagują szybciej niż jakakolwiek maszyna.", "corretta": false}],
+   "spiegazione": "Kartezjusz przyjmował, że ciało działa jak maszyna. Maszynom brakuje według niego swobodnego, twórczego działania, na przykład wyboru, co powiedzieć."},
+  {"domanda": "W co jako jedyne Kartezjusz nie mógł wątpić?", "opzioni": [
+   {"testo": "W to, że ma ciało.", "corretta": false},
+   {"testo": "W istnienie Boga.", "corretta": false},
+   {"testo": "W to, że myśli.", "corretta": true}],
+   "spiegazione": "Wątpienie w to, że się myśli, samo jest myślą, więc obala samo siebie. Kartezjusz użył tego, by oddzielić myślący umysł od ciała."},
+  {"domanda": "Przyjaciel mówi: mam swój mózg tak, jak mam swój samochód. Jaką ideę zdradza ten sposób mówienia?", "opzioni": [
+   {"testo": "Dualizm.", "corretta": true},
+   {"testo": "Przetwarzanie równoległe.", "corretta": false},
+   {"testo": "Lateralizację.", "corretta": false}],
+   "spiegazione": "Mówienie o moim mózgu jak o własności traktuje „ja” jako coś oddzielnego od mózgu: to intuicja dualistyczna."},
+  {"domanda": "Dlaczego komputer grający w szachy osłabia stanowisko Kartezjusza?", "opzioni": [
+   {"testo": "Pokazuje, że komputery mają duszę.", "corretta": false},
+   {"testo": "Jest dowodem istnienia, że rzeczy fizyczne mogą wykonywać inteligentną pracę.", "corretta": true},
+   {"testo": "Pokazuje, że szachy nie wymagają inteligencji.", "corretta": false}],
+   "spiegazione": "Kartezjusz sądził, że żaden fizyczny przedmiot nie zagra w szachy. Maszyny, które to robią, pokazują, że układy fizyczne mogą być inteligentne, więc i ludzie mogą być fizyczni."},
+  {"domanda": "Która część neuronu odbiera sygnały od innych neuronów?", "opzioni": [
+   {"testo": "Akson.", "corretta": false},
+   {"testo": "Osłonka mielinowa.", "corretta": false},
+   {"testo": "Dendryty.", "corretta": true}],
+   "spiegazione": "Dendryty odbierają sygnały; ciało komórki je sumuje; neuron wysyła impuls wzdłuż aksonu, izolowanego przez osłonkę mielinową."},
+  {"domanda": "Neuron wysyła taki sam impuls bez względu na siłę bodźca. Jak mózg odróżnia lekki dotyk od mocnego?", "opzioni": [
+   {"testo": "Po liczbie pobudzonych neuronów i częstotliwości impulsów.", "corretta": true},
+   {"testo": "Po sile, z jaką wysyła impuls każdy pojedynczy neuron.", "corretta": false},
+   {"testo": "Po długości aksonu.", "corretta": false}],
+   "spiegazione": "Impuls działa na zasadzie wszystko albo nic, jak wystrzał. Natężenie koduje liczba pobudzonych neuronów i częstotliwość impulsów."},
+  {"domanda": "Dlaczego alkohol znosi zahamowania, skoro jest substancją hamującą?", "opzioni": [
+   {"testo": "Bo pobudza cały mózg.", "corretta": false},
+   {"testo": "Bo najpierw hamuje te części mózgu, które powstrzymują zachowanie.", "corretta": true},
+   {"testo": "Bo zwiększa poziom dopaminy.", "corretta": false}],
+   "spiegazione": "Alkohol hamuje hamujące części mózgu, głównie w płatach czołowych. W większych ilościach hamuje też części pobudzające."},
+  {"domanda": "Który lek działa w chorobie Parkinsona, zwiększając ilość dopaminy?", "opzioni": [
+   {"testo": "Kurara.", "corretta": false},
+   {"testo": "Prozac.", "corretta": false},
+   {"testo": "L-DOPA.", "corretta": true}],
+   "spiegazione": "W chorobie Parkinsona dopaminy jest za mało; L-DOPA ją zwiększa. Prozac działa na serotoninę, kurara blokuje neurony ruchowe."},
+  {"domanda": "Pacjentka doskonale widzi, ale nie rozpoznaje twarzy bliskich. Jakie zaburzenie jest najbardziej prawdopodobne?", "opzioni": [
+   {"testo": "Prozopagnozja.", "corretta": true},
+   {"testo": "Apraksja.", "corretta": false},
+   {"testo": "Afazja.", "corretta": false}],
+   "spiegazione": "Prozopagnozja to forma agnozji, czyli utraty rozpoznawania przy sprawnych oczach. Apraksja dotyczy ruchów skoordynowanych, afazja języka."},
+  {"domanda": "Czym jest trudny problem świadomości?", "opzioni": [
+   {"testo": "Zbudowaniem komputera rozpoznającego twarze.", "corretta": false},
+   {"testo": "Umiejscowieniem języka w lewej półkuli.", "corretta": false},
+   {"testo": "Wyjaśnieniem, jak fizyczna tkanka mózgu rodzi subiektywne doświadczenie.", "corretta": true}],
+   "spiegazione": "Komputery rozwiązują wiele zadań, które rozwiązuje umysł, ale wciąż nie wiadomo, jak proces fizyczny wytwarza odczuwanie. Ta luka to trudny problem."}
+ ],
+ "mappa": {
+  "titolo": "Podstawy: to jest twój mózg",
+  "rami": [
+   {"tema": "Dualizm", "sotto": ["Ciało i dusza jako dwie rzeczy", "Kartezjusz: zachowanie i wątpienie", "Wpisany w język i opowieści", "Wiara w życie po śmierci"]},
+   {"tema": "Spojrzenie naukowe", "sotto": ["Umysł jest tym, co robi mózg", "Dualizm niczego nie wyjaśnia", "Dowód istnienia: myślące maszyny", "Dowody z urazów i obrazowania"]},
+   {"tema": "Neurony", "sotto": ["Dendryty, ciało komórki, akson", "Impuls wszystko albo nic", "Synapsy i neuroprzekaźniki", "Agoniści i antagoniści"]},
+   {"tema": "Części mózgu", "sotto": ["Rdzeń przedłużony, móżdżek, podwzgórze", "Kora i jej cztery płaty", "Mapy ciała", "Apraksja, agnozja, afazja"]},
+   {"tema": "Otwarte pytania", "sotto": ["Dwie półkule, ciało modzelowate", "Trudny problem świadomości", "Wolna wola i odpowiedzialność"]}
+  ]
+ },
+ "assistente_ia": {"nome": "Asystent AI", "sottotesto": "Zadawaj pytania tylko o tę lekcję. Dostępne w pełnej wersji serwisu.", "url": ""}
+}

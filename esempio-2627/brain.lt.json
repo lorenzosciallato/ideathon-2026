@@ -1,0 +1,148 @@
+{
+ "titolo_lezione": "Pagrindai: tai tavo smegenys",
+ "sottotitolo": "Kaip protas gali būti tai, ką daro smegenys: nuo Dekarto dualizmo iki neuronų, smegenų dalių ir sunkiosios sąmonės problemos.",
+ "orientamento": {
+  "obiettivi": [
+   "Paaiškinti, kas yra dualizmas, ir du argumentus, kuriais jį grindė Dekartas.",
+   "Nurodyti tris priežastis, kodėl mokslas šiandien teigia, kad protas yra tai, ką daro smegenys.",
+   "Apibūdinti, kaip veikia neuronas ir kaip neuronai bendrauja per neuromediatorius.",
+   "Įvardyti pagrindines smegenų dalis ir tai, ką apie jas atskleidžia smegenų pažeidimų tyrimai.",
+   "Aptarti sunkiąją sąmonės problemą ir įtampą tarp mokslo ir laisvos valios."
+  ],
+  "concetto_fondamentale": "Viskas, ką vadiname protu, nuo prisiminimų ir sprendimų iki meilės ir moralės, yra fizinių smegenų veikla: maždaug šimto milijardų nervinių ląstelių, kurios keičiasi cheminiais signalais. Tai Franciso Cricko „stulbinanti hipotezė“.",
+  "nota_extra": "Tai pavyzdinė pamoka, sukurta pagal tikrą paskaitą: Paul Bloom, Įvadas į psichologiją (PSYC 110), Open Yale Courses, licencija CC BY-NC-SA 3.0. Ta pati pamoka rodoma visuose šios demonstracijos kursuose.",
+  "domande_autovalutazione": [
+   "Kas yra Cricko stulbinanti hipotezė, vienu sakiniu?",
+   "Kodėl Dekartas manė, kad mašina niekada negalėtų vartoti kalbos taip, kaip žmonės?",
+   "Kokie kalbos ir pasakojimų įpročiai rodo, kad sveikas protas yra dualistinis?",
+   "Kas yra egzistavimo įrodymas ir kodėl jis susilpnina Dekarto poziciją?",
+   "Kas vyksta sinapsėje ir kuo agonistas skiriasi nuo antagonisto?",
+   "Kodėl kūno dalies dydis motoriniame žemėlapyje neatitinka jos tikrojo dydžio?",
+   "Kas yra sunkioji sąmonės problema?"
+  ]
+ },
+ "punti_chiave": [
+  {"id": "dualismo", "titolo_breve": "1. Dualizmas", "sottotitolo": "Sveikas protas sako, kad esame sielos, gyvenančios kūnuose.", "titolo_esteso": "1. Dualizmas ir Dekartas",
+   "testo_modale": "<p><strong>Dualizmas</strong> yra požiūris, kad žmogus sudarytas iš dviejų atskirų dalykų: fizinio kūno ir nematerialaus proto, arba sielos. Jis aptinkamas beveik visose religijose ir filosofijoje nuo Platono laikų.</p><p>Žymiausias jo gynėjas <strong>René Descartes (Dekartas)</strong> pateikė du argumentus:</p><ul><li><strong>Elgesys:</strong> mašinos tik reaguoja, kaip vandens varomos statulos karališkuosiuose soduose, o žmonės veikia laisvai ir kūrybiškai, pavyzdžiui, vartodami kalbą.</li><li><strong>Abejonė:</strong> jis galėjo abejoti, kad turi kūną, bet ne tuo, kad mąsto. Vadinasi, mąstantis „aš“ turi būti kažkas kita nei kūnas.</li></ul>"},
+  {"id": "consenso", "titolo_breve": "2. Protas yra tai, ką daro smegenys", "sottotitolo": "Trys priežastys, kodėl mokslas atmeta dualizmą.", "titolo_esteso": "2. Mokslinis sutarimas prieš dualizmą",
+   "testo_modale": "<p>Šiandien psichologai ir neuromokslininkai sutaria, kad <strong>protas yra tai, ką daro smegenys</strong>, kaip skaičiavimas yra tai, ką daro kompiuteris. Trys priežastys:</p><ul><li><strong>Dualizmas nieko nepaaiškina:</strong> teigti, kad mokymasis ar psichikos liga vyksta nefizinėje srityje, reiškia nutraukti tyrimą, ir niekas negali pasakyti, kaip siela būtų susijusi su kūnu.</li><li><strong>Egzistavimo įrodymas:</strong> šiandien mašinos žaidžia šachmatais ir apdoroja simbolius, taigi fiziniai dalykai aiškiai gali atlikti protingus darbus.</li><li><strong>Įrodymai iš smegenų:</strong> traumos, ligos ir medžiagos keičia protą, o smegenų vaizdai rodo skirtingas aktyvias sritis atliekant skirtingas protines užduotis.</li></ul>"},
+  {"id": "neurone", "titolo_breve": "3. Neuronas", "sottotitolo": "Pagrindinė mąstymo plyta.", "titolo_esteso": "3. Neuronai, sinapsės ir neuromediatoriai",
+   "testo_modale": "<p><strong>Neuronas</strong> surenka signalus per <strong>dendritus</strong>, juos sudeda <strong>ląstelės kūne</strong> ir, peržengus slenkstį, perduoda impulsą <strong>aksonu</strong>, kurį gaubia izoliuojantis <strong>mielino dangalas</strong>.</p><ul><li>Impulsas veikia principu <strong>viskas arba nieko</strong>; stiprumą koduoja tai, kiek neuronų suaktyvėja ir kaip dažnai.</li><li>Neuronai nesiliečia: jie perduoda <strong>neuromediatorius</strong> per mažytį tarpą, <strong>sinapsę</strong>.</li><li><strong>Agonistai</strong> sustiprina neuromediatorių, <strong>antagonistai</strong> jį blokuoja. Taip daugelis vaistų ir narkotikų veikia protą.</li></ul>"},
+  {"id": "parti", "titolo_breve": "4. Smegenų dalys", "sottotitolo": "Nuo pailgųjų smegenų iki žievės ir ko moko pažeidimai.", "titolo_esteso": "4. Smegenų dalys ir du pusrutuliai",
+   "testo_modale": "<p>Gilios <strong>požievinės struktūros</strong> palaiko mūsų gyvybę: pailgosios smegenys (širdies plakimas ir kvėpavimas), smegenėlės (pusiausvyra ir koordinacija), pagumburis (alkis, troškulys, miegas). Raukšlėta <strong>žievė</strong>, apie 80 % žmogaus smegenų, skirstoma į kaktinę, momeninę, pakaušinę ir smilkininę skiltis.</p><ul><li>Motorinė ir jutiminė žievė turi <strong>kūno žemėlapius</strong>.</li><li>Pažeidimai atskleidžia funkcijas: <strong>apraksija</strong>, <strong>agnozija</strong>, <strong>afazija</strong>.</li><li>Du <strong>pusrutuliai</strong> veikia sukryžmintai ir yra sujungti <strong>didžiąja jungtimi</strong>.</li></ul>"}
+ ],
+ "podcast_url": "",
+ "video_sintesi_url": "",
+ "riassuntone": [
+  {"titolo": "1. Stulbinanti hipotezė ir dualizmas",
+   "testo": "Paskaita prasideda idėja, kurią biologas ir Nobelio premijos laureatas Francis Crickas pavadino stulbinančia hipoteze: mūsų džiaugsmai ir liūdesiai, prisiminimai ir siekiai, tapatybės jausmas ir laisva valia yra ne kas kita, kaip milžiniško nervinių ląstelių ir jas supančių molekulių rinkinio elgesys. Daugumai žmonių sunku tuo patikėti, nes dauguma žmonių yra dualistai. Dualizmas yra mokymas, kad žmogus sudarytas iš dviejų atskirų dalykų, materialaus kūno ir nematerialaus proto arba sielos. Jis aptinkamas beveik visose religijose ir filosofijoje nuo Platono laikų, o aiškiausias jo gynėjas buvo René Descartes. Dekartas sutiko, kad gyvūnai yra mašinos, kurias jis vadino gyvūnais mašinomis, bet tvirtino, kad žmonės yra kitokie. Jo pirmasis argumentas kilo iš elgesio. Prancūzijos karališkuosiuose soduose vandens varomos statulos pajudėdavo, kai lankytojai užlipdavo ant paslėptų plokščių, ir mūsų refleksai veikia panašiai. Tačiau žmonės neapsiriboja refleksais: jie veikia koordinuotai, kūrybiškai ir spontaniškai, ypač vartodami kalbą, o jokia mašina to negalėtų. Antrasis argumentas kilo iš abejonės metodo. Dekartas suprato, kad gali abejoti beveik viskuo, net tuo, kad turi kūną, nes jį galėtų apgaudinėti piktasis demonas, tas pats nerimas, kuriuo paremtas filmas „Matrica“. Vienintelis dalykas, kuriuo jis negalėjo abejoti, buvo tai, kad jis mąsto. Iš to jis padarė išvadą, kad mąstantis „aš“ yra substancija, visiškai atskira nuo kūno.",
+   "check_points": [
+    {"domanda": "Ką teigia Cricko stulbinanti hipotezė?", "risposta": "Kad viskas, ką laikome savimi, įskaitant tapatybę ir laisvą valią, yra milžiniško nervinių ląstelių ir jų molekulių rinkinio elgesys."},
+    {"domanda": "Kas yra dualizmas?", "risposta": "Mokymas, kad žmogus sudarytas iš dviejų atskirų dalykų: materialaus kūno ir nematerialaus proto arba sielos."},
+    {"domanda": "Kokią išvadą Dekartas padarė iš abejonės metodo?", "risposta": "Kad galėjo abejoti, jog turi kūną, bet ne tuo, kad mąsto, taigi mąstantis „aš“ turi būti atskiras nuo kūno."}
+   ]},
+  {"titolo": "2. Kodėl dualizmas atrodo savaime suprantamas",
+   "testo": "Dualizmas nėra tik filosofinė pozicija: jis įrašytas mūsų kalbėjimo būde ir pasakojamose istorijose. Sakome mano ranka ir mano automobilis, bet taip pat mano kūnas ir mano smegenys, tarsi būtume savo smegenų savininkai, o ne pačios smegenys. Mūsų intuicijos apie asmens tapatybę krypsta ta pačia linkme. Be vargo sekame filmus, kuriuose paauglė pabunda suaugusios moters kūne arba kas nors miršta ir atgimsta vaiku, ir niekas iš kino neišeina sutrikęs. Kafkos apsakymas prasideda tuo, kad Gregoras Samsa pabunda virtęs milžinišku vabzdžiu, o daug anksčiau Homeras pasakojo, kaip burtininkė uždarė Odisėjo bendražygius kiaulių kūnuose, palikusi jų protą nepaliestą. Visa tai įsivaizduoti galime tik todėl, kad mąstome apie save kaip apie atskirus nuo kūno, kuriame gyvename. Taip pat sutinkame, kad keli asmenys galėtų dalytis vienu kūnu, kaip komedijose, paplitusiame daugybinio asmenybės sutrikimo aiškinime ir apsėdimo idėjoje, kuria grindžiami egzorcizmai. Galiausiai beveik visose kultūrose dauguma žmonių tiki, kad žmogus gali išgyventi savo kūno sunaikinimą, danguje, kitame kūne ar dvasių pasaulyje. Apklausoje Čikagoje dauguma krikščionių, dauguma žydų ir net dauguma netikinčiųjų sakė, kad po mirties pateks į dangų.",
+   "check_points": [
+    {"domanda": "Kaip kasdienė kalba atskleidžia dualizmą?", "risposta": "Sakome mano kūnas ir mano smegenys, tarsi juos turėtume, o ne jais būtume."},
+    {"domanda": "Kodėl istorijos apie kūnų apsikeitimą ar virsmus mums turi prasmę?", "risposta": "Nes įsivaizduojame asmenį atskirą nuo kūno, todėl tas pats asmuo gali atsidurti kitame kūne."},
+    {"domanda": "Ką parodė apklausa Čikagoje?", "risposta": "Kad dauguma žmonių, įskaitant daug netikinčiųjų, tikėjo pateksią į dangų, tai yra išgyvensią kūno mirtį."}
+   ]},
+  {"titolo": "3. Protas yra tai, ką daro smegenys",
+   "testo": "Šiandienos mokslinis sutarimas yra tas, kad dualizmas klaidingas: nėra tavęs, atskiro nuo tavo smegenų. Kaip sako neuromokslininkai, protas yra tai, ką daro smegenys, kaip skaičiavimas yra tai, ką daro kompiuteris. Tam yra trys priežastys. Pirma, dualizmas visada turėjo problemų. Jis nieko nepaaiškina, nes teigti, kad kalbos mokymasis ar psichikos liga vyksta nefizinėje srityje, reiškia tiesiog nutraukti tyrimą, o dualistai, kaip Dekartas, niekada negalėjo pasakyti, kaip nemateriali siela susijusi su fiziniu kūnu, nors sumuštas kojos pirštas skauda, o alkoholis keičia mąstymą. Antra, šiandien turime egzistavimo įrodymą. Dekartas manė, kad joks fizinis daiktas negalėtų žaisti šachmatais, tačiau šiandienos mašinos žaidžia šachmatais, apdoroja simbolius ir atpažįsta daiktus: fiziniai dalykai aiškiai gali atlikti protingą darbą, ir tampa įmanoma, kad ir mes esame tokie dalykai. Trečia, yra tvirtų įrodymų, kad smegenys dalyvauja psichiniame gyvenime. Smūgis į galvą, sifilis, kofeinas ar alkoholis keičia protą. Tokie metodai kaip kompiuterinė tomografija, PET ir funkcinis magnetinis rezonansas rodo skirtingas aktyvias sritis, kai matome, girdime, skaitome ar kuriame žodžius, ir gali net nustatyti, ar žmogus galvoja apie muziką, ar sprendžia moralinę dilemą. Vis dėlto pačios smegenys neįspūdingos: ištrauktos iš kaukolės jos pilkos ir minkštos kaip senas mėsos kepsnys, todėl neuromokslo tikslas yra paaiškinti, kaip toks dalykas sukuria mąstymą.",
+   "check_points": [
+    {"domanda": "Ką reiškia frazė protas yra tai, ką daro smegenys?", "risposta": "Kad psichinis gyvenimas yra smegenų veikla, kaip skaičiavimas yra kompiuterio veikla."},
+    {"domanda": "Koks yra egzistavimo įrodymas prieš Dekartą?", "risposta": "Šachmatais žaidžiančios ir simbolius apdorojančios mašinos rodo, kad fiziniai dalykai gali atlikti protingą darbą, taigi ir žmonės gali būti fiziniai dalykai."},
+    {"domanda": "Kokie metodai rodo smegenis atliekant protines užduotis?", "risposta": "Vaizdinimo metodai, tokie kaip kompiuterinė tomografija, PET ir funkcinis magnetinis rezonansas."}
+   ]},
+  {"titolo": "4. Neuronai, sinapsės ir neuromediatoriai",
+   "testo": "Pagrindinis smegenų vienetas yra neuronas. Jo dendritai gauna signalus iš kitų neuronų; vieni signalai yra jaudinantys ir didina impulso tikimybę, kiti slopinantys ir ją mažina. Ląstelės kūnas juos sudeda, ir peržengus slenkstį neuronas perduoda impulsą aksonu, kuris gali būti labai ilgas ir yra apgaubtas mielino dangalu, greitinančiu signalą. Paskaitoje minimas maždaug tūkstantis milijardų neuronų, kurių kiekvienas susijęs su tūkstančiais kitų; dabartiniai vertinimai kalba veikiau apie šimtą milijardų, o tai vis tiek nepaprastai sudėtinga mašina. Jutiminiai neuronai atneša informaciją iš pasaulio, motoriniai neuronai sako raumenims, ką daryti, o tarpiniai neuronai juos sujungia ir atlieka mąstymą. Impulsas veikia principu viskas arba nieko, kaip šūvis, todėl stiprumą koduoja tai, kiek neuronų suaktyvėja ir kaip dažnai. Neuronai nesiliečia: tarp vieno aksono ir kito dendrito yra mažytis tarpas, sinapsė, per kurį keliauja cheminės medžiagos, vadinamos neuromediatoriais. Čia veikia daugelis vaistų ir narkotikų. Agonistai sustiprina neuromediatoriaus poveikį, o antagonistai jį susilpnina. Kurarė blokuoja motorinius neuronus ir paralyžiuoja; alkoholis pirmiausia slopina smegenų slopinimą; amfetaminai didina noradrenalino kiekį; Prozac padaro serotoniną labiau prieinamą; L-DOPA padidina dopamino kiekį sergant Parkinsono liga. Kadangi smegenys sudarytos iš lėto audinio, bet atsparios pažeidimams ir veikia greitai, jos negali būti sujungtos kaip namų kompiuteris: jos remiasi masiškai lygiagrečiu apdorojimu, idėja, iš kurios kilo dirbtiniai neuronų tinklai.",
+   "check_points": [
+    {"domanda": "Kokios yra trys pagrindinės neurono dalys?", "risposta": "Dendritai, kurie gauna signalus; ląstelės kūnas, kuris juos sudeda; aksonas, kuriuo neuronas perduoda impulsą."},
+    {"domanda": "Kuo agonistas skiriasi nuo antagonisto?", "risposta": "Agonistas sustiprina neuromediatoriaus poveikį; antagonistas jį susilpnina arba blokuoja."},
+    {"domanda": "Kodėl smegenys negali būti sujungtos kaip asmeninis kompiuteris?", "risposta": "Jų audinys lėtas, tačiau jos greitos ir atsparios pažeidimams, o tai įmanoma tik dėl masiškai lygiagretaus apdorojimo."}
+   ]},
+  {"titolo": "5. Smegenų dalys ir sunkioji problema",
+   "testo": "Kai kuriems veiksmams smegenų visai nereikia, pavyzdžiui, naujagimio žindimui ar galūnės atitraukimui nuo skausmo. Gilios požievinės struktūros palaiko mūsų gyvybę: pailgosios smegenys valdo širdies plakimą ir kvėpavimą, smegenėlės, turinčios apie trisdešimt milijardų neuronų, valdo pusiausvyrą ir koordinaciją, o pagumburis reguliuoja alkį, troškulį ir iš dalies miegą. Daugiausia įdomaus darbo vyksta žievėje, raukšlėtame išoriniame sluoksnyje, kuris ištiesintas užimtų maždaug šešiasdešimt kartų šešiasdešimt centimetrų ir sudaro apie 80 procentų žmogaus smegenų. Ji skirstoma į kaktinę, momeninę, pakaušinę ir smilkininę skiltis. Wilderis Penfieldas parodė, kad motorinė ir jutiminė žievė turi kūno žemėlapius. Šie žemėlapiai topografiniai, todėl gretimos kūno dalys yra greta, o kiekviena dalis užima tiek vietos, kiek tiksliai ją valdome ar jaučiame, todėl liežuvis ir veidas yra dideli. Pažeidimai atskleidžia kitas funkcijas: apraksija sugriauna koordinuotus judesius, agnozija atima daiktų ar veidų atpažinimą, afazija pažeidžia kalbą, kaip Paulio Broca paciento, kuris galėjo pasakyti tik tan, atveju. Abu pusrutuliai skiriasi: kalba paprastai yra kairėje, kiekviena pusė valdo priešingą kūno pusę, o juos jungia didžioji jungtis. Paskaita baigiasi nuolankiai. Laikyti protą kompiuteriu daug ką paaiškina, bet ne sunkiąją sąmonės problemą, tai yra, kaip audinys sukuria jutimą. O mechanistinis proto vaizdas sunkiai dera su laisva valia ir atsakomybe: galime atmesti mokslą, atmesti tas vertybes arba bandyti jas suderinti.",
+   "check_points": [
+    {"domanda": "Ką daro pailgosios smegenys, smegenėlės ir pagumburis?", "risposta": "Pailgosios smegenys valdo širdies plakimą ir kvėpavimą, smegenėlės pusiausvyrą ir koordinaciją, pagumburis alkį, troškulį ir iš dalies miegą."},
+    {"domanda": "Kodėl liežuvis ir veidas tokie dideli žievės kūno žemėlapiuose?", "risposta": "Nes vieta žemėlapyje priklauso nuo to, kaip tiksliai valdome ar jaučiame kūno dalį, o ne nuo jos tikrojo dydžio."},
+    {"domanda": "Kas yra sunkioji sąmonės problema?", "risposta": "Paaiškinti, kaip fizinis smegenų audinys sukuria subjektyvią patirtį ir jutimą."}
+   ]}
+ ],
+ "flashcards": [
+  {"front": "Kas yra Franciso Cricko stulbinanti hipotezė?", "back": "Kad mūsų džiaugsmai, liūdesiai, prisiminimai, tapatybė ir laisva valia yra tik milžiniško nervinių ląstelių ir jų molekulių rinkinio elgesys."},
+  {"front": "Kas yra dualizmas?", "back": "Požiūris, kad žmogus yra du atskiri dalykai: materialus kūnas ir nematerialus protas arba siela."},
+  {"front": "Kokie buvo du Dekarto argumentai už dualizmą?", "back": "Elgesys: žmonės veikia kūrybiškai, pavyzdžiui, vartodami kalbą, o mašinos tik reaguoja. Abejonė: jis galėjo abejoti savo kūnu, bet ne tuo, kad mąsto."},
+  {"front": "Ką reiškia protas yra tai, ką daro smegenys?", "back": "Psichinis gyvenimas yra smegenų veikla, kaip skaičiavimas yra kompiuterio veikla."},
+  {"front": "Kas šioje paskaitoje yra egzistavimo įrodymas?", "back": "Šachmatais žaidžiančios ir simbolius apdorojančios mašinos įrodo, kad fiziniai dalykai gali atlikti protingą darbą."},
+  {"front": "Kas vyksta sinapsėje?", "back": "Vieno neurono aksonas išskiria neuromediatorius per mažytį tarpą į kito neurono dendritus."},
+  {"front": "Kaip koduojamas stiprumas, jei impulsas veikia principu viskas arba nieko?", "back": "Suaktyvėjusių neuronų skaičiumi ir jų impulsų dažniu."},
+  {"front": "Agonistas ar antagonistas: koks skirtumas?", "back": "Agonistas sustiprina neuromediatoriaus poveikį; antagonistas jį susilpnina arba blokuoja."},
+  {"front": "Kas yra apraksija, agnozija ir afazija?", "back": "Apraksija: koordinuotų judesių praradimas. Agnozija: daiktų ar veidų atpažinimo praradimas. Afazija: kalbos sutrikimas."},
+  {"front": "Kas yra sunkioji sąmonės problema?", "back": "Paaiškinti, kaip fizinis audinys sukuria subjektyvią patirtį."}
+ ],
+ "il_super_quiz": [
+  {"domanda": "Kas, pasak Dekarto, skiria žmones nuo mašinų?", "opzioni": [
+   {"testo": "Žmonės turi kūną iš kūno ir kraujo, o mašinos ne.", "corretta": false},
+   {"testo": "Žmonės veikia kūrybiškai ir spontaniškai, pavyzdžiui, vartodami kalbą.", "corretta": true},
+   {"testo": "Žmonės reaguoja greičiau už bet kokią mašiną.", "corretta": false}],
+   "spiegazione": "Dekartas sutiko, kad kūnas veikia kaip mašina. Mašinoms, jo nuomone, trūksta laisvo ir kūrybiško veikimo, pavyzdžiui, pasirinkti, ką pasakyti."},
+  {"domanda": "Kuo vieninteliu Dekartas negalėjo abejoti?", "opzioni": [
+   {"testo": "Tuo, kad turi kūną.", "corretta": false},
+   {"testo": "Tuo, kad Dievas egzistuoja.", "corretta": false},
+   {"testo": "Tuo, kad mąsto.", "corretta": true}],
+   "spiegazione": "Abejoti tuo, kad mąstai, jau yra mintis, todėl tai paneigia pats save. Dekartas tuo pasinaudojo, kad atskirtų mąstantį protą nuo kūno."},
+  {"domanda": "Draugas sako: turiu savo smegenis taip, kaip turiu automobilį. Kokią idėją atskleidžia toks kalbėjimas?", "opzioni": [
+   {"testo": "Dualizmą.", "corretta": true},
+   {"testo": "Lygiagretų apdorojimą.", "corretta": false},
+   {"testo": "Lateralizaciją.", "corretta": false}],
+   "spiegazione": "Kalbėdami apie savo smegenis kaip apie nuosavybę, „aš“ laikome kažkuo atskiru nuo smegenų: tai dualistinė intuicija."},
+  {"domanda": "Kodėl šachmatais žaidžiantis kompiuteris susilpnina Dekarto poziciją?", "opzioni": [
+   {"testo": "Jis parodo, kad kompiuteriai turi sielą.", "corretta": false},
+   {"testo": "Jis yra egzistavimo įrodymas, kad fiziniai dalykai gali atlikti protingą darbą.", "corretta": true},
+   {"testo": "Jis parodo, kad šachmatams nereikia proto.", "corretta": false}],
+   "spiegazione": "Dekartas manė, kad joks fizinis daiktas negalėtų žaisti šachmatais. Tai darančios mašinos rodo, kad fizinės sistemos gali būti protingos, taigi ir žmonės gali būti fiziniai."},
+  {"domanda": "Kuri neurono dalis gauna signalus iš kitų neuronų?", "opzioni": [
+   {"testo": "Aksonas.", "corretta": false},
+   {"testo": "Mielino dangalas.", "corretta": false},
+   {"testo": "Dendritai.", "corretta": true}],
+   "spiegazione": "Dendritai gauna signalus; ląstelės kūnas juos sudeda; neuronas perduoda impulsą aksonu, kurį izoliuoja mielino dangalas."},
+  {"domanda": "Neuronas perduoda tokį patį impulsą, nesvarbu, ar dirgiklis silpnas, ar stiprus. Kaip smegenys atskiria lengvą prisilietimą nuo stipraus?", "opzioni": [
+   {"testo": "Pagal tai, kiek neuronų suaktyvėja ir kaip dažnai.", "corretta": true},
+   {"testo": "Pagal tai, kaip stipriai suaktyvėja kiekvienas neuronas.", "corretta": false},
+   {"testo": "Pagal aksono ilgį.", "corretta": false}],
+   "spiegazione": "Impulsas veikia principu viskas arba nieko, kaip šūvis. Stiprumą koduoja suaktyvėjusių neuronų skaičius ir impulsų dažnis."},
+  {"domanda": "Kodėl alkoholis panaikina varžymąsi, jei jis yra slopinanti medžiaga?", "opzioni": [
+   {"testo": "Nes jis sujaudina visas smegenis.", "corretta": false},
+   {"testo": "Nes pirmiausia slopina tas smegenų dalis, kurios stabdo elgesį.", "corretta": true},
+   {"testo": "Nes jis padidina dopamino kiekį.", "corretta": false}],
+   "spiegazione": "Alkoholis slopina slopinančias smegenų dalis, daugiausia kaktinėse skiltyse. Didesniais kiekiais jis slopina ir jaudinančias dalis."},
+  {"domanda": "Kuris vaistas veikia padidindamas dopamino kiekį sergant Parkinsono liga?", "opzioni": [
+   {"testo": "Kurarė.", "corretta": false},
+   {"testo": "Prozac.", "corretta": false},
+   {"testo": "L-DOPA.", "corretta": true}],
+   "spiegazione": "Sergant Parkinsono liga dopamino per mažai; L-DOPA jo padidina. Prozac veikia serotoniną, kurarė blokuoja motorinius neuronus."},
+  {"domanda": "Pacientė puikiai mato, bet neatpažįsta artimųjų veidų. Koks sutrikimas labiausiai tikėtinas?", "opzioni": [
+   {"testo": "Prozopagnozija.", "corretta": true},
+   {"testo": "Apraksija.", "corretta": false},
+   {"testo": "Afazija.", "corretta": false}],
+   "spiegazione": "Prozopagnozija yra agnozijos forma, atpažinimo praradimas esant sveikoms akims. Apraksija paveikia koordinuotus judesius, afazija kalbą."},
+  {"domanda": "Kas yra sunkioji sąmonės problema?", "opzioni": [
+   {"testo": "Sukurti kompiuterį, kuris atpažintų veidus.", "corretta": false},
+   {"testo": "Nustatyti kalbos vietą kairiajame pusrutulyje.", "corretta": false},
+   {"testo": "Paaiškinti, kaip fizinis smegenų audinys sukuria subjektyvią patirtį.", "corretta": true}],
+   "spiegazione": "Kompiuteriai išsprendžia daug užduočių, kurias sprendžia protas, tačiau vis dar neaišku, kaip fizinis procesas sukuria jutimą. Ši spraga ir yra sunkioji problema."}
+ ],
+ "mappa": {
+  "titolo": "Pagrindai: tai tavo smegenys",
+  "rami": [
+   {"tema": "Dualizmas", "sotto": ["Kūnas ir siela kaip du dalykai", "Dekartas: elgesys ir abejonė", "Įrašytas kalboje ir pasakojimuose", "Tikėjimas gyvenimu po mirties"]},
+   {"tema": "Mokslinis požiūris", "sotto": ["Protas yra tai, ką daro smegenys", "Dualizmas nieko nepaaiškina", "Egzistavimo įrodymas: mąstančios mašinos", "Įrodymai iš pažeidimų ir vaizdų"]},
+   {"tema": "Neuronai", "sotto": ["Dendritai, ląstelės kūnas, aksonas", "Impulsas viskas arba nieko", "Sinapsės ir neuromediatoriai", "Agonistai ir antagonistai"]},
+   {"tema": "Smegenų dalys", "sotto": ["Pailgosios smegenys, smegenėlės, pagumburis", "Žievė ir jos keturios skiltys", "Kūno žemėlapiai", "Apraksija, agnozija, afazija"]},
+   {"tema": "Atviri klausimai", "sotto": ["Du pusrutuliai, didžioji jungtis", "Sunkioji sąmonės problema", "Laisva valia ir atsakomybė"]}
+  ]
+ },
+ "assistente_ia": {"nome": "DI asistentas", "sottotesto": "Užduok klausimus tik apie šią pamoką. Prieinama pilnoje paslaugos versijoje.", "url": ""}
+}
