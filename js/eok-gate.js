@@ -4,6 +4,11 @@
 (function () {
   var m = location.search.match(/[?&]file=([a-z0-9\-]+)(?:\/|%2F)/i), key = m && m[1], LOCKED = { 'pedagogia-generale': 1 };
   if (!key || !LOCKED[key]) return;
+  /* in another language the lesson is the same file, translated: lezione-5.en.json. Notes and underlines stay apart, one set per language */
+  var lg = (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1]; if (!lg) try { lg = localStorage.getItem('eok_lang'); } catch (e) {}
+  if (!/^(en|it|fr|es|de|pl|lt|bg|el)$/.test(lg || '')) lg = 'en';
+  var qs = location.search.replace(/(lezione-\d+)(?:\.[a-z]{2})?\.json/i, '$1' + (lg === 'it' ? '' : '.' + lg) + '.json');
+  if (qs !== location.search) try { history.replaceState(history.state, '', location.pathname + qs + location.hash); } catch (e) {}
   var E = window.EOK = window.EOK || {}, SK = 'eok_key_' + key, real = window.fetch.bind(window), dir = key + '/';
   var saved = null; try { saved = localStorage.getItem(SK); } catch (e) {} if (!saved) try { saved = sessionStorage.getItem(SK); } catch (e) {}
   var unb = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
@@ -11,15 +16,28 @@
   var open = function (k, buf) { var b = new Uint8Array(buf); return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, k, b.slice(12)); };
   var K = saved ? imp(unb(saved)) : null;
   window.fetch = function (u, o) {
-    var p = typeof u === 'string' ? u : (u && u.url) || '', q = p.match(new RegExp('(?:^|/)' + dir + '([\\w\\-]+)\\.json(?:$|\\?)'));
+    var p = typeof u === 'string' ? u : (u && u.url) || '', q = p.match(new RegExp('(?:^|/)' + dir + '([\\w\\-]+)(?:\\.([a-z]{2}))?\\.json(?:$|\\?)'));
     if (!q || q[1] === 'chiave') return real(u, o);
     if (!K) return new Promise(function () {});   /* nothing loads until the code is given */
-    return real(dir + q[1] + '.enc').then(function (r) {
+    if (q[2]) return translated(q[1], q[2]);
+    return plain(q[1]);
+  };
+  var asked = {};
+  function translated(name, to) {
+    var id = name + '.' + to;
+    asked[id] = asked[id] || plain(name).then(function (r) { return r.json(); }).then(function (d) {
+      return window.EOK_TR.data(d, to, name).then(function (t) { if (t.titolo_lezione) window.EOK_LT = t.titolo_lezione; return JSON.stringify(t); },
+        function (e) { if (/trascrizione/.test(name)) throw e; return JSON.stringify(d); });   /* Google unreachable: the lesson opens in Italian */
+    });
+    return asked[id].then(function (t) { return new Response(t, { status: 200, headers: { 'Content-Type': 'application/json' } }); });
+  }
+  function plain(name) {
+    return real(dir + name + '.enc').then(function (r) {
       if (!r.ok) return r;
       return Promise.all([K, r.arrayBuffer()]).then(function (a) { return open(a[0], a[1]); }).then(function (t) { return new Response(t, { status: 200, headers: { 'Content-Type': 'application/json' } }); },
         function (e) { try { localStorage.removeItem(SK); sessionStorage.removeItem(SK); } catch (x) {} location.reload(); throw e; });
     });
-  };
+  }
   if (K) return;
 
   function tryCode(code) {

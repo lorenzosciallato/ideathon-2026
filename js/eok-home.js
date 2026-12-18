@@ -369,6 +369,7 @@
           '<span class="lesson-n" aria-hidden="true">' + (i + 1) + '</span><span><span class="lesson-t">' + esc(l.title) + '</span><span class="lesson-m">Lesson ' + (i + 1) + ' · ' + (seen ? 'Opened' : 'Not opened yet') + '</span></span>' + ICON.go + '</button>';
       }).join('') + (co.key ? '' : '<p class="ex-note"><b>Example lesson.</b> The same real lecture (Paul Bloom, Introduction to Psychology, Open Yale Courses, CC BY-NC-SA 3.0) stands in for every course of this demo.</p>') + formats(co.key) + '</div>';
     paint(html, dir);
+    if (co.key && EOK.courseTitles) EOK.courseTitles(co.key).then(function (t) { if (t && sheetCtx === c && c.course !== null) $$('#sheetScroll .lesson-t').forEach(function (x, i) { x.textContent = t[i]; }); });
     requestAnimationFrame(function () { var b = $('#progBar'); if (b) b.style.width = (n / co.lessons.length * 100) + '%'; });
   }
   function emptyState(b, s) { return '<div class="sempty"><img src="img/brand/double-r-light.svg" alt=""><b>' + esc(b) + '</b><span>' + esc(s) + '</span></div>'; }

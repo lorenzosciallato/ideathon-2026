@@ -69,7 +69,7 @@
   function langMenu(btn, e) {
     var m = $('#eok-langs'); if (m) { m.remove(); if (m._btn === btn) return; }
     m = document.createElement('div'); m.id = 'eok-langs'; m.className = 'notranslate'; m.setAttribute('role', 'menu'); m._btn = btn;
-    m.innerHTML = '<p>' + esc(L('Lesson language')) + '</p>' + (CO && CO.c.lang !== E.lang ? '<p class="l-note">' + esc(L('The study material of this lesson is in Italian.')) + '</p>' : '') + (E.LANGS || []).map(function (l) { return '<button type="button" role="menuitem" data-l="' + l[0] + '"' + (l[0] === E.lang ? ' aria-current="true"' : '') + '><b>' + l[0].toUpperCase() + '</b>' + esc(l[1]) + '</button>'; }).join('');
+    m.innerHTML = '<p>' + esc(L('Lesson language')) + '</p>' + (CO && CO.c.lang !== E.lang ? '<p class="l-note">' + esc(L('Translated automatically by Google.')) + '</p>' : '') + (E.LANGS || []).map(function (l) { return '<button type="button" role="menuitem" data-l="' + l[0] + '"' + (l[0] === E.lang ? ' aria-current="true"' : '') + '><b>' + l[0].toUpperCase() + '</b>' + esc(l[1]) + '</button>'; }).join('');
     document.body.appendChild(m);
     var r = btn.getBoundingClientRect();
     m.style.left = Math.max(12, Math.min(innerWidth - m.offsetWidth - 12, r.right - m.offsetWidth)) + 'px';
@@ -170,12 +170,14 @@
     if (h && !h.classList.contains('active')) h.click();   // lets the engine mount what it loads on first opening
   }
 
+  if (CO && CO.next && E.courseTitles) E.courseTitles(CO.key).then(function (t) { if (t) { CO.next = { title: t[CO.n] }; paint(); } });
+
   /* title and subtitle come from the engine once the lesson file has loaded */
   function names() {
     var t = $('#dyn-title'), s = $('#dyn-subtitle');
     var tt = t ? Array.prototype.map.call(t.childNodes, function (n) { return n.textContent; }).join(' ').replace(/\s+/g, ' ').trim() : '', ss = s ? s.textContent.trim() : '';
     if (ss === tt) ss = '';
-    if (CO && tt && !/^Caricamento|^Loading/i.test(tt)) { tt = CO.lesson.title; ss = CO.n + ' / ' + CO.c.lessons.length; }
+    if (CO && tt && !/^Caricamento|^Loading/i.test(tt)) { tt = window.EOK_LT || CO.lesson.title; ss = CO.n + ' / ' + CO.c.lessons.length + (window.EOK_LT ? ' · ' + L('Translated automatically by Google.') : ''); }
     if (tt && !/^Caricamento|^Loading/i.test(tt)) { $('#eokTitle').textContent = tt; $('#eokTopT').textContent = tt; if (!names._r && E.pageReady) { names._r = 1; E.pageReady(); } }
     $('#eokSub').textContent = ss;
     $$('#eokList button').forEach(function (b, k) { var x = title(items[k]); if (x) $('span', b).textContent = x; });
@@ -612,5 +614,10 @@
       } catch (x) {}
     }
     setTimeout(set, 1200);
+    /* in another language the words to find are translated too: single words, capitals, short enough for the grid */
+    if (CO && CO.c.lang !== E.lang && window.EOK_TR) window.EOK_TR.data({ w: CO.lesson.words.map(function (w) { return w.charAt(0) + w.slice(1).toLowerCase(); }) }, E.lang, CO.key + '-' + CO.n + '-words').then(function (d) {
+      var w = d.w.map(function (x) { return x.toUpperCase().replace(/^(THE|A|AN|DER|DIE|DAS|EL|LA|LOS|LE|LES|L['’]|Η|Ο|ΤΟ)\s+/, '').trim(); }).filter(function (x, i, a) { return /^\p{L}{3,12}$/u.test(x) && a.indexOf(x) === i; });
+      if (w.length >= 5) { CO.lesson.words = w; setTimeout(set, 1300); }
+    }, function () {});
   })();
 })();

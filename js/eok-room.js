@@ -49,7 +49,7 @@
     var TR = null, CH = [], cur = 0, kc = -1, kp = -1, manual = 0, auto = 0;
     var KEY = 'eok_room_' + VID.replace(/\W/g, '');
     var board = []; try { board = JSON.parse(ls.get(KEY + '_board') || '[]') || []; } catch (e) {}
-    var LG = (!CO && E.lang && E.lang !== 'en') ? E.lang : '', ORIG = ls.get('eok_tr_orig') === '1', TREN = null, TRL = null, WTEN = null;
+    var LG = (E.lang && E.lang !== BASE) ? E.lang : '', ORIG = ls.get('eok_tr_orig') === '1', TREN = null, TRL = null, WTEN = null;
     var hlKey = function () { return KEY + '_hl' + (LG && !ORIG && TRL ? '_' + LG : ''); };
     var marks = {};
     var WT = null;   /* when each word is spoken, per chapter, measured on the audio */
@@ -145,7 +145,7 @@
     function timesFor(d) {
       return d.cap.map(function (c, ci) {
         var en = TREN.cap[ci], T = WTEN && WTEN[ci], out = [], w0 = 0, dur = (ci + 1 < TREN.cap.length ? TREN.cap[ci + 1].s : END) - TREN.cap[ci].s;
-        var starts = en.par.map(function (p) { var s0 = w0; w0 += nWords(p, WRE_EN); return s0; });
+        var starts = en.par.map(function (p) { var s0 = w0; w0 += nWords(p, CO ? WRE_U : WRE_EN); return s0; });
         c.par.forEach(function (p, pi) {
           var t0 = T && T[starts[pi]] != null ? T[starts[pi]] : dur * starts[pi] / Math.max(1, w0);
           var t1 = pi + 1 < starts.length ? (T && T[starts[pi + 1]] != null ? T[starts[pi + 1]] : dur * starts[pi + 1] / Math.max(1, w0)) : (T && T.length ? Math.min(dur, T[T.length - 1] + 1.5) : dur);
@@ -168,18 +168,19 @@
       }).join('');
       Object.keys(marks).forEach(function (ci) { (marks[ci] || []).forEach(function (w) { var el = $('.tr-p[data-c="' + ci + '"] .w[data-w="' + w + '"]', trBox); if (el) el.classList.add('hl'); }); });
       var ob = $('.rm-orig', host);
-      if (LG && TRL) { ob.hidden = false; ob.textContent = useL ? L('Original (English)') : (E.langName || LG.toUpperCase()); ob.setAttribute('aria-pressed', String(!useL)); }
+      if (LG && TRL) { ob.hidden = false; ob.textContent = useL ? L(CO ? 'Original (Italian)' : 'Original (English)') : (E.langName || LG.toUpperCase()); ob.setAttribute('aria-pressed', String(!useL)); }
       curW = null; curP = null;
     }
     $('.rm-orig', host).addEventListener('click', function () { ORIG = !ORIG; ls.set('eok_tr_orig', ORIG ? '1' : '0'); show(); karaoke(true); });
     Promise.all([
       fetch(SRC).then(function (r) { return r.json(); }),
       fetch(host.dataset.words || 'esempio-2627/brain-words.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-      LG ? fetch(SRC.replace(/\.json$/, '.' + LG + '.json')).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null)
+      LG && !CO ? fetch(SRC.replace(/\.json$/, '.' + LG + '.json')).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null)
     ]).then(function (res) {
       var d = res[0]; WTEN = res[1]; if (d.fine) END = d.fine; TREN = d; TR = d;
-      TRL = res[2] && res[2].cap && res[2].cap.length === d.cap.length && res[2].cap.every(function (c, i) { return c.par.length === d.cap[i].par.length; }) ? res[2] : null;
-      $('.rm-src', host).innerHTML = CO ? '<span class="rs-tag">Panopto</span><span class="rs-t">' + esc(L('Recording on the university\'s Panopto. Automatic transcript.')) + '</span>' : '<span class="rs-tag">' + esc(L('Example lesson')) + '</span><span class="rs-t">' + esc(L('Paul Bloom, Introduction to Psychology (PSYC 110), lecture 2.')) + ' ' + esc(d.fonte) + '.</span>';
+      var fits = function (t) { return t && t.cap && t.cap.length === d.cap.length && t.cap.every(function (c, i) { return c.par.length === d.cap[i].par.length; }) ? t : null; };
+      TRL = fits(res[2]); if (LG && CO) translateRoom(fits);
+      $('.rm-src', host).innerHTML = CO ? '<span class="rs-tag">Panopto</span><span class="rs-t">' + esc(L('Recording on the university\'s Panopto. Automatic transcript.')) + (LG ? ' ' + esc(L('Translated automatically by Google.')) : '') + '</span>' : '<span class="rs-tag">' + esc(L('Example lesson')) + '</span><span class="rs-t">' + esc(L('Paul Bloom, Introduction to Psychology (PSYC 110), lecture 2.')) + ' ' + esc(d.fonte) + '.</span>';
       show();
       chaps.innerHTML = CH.map(function (c, ci) {
         return '<li style="--w:' + (c.e - c.s) + '"><button type="button" data-ci="' + ci + '"><span class="cn">' + String(ci + 1).padStart(2, '0') + '</span><b class="ct">' + esc(c.t) + '</b><small>' + mmss(c.e - c.s) + '</small><i class="cbar"><i style="width:' + Math.round((watched[ci] || 0) * 100) + '%"></i></i><i class="cplay" aria-hidden="true"></i></button></li>';
@@ -188,6 +189,18 @@
       $('.rc-line', host).innerHTML = CH.map(function (c, ci) { return '<span style="flex:' + (c.e - c.s) + '" data-ci="' + ci + '"><i></i></span>'; }).join('');
       var last = +(ls.get(KEY + '_ch') || 0); load(Math.min(CH.length - 1, last), false);
     }).catch(function (err) { try { console.error('room ' + (err && err.stack || err)); } catch (x) {} trBox.innerHTML = '<p class="tr-p">' + esc(L('The transcript could not be loaded.')) + '</p>'; });
+
+    /* a real course: the lecture opens at once in its own language, and the translation takes its place as soon as it is ready */
+    function translateRoom(fits) {
+      var note = $('.pann[data-pann="tr"] .pann-sub', host), was = note.textContent; note.textContent = L('Translating…'); trBox.classList.add('tr-wait');
+      var done = function () { note.textContent = was; trBox.classList.remove('tr-wait'); };
+      fetch(SRC.replace(/\.json$/, '.' + LG + '.json')).then(function (r) { return r.json(); }).then(function (t) {
+        done(); TRL = fits(t); if (!TRL) return; var keep = ORIG; show();
+        TRL.cap.forEach(function (c, i) { CH[i].t = c.t; var b = $$('.ct', chaps)[i]; if (b) b.textContent = c.t; });
+        $('[data-chn]', host).textContent = L('Chapter') + ' ' + (cur + 1) + ' / ' + CH.length + ' · ' + CH[cur].t; var pt = $('.pv-t b', host); if (pt) pt.textContent = CH[cur].t;
+        ORIG = keep; karaoke(true);
+      }).catch(done);
+    }
 
     /* --- chapters: one file each; the strip, the line and the transcript follow the one playing --- */
     function load(ci, play, at) {

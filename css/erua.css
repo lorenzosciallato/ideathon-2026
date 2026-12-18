@@ -853,3 +853,5 @@ body.eok-rd .flashcard-front .lt-b { color:#FF9A55 !important; } body.eok-rd .fl
 #eok-gate .gt-err { min-height:1.4em; margin:10px 0 12px; color:#FFB9B9; font-weight:600; font-size:.88rem; } #eok-gate a { color:rgba(255,255,255,.78); font-weight:600; font-size:.88rem; text-underline-offset:3px; } #eok-gate a:hover { color:#48F89B; }
 @media (prefers-reduced-motion:reduce) { #eok-gate, #eok-gate * { transition:none !important; } }
 #eok-gate { grid-template-columns:minmax(0,1fr); justify-items:center; } @media (max-width:480px) { #eok-gate .gt-box { padding:30px 22px 24px; } #eok-gate button { padding:0 18px; } }
+
+.rm-tr.tr-wait { opacity:.55; transition:opacity .3s; }
