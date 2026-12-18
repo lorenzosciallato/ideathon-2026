@@ -149,6 +149,12 @@
     var d = document.createElement('div'); d.appendChild(document.createElement('br')); r.parentNode.insertBefore(d, r.nextSibling);
     var r2 = document.createRange(); r2.setStart(d, 0); r2.collapse(true); sel.removeAllRanges(); sel.addRange(r2); serializza();
   });
+  // a click on the empty sheet can leave the cursor inside the arrow, where nothing can be typed: it goes just after
+  foglio.addEventListener('click', function () {
+    var s = getSelection(), n = s && s.isCollapsed && s.anchorNode, a = n && (n.nodeType === 1 ? n : n.parentNode).closest('.zn-a'); if (!a || !foglio.contains(a)) return;
+    var t = a.nextSibling; if (!t || t.nodeType !== 3) { t = document.createTextNode(' '); a.parentNode.insertBefore(t, a.nextSibling); }
+    var rg = document.createRange(); rg.setStart(t, Math.min(1, t.length)); rg.collapse(true); s.removeAllRanges(); s.addRange(rg);
+  });
   foglio.addEventListener('click', function (e) {
     var x = e.target.closest('.zn-x'); if (!x) return;
     var r = x.closest('.zn-riga'), id = r && r.dataset.id;
