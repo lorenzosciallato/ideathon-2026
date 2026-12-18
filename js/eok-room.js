@@ -379,7 +379,7 @@
       }
       addEventListener('pointermove', mv); addEventListener('pointerup', up, { once: true }); e.preventDefault();
     });
-    apply(false); E.enlarge(desk); var HND = E.handles(desk, CO ? 'eok_room_size_co' : 'eok_room_size', { c: .6, r: .52 });
+    apply(false); E.arrows(trBox); E.arrows($('.sum-lav', host)); E.enlarge(desk); var HND = E.handles(desk, CO ? 'eok_room_size_co' : 'eok_room_size', { c: .6, r: .52 });
     desk.addEventListener('eok-layout', function () { setTimeout(refind, 470); });
 
     /* --- bar actions --- */

@@ -317,6 +317,24 @@
   E.closeLarge = chiudi; E.isLarge = function () { return !!aperto; };
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && aperto && !$('#eok-modal') && !$('#eok-sheet')) { e.stopPropagation(); chiudi(); } }, true);
 
+  /* ---------- the arrows of the scroll bar: some systems do not draw them, so they are ours, the same everywhere ---------- */
+  E.arrows = function (box) {
+    if (!box || box._fr) return; box._fr = 1; box.classList.add('eok-fr'); var casa = box.parentElement; if (getComputedStyle(casa).position === 'static') casa.style.position = 'relative';
+    var b = [-1, 1].map(function (v) {
+      var x = document.createElement('button'); x.type = 'button'; x.tabIndex = -1; x.className = 'eok-freccia notranslate'; x.setAttribute('aria-hidden', 'true'); x.innerHTML = '<svg viewBox="0 0 12 12"><path d="' + (v < 0 ? 'M2.5 8 6 4.2 9.5 8' : 'M2.5 4 6 7.8 9.5 4') + '"/></svg>'; casa.appendChild(x);
+      var t = 0, stop = function () { clearInterval(t); t = 0; };
+      x.addEventListener('pointerdown', function (e) { e.preventDefault(); e.stopPropagation(); box.dispatchEvent(new Event('wheel')); box.scrollBy({ top: v * 70, behavior: RIDUCI ? 'auto' : 'smooth' }); stop(); t = setTimeout(function () { t = setInterval(function () { box.dispatchEvent(new Event('wheel')); box.scrollBy({ top: v * 16, behavior: 'instant' }); }, 16); }, 340); });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (n) { x.addEventListener(n, stop); }); return x;
+    });
+    function metti() {
+      var h = box.clientHeight, no = !h || getComputedStyle(box).overflowY === 'visible'; b.forEach(function (x) { x.hidden = no; }); if (no) return;
+      var dx = casa.clientWidth - (box.offsetLeft + box.offsetWidth); b[0].style.right = b[1].style.right = dx + 'px'; b[0].style.top = box.offsetTop + 'px'; b[1].style.top = (box.offsetTop + box.offsetHeight - 18) + 'px'; stato();
+    }
+    function stato() { b[0].classList.toggle('fine', box.scrollTop < 2); b[1].classList.toggle('fine', box.scrollTop + box.clientHeight > box.scrollHeight - 2); }
+    box.addEventListener('scroll', stato, { passive: true }); new ResizeObserver(metti).observe(box); new ResizeObserver(metti).observe(casa);
+    new MutationObserver(function () { setTimeout(metti, 30); }).observe(document.body, { attributes: true, attributeFilter: ['class'] }); setInterval(stato, 1200); metti();
+  };
+
   /* ================= THE HANDLES BETWEEN THE PANELS ================= */
   E.handles = function (desk, key, base) {
     var D = ls.get(key) || {}, mv = document.createElement('div'), mh = document.createElement('div');
@@ -425,7 +443,7 @@
       function su() { removeEventListener('pointermove', m); desk.classList.remove('dragging'); p.classList.remove('held'); f.remove(); if (dest) { dest.classList.remove('target'); D.order.reverse(); salvaD(); applica(true); } }
       addEventListener('pointermove', m); addEventListener('pointerup', su, { once: true }); e.preventDefault();
     });
-    applica(false); E.enlarge(desk); var H = E.handles(desk, 'eok_sum_size', { c: .6, r: .5 });
+    applica(false); E.arrows(cont); E.arrows($('.sum-lav', st)); E.enlarge(desk); var H = E.handles(desk, 'eok_sum_size', { c: .6, r: .5 });
 
     st.addEventListener('click', function (e) {
       var b = e.target.closest('[data-a]'); if (!b) return; var a = b.dataset.a;
