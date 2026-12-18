@@ -855,3 +855,5 @@ body.eok-rd .flashcard-front .lt-b { color:#FF9A55 !important; } body.eok-rd .fl
 #eok-gate { grid-template-columns:minmax(0,1fr); justify-items:center; } @media (max-width:480px) { #eok-gate .gt-box { padding:30px 22px 24px; } #eok-gate button { padding:0 18px; } }
 
 .rm-tr.tr-wait { opacity:.55; transition:opacity .3s; }
+
+@container (max-height:230px) { .pv-t { display:none; } .pv-play { top:34%; } }
