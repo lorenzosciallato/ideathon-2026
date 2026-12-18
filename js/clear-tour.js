@@ -209,7 +209,7 @@
       body: '<p>The rest of the text disappears. Arrow keys move forward and back; Esc brings the full text back. It turns a wall of text into small, finishable steps.</p>', who: ['ADHD', 'Dyslexia', 'Reading fatigue'] },
     { sel: '#ums-btn-mappa', title: 'The structure at a glance.',
       body: '<p>A mind map of the lecture opens over the page. Behind it sits a list version that screen readers read aloud, so blind students get the same structure.</p>', who: ['Blind students', 'Visual learners', 'Dyslexia'], tryLabel: 'Open the map', tryFn: function () { var b = $('#ums-btn-mappa'); if (b) b.click(); } },
-    { sel: function () { return $('#smart-whiteboard') || $('#hl-palette'); }, title: 'Underline, and build your own board.',
+    { sel: function () { return $('.pann[data-pann="sboard"]') || $('#hl-palette'); }, title: 'Underline, and build your own board.',
       body: '<p>Select a sentence in the summary and press Underline. It lands on the Concept Board above, in the colour you chose, next to notes written in the Cornell method.</p>', who: ['Students who learn by writing', 'Everyone'] },
     { sel: '.ums-fb-btn', title: 'Every part asks: is this clear?',
       body: '<p>One anonymous tap per topic. Lecturers see which parts the class marked unclear and can start the next lecture there. For students who would never raise their hand, this is their voice.</p>', who: ['Lecturers', 'Shy students'] },

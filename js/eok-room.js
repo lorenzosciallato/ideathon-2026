@@ -83,8 +83,8 @@
           '</div></section>' +
         '<section class="pann" data-pann="tr"><div class="pann-h">' + GRIP + '<b>' + esc(NAMES.tr) + '</b><span class="pann-sub">' + esc(L('Select a passage to highlight it')) + '</span><button type="button" class="pann-btn rm-orig" hidden></button></div>' +
           '<div class="pann-b rm-tr" tabindex="0"></div></section>' +
-        '<section class="pann" data-pann="board"><div class="pann-h">' + GRIP + '<b>' + esc(NAMES.board) + '</b><span class="pann-sub" data-cnt></span><button type="button" class="pann-btn" data-a="copy">' + esc(L('Copy')) + '</button><button type="button" class="pann-btn go" data-a="print">' + esc(L('Print / PDF')) + '</button></div>' +
-          '<div class="pann-b rm-sheet" contenteditable="true" spellcheck="true" data-ph="' + esc(L('Write freely, like on a notepad. Highlight a passage of the transcript and it lands here, with an arrow for your note.')) + '"></div></section>' +
+        '<section class="pann" data-pann="board"><div class="pann-h">' + GRIP + '<b>' + esc(NAMES.board) + '</b><span class="pann-sub" data-cnt></span>' + E.micButton() + '<button type="button" class="pann-btn" data-a="copy">' + esc(L('Copy')) + '</button><button type="button" class="pann-btn go" data-a="print">' + esc(L('Print / PDF')) + '</button></div>' +
+          '<div class="pann-b sum-lav"><div class="rm-sheet" contenteditable="true" spellcheck="true" data-ph="' + esc(L('Write freely, like on a notepad. Highlight a passage of the transcript and it lands here, with an arrow for your note.')) + '"></div></div></section>' +
       '</div>' +
       '<div class="rm-src"></div>' +
       '<div class="rm-float" role="toolbar"><button type="button" data-a="hl">' + esc(L('Highlight')) + '</button><button type="button" data-a="unhl" class="sec">' + esc(L('Remove')) + '</button></div>';
@@ -330,81 +330,13 @@
       flt.classList.remove('on'); selInfo = null;
     });
 
-    /* --- the board: one sheet, always writable; highlights land on it with an arrow --- */
-    function chipRow(text, note) {
-      var r = document.createElement('div'); r.className = 'zn-row';
-      var c = document.createElement('span'); c.className = 'zn-q'; c.contentEditable = 'false';
-      var f = document.createElement('span'); f.className = 'zn-f'; f.textContent = text; c.appendChild(f);
-      var x = document.createElement('button'); x.type = 'button'; x.className = 'zn-x'; x.setAttribute('aria-label', L('Remove from the board')); x.innerHTML = X; c.appendChild(x);
-      var a = document.createElement('span'); a.className = 'zn-a'; a.contentEditable = 'false'; a.textContent = '↳';
-      r.appendChild(c); r.appendChild(a); r.appendChild(document.createTextNode(note || ' ')); return r;
-    }
-    function render() {
-      sheet.innerHTML = '';
-      board.forEach(function (c) {
-        if (c.t === 'q') { sheet.appendChild(chipRow(c.q, c.n)); return; }
-        String(c.x || '').split('\n').forEach(function (ln) { var d = document.createElement('div'); if (ln) d.textContent = ln; else d.appendChild(document.createElement('br')); sheet.appendChild(d); });
-      });
-      count();
-    }
-    /* the text of a node as lines: a line break or a new block starts a new line */
-    function lines(node) {
-      var out = [''], BLOCK = /^(DIV|P|LI|UL|OL|H\d|BLOCKQUOTE)$/;
-      (function walk(n) {
-        if (n.nodeType === 3) { out[out.length - 1] += n.textContent.replace(/\u00a0/g, ' '); return; }
-        if (n.nodeType !== 1 || (n.classList && (n.classList.contains('zn-q') || n.classList.contains('zn-a')))) return;
-        if (n.tagName === 'BR') { out.push(''); return; }
-        var bl = BLOCK.test(n.tagName); if (bl && out[out.length - 1] !== '') out.push('');
-        n.childNodes.forEach(walk);
-        if (bl && out[out.length - 1] !== '') out.push('');
-      })(node);
-      return out;
-    }
-    /* what you write beside the arrow belongs to that highlight; what you write below it, on a new line, stands on its own */
-    function serialise() {
-      var out = [], buf = null;
-      function push(ls2) { ls2.forEach(function (l) { (buf = buf || []).push(l); }); }
-      function flush() { if (buf) { while (buf.length && !buf[buf.length - 1].trim()) buf.pop(); while (buf.length && !buf[0].trim()) buf.shift(); if (buf.length) out.push({ t: 'x', x: buf.join('\n') }); buf = null; } }
-      sheet.childNodes.forEach(function (n) {
-        if (n.nodeType === 3) { push([n.textContent.replace(/\u00a0/g, ' ')]); return; }
-        if (n.nodeType !== 1) return;
-        var q = n.classList.contains('zn-q') ? n : n.querySelector && n.querySelector('.zn-q');
-        if (q) {
-          flush();
-          var ls2 = q !== n ? lines(n) : [''];
-          out.push({ t: 'q', q: $('.zn-f', q).textContent, n: (ls2[0] || '').trim() });
-          if (ls2.length > 1) push(ls2.slice(1));
-        } else {
-          var ln = lines(n); if (n.tagName === 'BR') ln = ['']; push(ln.length > 1 && ln[ln.length - 1] === '' ? ln.slice(0, -1) : ln);
-        }
-      });
-      flush(); board = out.filter(function (c) { return c.t === 'q' || (c.x && c.x.trim()); });
-      ls.set(KEY + '_board', JSON.stringify(board)); count();
-    }
-    function count() { var n = board.filter(function (c) { return c.t === 'q'; }).length; $('[data-cnt]', host).textContent = n ? n + ' ' + (n === 1 ? L('highlight') : L('highlights')) : ''; sheet.classList.toggle('empty', !sheet.textContent.trim() && !$('.zn-q', sheet)); }
-    function addChip(text) {
-      var r = chipRow(text, ''); if (sheet.classList.contains('empty')) sheet.innerHTML = ''; sheet.appendChild(r); serialise();
-      if (SCR.off.indexOf('board') >= 0) { SCR.off.splice(SCR.off.indexOf('board'), 1); apply(true); }
-      try { sheet.focus(); var t = r.lastChild, rg = document.createRange(); rg.setStart(t, t.textContent.length); rg.collapse(true); var s = getSelection(); s.removeAllRanges(); s.addRange(rg); r.scrollIntoView({ block: 'nearest' }); } catch (x) {}
-      r.classList.add('in');
-    }
-    var st = null;
-    sheet.addEventListener('input', function () { clearTimeout(st); st = setTimeout(serialise, 300); count(); });
-    sheet.addEventListener('blur', serialise);
-    sheet.addEventListener('paste', function (e) { e.preventDefault(); var t = (e.clipboardData || window.clipboardData).getData('text'); if (t) document.execCommand('insertText', false, t); });
-    /* Enter at the end of a highlight's note opens a free line below it, outside the highlight */
-    sheet.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' || e.shiftKey) return;
-      var sel = getSelection(); if (!sel.rangeCount || !sel.isCollapsed) return;
-      var row = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentNode).closest('.zn-row'); if (!row || !sheet.contains(row)) return;
-      var rest = document.createRange(); rest.setStart(sel.anchorNode, sel.anchorOffset); rest.setEndAfter(row.lastChild);
-      if (rest.toString().trim()) return;   /* in the middle of the note: a normal line break */
-      e.preventDefault();
-      var d = document.createElement('div'); d.appendChild(document.createElement('br')); row.parentNode.insertBefore(d, row.nextSibling);
-      var r2 = document.createRange(); r2.setStart(d, 0); r2.collapse(true); sel.removeAllRanges(); sel.addRange(r2); serialise();
-    });
-    sheet.addEventListener('click', function (e) { var x = e.target.closest('.zn-x'); if (!x) return; var row = x.closest('.zn-row'), q = x.closest('.zn-q'); if (q) { var a = row && $('.zn-a', row); q.remove(); if (a) a.remove(); if (row && !row.textContent.trim()) row.remove(); serialise(); } });
-    render();
+    /* --- the board: the same one as in the summary --- */
+    var LB = E.board(sheet, { iniziale: board, conta: $('[data-cnt]', host),
+      salva: function (a) { board = a; ls.set(KEY + '_board', JSON.stringify(a)); },
+      mostra: function () { if (SCR.off.indexOf('board') >= 0) { SCR.off.splice(SCR.off.indexOf('board'), 1); apply(true); } } });
+    function serialise() { board = LB.righe(); }
+    function addChip(text) { LB.aggiungi(text, '#48F89B', ''); }
+    E.dictate([$('[data-a="detta"]', host)], sheet);
 
     /* --- panels: swap by dragging the header, hide with the eyes --- */
     var ALL = CO ? ['video', 'tr', 'board'] : ['tr', 'video', 'board'], LAY = CO ? 'eok_room_layout_co' : 'eok_room_layout2', AREAS = { 3: ['a', 'b', 'c'], 2: ['a', 'b'], 1: ['a'] };
@@ -416,8 +348,8 @@
     function apply(anim) {
       var vis = SCR.order.filter(function (id) { return SCR.off.indexOf(id) < 0; }), before = anim ? snap() : null;
       desk.dataset.slots = vis.length;
-      $$('.pann', desk).forEach(function (p) { var id = p.dataset.pann, on = vis.indexOf(id) >= 0; p.classList.toggle('off', !on); p.style.gridArea = on ? AREAS[vis.length][vis.indexOf(id)] : ''; p.classList.toggle('big', on && vis.indexOf(id) === 0); });
-      setTimeout(refind, anim ? 470 : 60);
+      $$('.pann', desk).forEach(function (p) { var id = p.dataset.pann, on = vis.indexOf(id) >= 0; p.classList.toggle('off', !on); p.style.gridArea = on ? AREAS[vis.length][vis.indexOf(id)] : ''; p.dataset.slot = p.style.gridArea ? AREAS[vis.length][vis.indexOf(id)] : ''; p.classList.toggle('big', on && vis.indexOf(id) === 0); });
+      setTimeout(refind, anim ? 470 : 60); desk.dispatchEvent(new Event('eok-layout'));
       $('.rm-dock', host).innerHTML = SCR.order.map(function (id) { var off = SCR.off.indexOf(id) >= 0; return '<button type="button" data-dk="' + id + '" aria-pressed="' + !off + '" class="' + (off ? 'off' : '') + '">' + (off ? EYE0 : EYE) + '<span>' + esc(NAMES[id]) + '</span></button>'; }).join('');
       if (before && !matchMedia('(prefers-reduced-motion: reduce)').matches) $$('.pann', desk).forEach(function (p) {
         var a = before[p.dataset.pann]; if (!a || p.classList.contains('off') || !p.animate) return; var b = p.getBoundingClientRect(); if (!b.width) return;
@@ -432,7 +364,7 @@
     });
     var narrow = function () { return matchMedia('(max-width:900px)').matches; };
     desk.addEventListener('pointerdown', function (e) {
-      if (narrow()) return; var hd = e.target.closest('.pann-h'); if (!hd || e.target.closest('button')) return;
+      if (narrow() || desk.classList.contains('exp')) return; var hd = e.target.closest('.pann-h'); if (!hd || e.target.closest('button')) return;
       var p = hd.closest('.pann'), ghost = document.createElement('div'), dest = null;
       ghost.className = 'rm-ghostcard'; ghost.textContent = NAMES[p.dataset.pann]; document.body.appendChild(ghost);
       p.classList.add('held'); desk.classList.add('dragging');
@@ -447,15 +379,16 @@
       }
       addEventListener('pointermove', mv); addEventListener('pointerup', up, { once: true }); e.preventDefault();
     });
-    apply(false);
+    apply(false); E.enlarge(desk); var HND = E.handles(desk, CO ? 'eok_room_size_co' : 'eok_room_size', { c: .6, r: .52 });
+    desk.addEventListener('eok-layout', function () { setTimeout(refind, 470); });
 
     /* --- bar actions --- */
     host.addEventListener('click', function (e) {
       var b = e.target.closest('[data-a]'); if (!b || b.closest('.rm-float')) return; var a = b.dataset.a;
-      if (a === 'tidy') { SCR = { order: ALL.slice(), off: [] }; save(); apply(true); }
+      if (a === 'tidy') { SCR = { order: ALL.slice(), off: [] }; save(); HND.reset(); apply(true); }
       if (a === 'help') tutorial();
       if (a === 'print') { serialise(); if (E.openSheet) E.openSheet('room'); }
-      if (a === 'copy') { serialise(); var t = board.map(function (c) { return c.t === 'q' ? '“' + c.q + '”' + (c.n ? '\n→ ' + c.n : '') : c.x; }).join('\n\n'); try { navigator.clipboard.writeText(t).then(function () { b.textContent = L('Copied'); setTimeout(function () { b.textContent = L('Copy'); }, 1600); }, function () {}); } catch (x) {} }
+      if (a === 'copy') { serialise(); var t = board.map(function (c) { return c.t === 'q' ? '“' + c.q + '”' + (c.n ? '\n→ ' + E.plainNote(c.n) : '') : E.plainNote(c.x); }).join('\n\n'); try { navigator.clipboard.writeText(t).then(function () { b.textContent = L('Copied'); setTimeout(function () { b.textContent = L('Copy'); }, 1600); }, function () {}); } catch (x) {} }
     });
     var dubSel = $('.rm-dub select', host);
     dubSel.addEventListener('change', function () { var v = dubSel.value, name = dubSel.options[dubSel.selectedIndex].text; if (v !== BASE) { dubOpen(name); dubSel.value = BASE; } });
@@ -486,12 +419,12 @@
       return '<svg viewBox="0 0 320 240" role="img" aria-label="' + esc(L('Panels swap places when you drag them')) + '">' + panel('board') + panel('tr') + panel('video') + glyph('board', bd) + glyph('tr', lines) + glyph('video', play) + ring + '</svg>';
     }
     function tutorial() {
-      var steps = [[L('Drag to swap.'), L('Grab a panel by its header and drop it on another: they change places.')], [L('Show or hide.'), L('The eyes above the panels turn one off; the others grow to fill the space.')], [L('Chapters.'), L('The lecture is cut into short chapters: pick one and jump straight to that part.')], [L('Highlight and note.'), L('Select a passage of the transcript and press Highlight: it lands on the board with an arrow for your note.')], [L('It saves itself.'), L('Layout and notes stay on this device.')]];
+      var steps = [[L('Drag to swap.'), L('Grab a panel by its header and drop it on another: they change places.')], [L('Show or hide.'), L('The eyes above the panels turn one off; the others grow to fill the space.')], [L('Widen or narrow.'), L('Drag the green handle between two panels; double click to go back.')], [L('Enlarge a panel.'), L('The arrows open it large, with the others beside it; the lecture keeps playing. The X closes it.')], [L('Chapters.'), L('The lecture is cut into short chapters: pick one and jump straight to that part.')], [L('Highlight and note.'), L('Select a passage of the transcript and press Highlight: it lands on the board with an arrow for your note.')], [L('It saves itself.'), L('Layout and notes stay on this device.')]];
       E.modal({ kicker: L('Your study room'), title: L('Build it the way you like'), wide: true, art: '<div class="tut-art">' + tutArt() + '</div>',
         html: '<ul class="tut-list">' + steps.map(function (s, i) { return '<li><i>' + String(i + 1).padStart(2, '0') + '</i><span><b>' + esc(s[0]) + '</b> ' + esc(s[1]) + '</span></li>'; }).join('') + '</ul>',
         onClose: function () { ls.set('eok_room_tut', '1'); } });
     }
-    E.roomBoard = function () { serialise(); return { items: board.map(function (c) { return c.t === 'q' ? { q: c.q, n: c.n, sec: '' } : { f: c.x || '' }; }), free: '' }; };
+    E.roomBoard = function () { serialise(); return { items: board.map(function (c) { return c.t === 'q' ? { q: c.q, n: E.plainNote(c.n), sec: '' } : { f: E.plainNote(c.x) }; }), free: '' }; };
     E.roomTutorial = function () { if (!ls.get('eok_room_tut') && !narrow()) tutorial(); };
     E.roomPause = function () { try { video.pause(); } catch (e) {} };
   }

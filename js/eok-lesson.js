@@ -150,7 +150,7 @@
     p.disabled = cur <= 0; nx.disabled = cur >= items.length - 1 && !atEnd();
     $('b', p).textContent = cur > 0 ? title(items[cur - 1]) : ''; $('b', nx).textContent = cur < items.length - 1 ? title(items[cur + 1]) : atEnd() ? CO.next.title : L('You reached the end');
     $('small', nx).textContent = atEnd() ? L('Next lesson') : L('Next');
-    document.body.classList.toggle('eok-has-notes', !!(items[cur] && $('.notes-widget:not(.in-board)', items[cur]))); if (typeof placeLang === 'function') placeLang();
+    document.body.classList.toggle('eok-has-notes', !!(items[cur] && !$('.eok-sum', items[cur]) && $('.notes-widget:not(.in-board)', items[cur]))); if (typeof placeLang === 'function') placeLang();
   }
   function show(k) {
     if (k < 0 || k >= items.length) return;
@@ -161,6 +161,7 @@
     document.body.classList.remove('eok-notes'); nb.setAttribute('aria-expanded', 'false');
     paint(); window.scrollTo(0, 0);
     var room = it.querySelector('.eok-room'); document.body.classList.toggle('eok-room-on', !!room);
+    if (E.closeLarge) E.closeLarge(); var sum = it.querySelector('.eok-sum'); document.body.classList.toggle('eok-sum-on', !!sum); if (sum && E.sumTutorial) setTimeout(E.sumTutorial, 600);
     if (room) { if (E.roomTutorial) setTimeout(E.roomTutorial, 500); } else if (E.roomPause) E.roomPause();
   }
   function go(k) {
@@ -185,8 +186,8 @@
   }
   var dt = $('#dyn-title'); if (dt && window.MutationObserver) new MutationObserver(function () { names(); }).observe(dt, { childList: true, characterData: true, subtree: true });
   /* the concept board and the notepad are one place: what you underline, and what you write or dictate */
-  var wbd = $('#smart-whiteboard'), nwd = $('#riassuntone-notes-widget');
-  if (wbd && nwd) nwd.classList.add('in-board');
+  /* summary and board, side by side: see eok-stanza.js */
+  if (E.mountSummary) { E.mountSummary(); var sit = $('.eok-sum'); if (sit) sit.closest('.accordion-item').classList.add('eok-sum-item', 'eok-big-item'); }
   build();
   var start = (location.hash.match(/^#c(\d+)/) || [])[1];
   go(start ? Math.min(items.length, +start) - 1 : 0);
@@ -198,7 +199,7 @@
     var c = $('.accordion-content', it); if (!c) return;
     Array.prototype.forEach.call(c.children, function (k) { k.style.display = 'none'; k.setAttribute('aria-hidden', 'true'); });
     var h = document.createElement('div'); h.className = 'eok-room notranslate'; h.dataset.src = CO ? CO.key + '/lezione-' + CO.n + '-trascrizione.json' : 'esempio-2627/brain-transcript.json'; h.dataset.video = CO ? CO.key + '-' + CO.n : 'video/brain-'; if (CO) h.dataset.words = CO.key + '/lezione-' + CO.n + '-parole.json'; c.appendChild(h);
-    it.classList.add('eok-room-item'); E.mountRoom(h);
+    it.classList.add('eok-room-item', 'eok-big-item'); E.mountRoom(h);
     if (items[cur] === it) { document.body.classList.add('eok-room-on'); if (E.roomTutorial) setTimeout(E.roomTutorial, 700); }
   })();
   setTimeout(function () {
@@ -317,6 +318,7 @@
       else if (el.classList.contains('highlighted-text')) { var id = el.getAttribute('data-hl-id'); if (id && cur) secOf[id] = cur; }
       else if (cur) { var q = el.textContent.trim(); if (q.indexOf('?') >= 0) qs[cur].push(q); }
     });
+    if (E.sumBoard) return { items: E.sumBoard().map(function (c) { return c.t === 'q' ? { q: c.q, n: E.plainNote(c.n), sec: secOf[c.id] || '' } : { f: E.plainNote(c.x) }; }), free: '', qs: qs };
     var items = $$('#wb-body > .wb-row, #wb-body > .wb-fr').map(function (r) { if (r.classList.contains('wb-fr')) return { f: ($('textarea', r) || {}).value || '' }; return { q: ($('.wb-hl-text', r) || {}).textContent || '', n: (($('.wb-note-input', r) || {}).value || '').trim(), sec: secOf[r.dataset.hlId] || '' }; });
     var ta = $('#smart-whiteboard .notes-area'); return { items: items, free: ta ? ta.value : '', qs: qs };
   }
@@ -442,73 +444,6 @@
       } catch (x) { say('Dictation could not start in this browser.'); }
     });
   });
-
-  /* ---------- the concept board is also a notepad ----------
-     Underline a sentence and it lands on the board with an arrow for your note;
-     anywhere else on the board you simply write, as on a page of a notebook. */
-  (function () {
-    if (!wbd || !nwd) return;
-    var wrap = $('.wb-body-wrap', wbd), foot = $('.wb-footer', wbd), ta = $('.notes-area', nwd), tb = $('.notes-toolbar', nwd);
-    if (!wrap || !ta) return;
-    ta.classList.add('wb-free'); ta.placeholder = L('Write freely here, like on a notepad. Underline a sentence in the text below and it appears above, with an arrow for your note.');
-    wrap.appendChild(ta); $$('.mic-live, .mic-msg', nwd).forEach(function (x) { wrap.appendChild(x); });
-    var vu = $('#wb-vuota'); if (vu) vu.style.display = 'none';
-    if (tb && foot) { tb.classList.add('wb-tools'); foot.insertBefore(tb, foot.firstChild); }
-    nwd.style.display = 'none';
-    function grow() { ta.style.height = 'auto'; ta.style.height = Math.max(150, ta.scrollHeight) + 'px'; }
-    ta.addEventListener('input', grow); setTimeout(grow, 600);
-
-    /* one page, in the order you write: an underline, its note, a free note, the next underline...
-       What you write below the last underline stays there; the next underline comes after it. */
-    var body = $('#wb-body'); if (!body) return;
-    var KF = 'eok_free::' + ((location.search.match(/file=([^&]+)/) || [])[1] || 'lesson');
-    var fit = function (t) { t.style.height = 'auto'; t.style.height = t.scrollHeight + 'px'; };
-    function prevId(r) { var p = r.previousElementSibling; while (p && !p.classList.contains('wb-row')) p = p.previousElementSibling; return p ? p.dataset.hlId : ''; }
-    function saveF() { ls.set(KF, JSON.stringify($$('#wb-body > .wb-fr').map(function (r) { return { after: prevId(r), x: $('textarea', r).value }; }))); }
-    function frRow(text) {
-      var r = document.createElement('div'); r.className = 'wb-fr';
-      r.innerHTML = '<textarea rows="1" aria-label="' + esc(L('Your notes')) + '"></textarea><button type="button" class="wb-fr-x" aria-label="' + esc(L('Remove')) + '">&times;</button>';
-      var t = $('textarea', r); t.value = text;
-      t.addEventListener('input', function () { fit(t); saveF(); });
-      $('button', r).addEventListener('click', function () { r.remove(); saveF(); });
-      setTimeout(function () { fit(t); }, 0); return r;
-    }
-    var ready = false;
-    setTimeout(function () {
-      var saved = []; try { saved = JSON.parse(ls.get(KF) || '[]') || []; } catch (x) {}
-      var lastAt = {};
-      saved.forEach(function (it) {
-        var r = frRow(it.x || ''), anchor = it.after ? $('.wb-row[data-hl-id="' + it.after + '"]', body) : null;
-        var ref = lastAt[it.after] || anchor;
-        if (ref) ref.parentNode.insertBefore(r, ref.nextSibling); else if (it.after) body.appendChild(r); else body.insertBefore(r, body.firstChild && lastAt[''] ? lastAt[''].nextSibling : body.firstChild);
-        lastAt[it.after] = r;
-      });
-      ready = true;
-    }, 1500);
-    /* as on the video board: Enter at the end of a highlight's note opens a free line below it, outside the highlight */
-    body.addEventListener('keydown', function (e) {
-      var t = e.target; if (e.key !== 'Enter' || e.shiftKey || !t.classList || !t.classList.contains('wb-note-input')) return;
-      if (t.selectionStart !== t.value.length || t.selectionEnd !== t.value.length) return;
-      e.preventDefault();
-      var row = t.closest('.wb-row'), nx = row.nextElementSibling, r;
-      if (nx && nx.classList.contains('wb-fr') && !$('textarea', nx).value.trim()) r = nx; else { r = frRow(''); row.parentNode.insertBefore(r, row.nextSibling); saveF(); }
-      $('textarea', r).focus();
-    });
-    /* Backspace on an empty free line removes it and goes back up */
-    body.addEventListener('keydown', function (e) {
-      var t = e.target; if (e.key !== 'Backspace' || !t.closest || !t.closest('.wb-fr') || t.value) return;
-      e.preventDefault(); var r = t.closest('.wb-fr'), pv = r.previousElementSibling; r.remove(); saveF();
-      var f = pv && $('.wb-note-input, textarea', pv); if (f) { f.focus(); f.selectionStart = f.selectionEnd = f.value.length; }
-    });
-    new MutationObserver(function (list) {
-      if (!ready) return;
-      list.forEach(function (m) { m.addedNodes.forEach(function (n) {
-        if (n.nodeType !== 1 || !n.classList.contains('wb-row') || !ta.value.trim()) return;
-        body.insertBefore(frRow(ta.value.replace(/\s+$/, '')), n);
-        ta.value = ''; try { ta.dispatchEvent(new Event('input', { bubbles: true })); } catch (x) {} grow(); saveF();
-      }); });
-    }).observe(body, { childList: true });
-  })();
 
   /* ---------- Settings, next to the mind map: only how to read ----------
      "Easy reading" and "High contrast" are gone: the button opens the reading
