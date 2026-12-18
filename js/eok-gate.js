@@ -32,7 +32,7 @@
     return asked[id].then(function (t) { return new Response(t, { status: 200, headers: { 'Content-Type': 'application/json' } }); });
   }
   function plain(name) {
-    return real(dir + name + '.enc').then(function (r) {
+    return real(dir + name + '.enc', { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) return r;
       return Promise.all([K, r.arrayBuffer()]).then(function (a) { return open(a[0], a[1]); }).then(function (t) { return new Response(t, { status: 200, headers: { 'Content-Type': 'application/json' } }); },
         function (e) { try { localStorage.removeItem(SK); sessionStorage.removeItem(SK); } catch (x) {} location.reload(); throw e; });
