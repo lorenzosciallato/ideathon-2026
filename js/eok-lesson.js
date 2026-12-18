@@ -17,6 +17,8 @@
   /* the ERUA Open Knowledge logo always leads to the landing page */
   document.addEventListener('click', function (e) { var a = e.target.closest('.s-home'); if (!a) return; e.preventDefault(); try { sessionStorage.removeItem('eok_in'); sessionStorage.removeItem('eok_back'); sessionStorage.setItem('eok_settled', '1'); } catch (x) {} if (E.go) E.go('index.html'); else location.href = 'index.html'; });
   var UNI = { id: Q.u || 'unimc', name: Q.un || 'University of Macerata', prog: Q.p || 'Primary Education', code: Q.pc || 'LM-85bis', course: Q.c || 'General Pedagogy' };
+  var CO = E.course || null, SEEN = CO ? 'eok_seen_' + CO.key + '_' + CO.n : 'eok_seen_l1';
+  if (CO && !Q.c) UNI.course = CO.c.name;
   ['name', 'prog', 'course'].forEach(function (k) { var t = E.X && E.X(UNI[k]); if (t) UNI[k] = t; });   /* in the lesson's language */
   /* chapter names and lines, in the order of the chapters on screen */
   var TITLES = ['Objectives & Key Points', 'Video Lesson', 'The Summary', 'Straight to the Point', 'Take a Break', 'AI Assistant', 'Final Check'];
@@ -40,14 +42,15 @@
   if (mb && mc && !mc.classList.contains('open')) mb.click();
   document.body.classList.add('ums-master-open');
 
+  if (CO) document.body.classList.add('eok-co');
   var items = [], cur = -1, seen = {};
-  try { seen = JSON.parse(ls.get('eok_seen_l1') || '{}'); } catch (e) {}
+  try { seen = JSON.parse(ls.get(SEEN) || '{}'); } catch (e) {}
 
   /* ---------- side panel ---------- */
   var side = document.createElement('aside'); side.id = 'eok-side'; side.className = 'notranslate'; side.setAttribute('aria-label', 'Lesson');
   side.innerHTML =
     '<a class="s-back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>' + esc(L('All courses')) + '</a>' +
-    '<div class="s-head"><a class="s-home" href="index.html" aria-label="ERUA Open Knowledge · ' + esc(L('Home')) + '"><img class="s-logo" src="img/brand/eok-logo-h-dark.svg" alt=""></a><p class="s-course">' + esc(UNI.prog) + ' · ' + esc(UNI.code) + '<br>' + esc(UNI.name) + '</p><p class="s-ex">' + esc(L('Example lesson')) + '</p>' +
+    '<div class="s-head"><a class="s-home" href="index.html" aria-label="ERUA Open Knowledge · ' + esc(L('Home')) + '"><img class="s-logo" src="img/brand/eok-logo-h-dark.svg" alt=""></a><p class="s-course">' + esc(UNI.prog) + ' · ' + esc(UNI.code) + '<br>' + esc(UNI.name) + '</p><p class="s-ex">' + esc(CO ? CO.c.teacher : L('Example lesson')) + '</p>' +
     '<p class="s-cname">' + esc(UNI.course) + '</p><h1 class="s-title" id="eokTitle"></h1><p class="s-sub" id="eokSub"></p></div>' +
     '<div class="s-prog"><div class="bar"><i id="eokBar"></i></div><span id="eokCount"></span></div>' +
     '<ol class="s-list" id="eokList"></ol>' +
@@ -66,7 +69,7 @@
   function langMenu(btn, e) {
     var m = $('#eok-langs'); if (m) { m.remove(); if (m._btn === btn) return; }
     m = document.createElement('div'); m.id = 'eok-langs'; m.className = 'notranslate'; m.setAttribute('role', 'menu'); m._btn = btn;
-    m.innerHTML = '<p>' + esc(L('Lesson language')) + '</p>' + (E.LANGS || []).map(function (l) { return '<button type="button" role="menuitem" data-l="' + l[0] + '"' + (l[0] === E.lang ? ' aria-current="true"' : '') + '><b>' + l[0].toUpperCase() + '</b>' + esc(l[1]) + '</button>'; }).join('');
+    m.innerHTML = '<p>' + esc(L('Lesson language')) + '</p>' + (CO && CO.c.lang !== E.lang ? '<p class="l-note">' + esc(L('The study material of this lesson is in Italian.')) + '</p>' : '') + (E.LANGS || []).map(function (l) { return '<button type="button" role="menuitem" data-l="' + l[0] + '"' + (l[0] === E.lang ? ' aria-current="true"' : '') + '><b>' + l[0].toUpperCase() + '</b>' + esc(l[1]) + '</button>'; }).join('');
     document.body.appendChild(m);
     var r = btn.getBoundingClientRect();
     m.style.left = Math.max(12, Math.min(innerWidth - m.offsetWidth - 12, r.right - m.offsetWidth)) + 'px';
@@ -116,7 +119,10 @@
   var pn = document.createElement('nav'); pn.id = 'eok-pn'; pn.className = 'notranslate'; pn.setAttribute('aria-label', 'Chapters');
   pn.innerHTML = '<button type="button" class="p" data-d="-1"><i>' + ARROW + '</i><span><small>' + esc(L('Previous')) + '</small><b></b></span></button><button type="button" class="n" data-d="1"><span><small>' + esc(L('Next')) + '</small><b></b></span><i>' + ARROW + '</i></button>';
   var card = $('.content-card'); if (card) card.appendChild(pn);
-  pn.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b && !b.disabled) go(cur + (+b.dataset.d)); });
+  pn.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || b.disabled) return; if (b.dataset.d === '1' && atEnd()) { openNext(); return; } go(cur + (+b.dataset.d)); });
+  /* a real course goes on: after the last chapter comes the next lesson */
+  function atEnd() { return cur >= items.length - 1 && CO && CO.next; }
+  function openNext() { var u = E.lessonUrl(CO.key, CO.n + 1) + location.search.replace(/^\?/, '&').replace(/&file=[^&]*/, ''); if (E.go) E.go(u); else location.href = u; }
 
   /* ---------- chapters ---------- */
   function title(it) { var t = $('.ch-title', it); return t ? t.textContent.trim() : ''; }
@@ -141,14 +147,15 @@
     $('#eokBar').style.width = pct; $('#eokBar2').style.width = pct;
     $('#eokCount').textContent = L('{d} of {n} opened').replace('{d}', done).replace('{n}', n);
     var p = $('.p', pn), nx = $('.n', pn);
-    p.disabled = cur <= 0; nx.disabled = cur >= items.length - 1;
-    $('b', p).textContent = cur > 0 ? title(items[cur - 1]) : ''; $('b', nx).textContent = cur < items.length - 1 ? title(items[cur + 1]) : L('You reached the end');
+    p.disabled = cur <= 0; nx.disabled = cur >= items.length - 1 && !atEnd();
+    $('b', p).textContent = cur > 0 ? title(items[cur - 1]) : ''; $('b', nx).textContent = cur < items.length - 1 ? title(items[cur + 1]) : atEnd() ? CO.next.title : L('You reached the end');
+    $('small', nx).textContent = atEnd() ? L('Next lesson') : L('Next');
     document.body.classList.toggle('eok-has-notes', !!(items[cur] && $('.notes-widget:not(.in-board)', items[cur]))); if (typeof placeLang === 'function') placeLang();
   }
   function show(k) {
     if (k < 0 || k >= items.length) return;
     items.forEach(function (it, j) { it.classList.toggle('cur', j === k); });
-    cur = k; seen[k] = 1; ls.set('eok_seen_l1', JSON.stringify(seen));
+    cur = k; seen[k] = 1; ls.set(SEEN, JSON.stringify(seen));
     try { history.replaceState(null, '', location.pathname + location.search + '#c' + (k + 1)); } catch (e) {}
     var it = items[k]; it.classList.remove('enter'); void it.offsetWidth; it.classList.add('enter');
     document.body.classList.remove('eok-notes'); nb.setAttribute('aria-expanded', 'false');
@@ -168,6 +175,7 @@
     var t = $('#dyn-title'), s = $('#dyn-subtitle');
     var tt = t ? Array.prototype.map.call(t.childNodes, function (n) { return n.textContent; }).join(' ').replace(/\s+/g, ' ').trim() : '', ss = s ? s.textContent.trim() : '';
     if (ss === tt) ss = '';
+    if (CO && tt && !/^Caricamento|^Loading/i.test(tt)) { tt = CO.lesson.title; ss = CO.n + ' / ' + CO.c.lessons.length; }
     if (tt && !/^Caricamento|^Loading/i.test(tt)) { $('#eokTitle').textContent = tt; $('#eokTopT').textContent = tt; if (!names._r && E.pageReady) { names._r = 1; E.pageReady(); } }
     $('#eokSub').textContent = ss;
     $$('#eokList button').forEach(function (b, k) { var x = title(items[k]); if (x) $('span', b).textContent = x; });
@@ -187,7 +195,7 @@
     var it = $$('.master-content .accordion-item')[1]; if (!it || !E.mountRoom) return;
     var c = $('.accordion-content', it); if (!c) return;
     Array.prototype.forEach.call(c.children, function (k) { k.style.display = 'none'; k.setAttribute('aria-hidden', 'true'); });
-    var h = document.createElement('div'); h.className = 'eok-room notranslate'; h.dataset.src = 'esempio-2627/brain-transcript.json'; h.dataset.video = 'video/brain-'; c.appendChild(h);
+    var h = document.createElement('div'); h.className = 'eok-room notranslate'; h.dataset.src = CO ? CO.key + '/lezione-' + CO.n + '-trascrizione.json' : 'esempio-2627/brain-transcript.json'; h.dataset.video = CO ? CO.key + '-' + CO.n : 'video/brain-'; if (CO) h.dataset.words = CO.key + '/lezione-' + CO.n + '-parole.json'; c.appendChild(h);
     it.classList.add('eok-room-item'); E.mountRoom(h);
     if (items[cur] === it) { document.body.classList.add('eok-room-on'); if (E.roomTutorial) setTimeout(E.roomTutorial, 700); }
   })();
@@ -290,7 +298,7 @@
     return '<div class="ps"><div class="ps-top">' + (LOGO_SVG || '<b>ERUA Open Knowledge</b>') + '<div class="ps-k">' + esc(kick) + '<b>' + esc(sheetDate()) + '</b></div></div>' +
       '<h1>' + esc(t) + '</h1><div class="ps-meta">' + esc(UNI.course) + ' · ' + esc(UNI.prog) + ' · ' + esc(UNI.name) + '</div><div class="ps-bar"></div>' +
       (body || '<p class="ps-empty">' + esc(L('The board is empty. Underline a sentence or write a note, then open this sheet again.')) + '</p>') +
-      '<div class="ps-foot">' + (LOGO_SVG || '') + '<span>' + esc(L('Example lesson')) + ' · Paul Bloom, PSYC 110, Open Yale Courses · CC BY-NC-SA 3.0</span></div></div>';
+      '<div class="ps-foot">' + (LOGO_SVG || '') + '<span>' + (CO ? esc(CO.c.teacher + ' · ' + UNI.course) : esc(L('Example lesson')) + ' · Paul Bloom, PSYC 110, Open Yale Courses · CC BY-NC-SA 3.0') + '</span></div></div>';
   }
   function printSheet(kind, html) {
     var fr = document.createElement('iframe'); fr.setAttribute('aria-hidden', 'true'); fr.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
@@ -597,7 +605,7 @@
       el: ['ΝΕΥΡΩΝΑΣ', 'ΣΥΝΑΨΗ', 'ΔΥΙΣΜΟΣ', 'ΦΛΟΙΟΣ', 'ΑΞΟΝΑΣ', 'ΔΕΝΔΡΙΤΗΣ', 'ΝΟΥΣ', 'ΕΓΚΕΦΑΛΟΣ', 'ΜΥΕΛΙΝΗ', 'ΑΦΑΣΙΑ'] };
     function set() {
       try {
-        var w = KW[E.lang] || KW.en;
+        var w = CO ? CO.lesson.words : KW[E.lang] || KW.en;
         /* the engine keeps these lists in its own scope: they are reachable by name */
         wsBaseWords = w.slice(); wsCurrentWords = w.slice();
         if (typeof wsNewGame === 'function') wsNewGame();

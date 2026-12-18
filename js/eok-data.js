@@ -139,3 +139,10 @@ UNIS.forEach(function (u) {
     else f.p = [{ c: 'Example', n: name, l: 'Example lesson', courses: [EX(name)] }];
   });
 });
+
+/* the first real course: General Pedagogy, Primary Education, University of Macerata */
+(function () {
+  var E = window.EOK || {}, key = 'pedagogia-generale', c = E.COURSES && E.COURSES[key]; if (!c) return;
+  var dep = UNIS[0].units.filter(function (f) { return f.img === 'education'; })[0], pr = dep.p.filter(function (p) { return p.c === 'LM-85bis'; })[0];
+  pr.courses = [{ id: key, key: key, name: c.name, lang: 'Italian', teacher: c.teacher, lessons: c.lessons.map(function (l, i) { return { title: l.title, url: E.lessonUrl(key, i + 1) }; }) }];
+})();

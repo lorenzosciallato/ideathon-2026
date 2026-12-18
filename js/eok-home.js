@@ -158,6 +158,8 @@
         '<span class="fname" data-n="' + esc(f.n) + '" data-s="' + esc(f.s || '') + '">' + esc(f.n) + (f.s ? '<small>' + esc(f.s) + '</small>' : '') + '</span>' + cnt + '</button></li>';
     }).join('');
     u._list = list;
+    /* a university with a real course opens on the faculty that holds it */
+    if (chosen[u.id] == null) list.forEach(function (f, k) { if ((f.p || []).some(function (p) { return (p.courses || []).some(function (c) { return c.key; }); })) chosen[u.id] = k; });
     selectFaculty(chosen[u.id] || 0, false);
   }
 
@@ -344,7 +346,7 @@
       if (p.courses && p.courses.length) {
         html += '<h3>Open courses</h3>' + p.courses.map(function (co, j) {
           return '<button class="ccard" type="button" data-course="' + j + '"><span class="cic" aria-hidden="true">' + ICON.book + '</span>' +
-            '<span><span class="ct">' + esc(co.name) + '</span><span class="cm">' + plural(co.lessons.length, L('lesson'), L('lessons')) + ' · ' + esc(co.lang) + '</span></span>' + ICON.go + '</button>';
+            '<span><span class="ct">' + esc(co.name) + '</span><span class="cm">' + plural(co.lessons.length, L('lesson'), L('lessons')) + ' · ' + esc(L(co.lang)) + (co.teacher ? ' · ' + esc(co.teacher) : '') + '</span></span>' + ICON.go + '</button>';
         }).join('');
       } else html += emptyState('No courses in this programme yet.', 'When its lecturers publish a lecture, it appears here in every study format.');
     } else {
@@ -356,21 +358,21 @@
     paint(html, dir);
   }
   function renderCourseStep(dir) {
-    var c = sheetCtx, f = c.f, p = f.p[c.i], co = p.courses[c.course], v = visits();
-    var meta = '<span class="code2">' + esc(p.c) + '</span><span>' + plural(co.lessons.length, L('lesson'), L('lessons')) + '</span><span>' + esc(co.lang) + '</span>';
-    var n = co.lessons.filter(function (_, i) { return v['esempio-2627#' + (i + 1)]; }).length;
+    var c = sheetCtx, f = c.f, p = f.p[c.i], co = p.courses[c.course], v = visits(), key = co.key || 'esempio-2627';
+    var meta = '<span class="code2">' + esc(p.c) + '</span><span>' + plural(co.lessons.length, L('lesson'), L('lessons')) + '</span><span>' + esc(L(co.lang)) + '</span>' + (co.teacher ? '<span>' + esc(co.teacher) + '</span>' : '');
+    var n = co.lessons.filter(function (_, i) { return v[key + '#' + (i + 1)]; }).length;
     var html = sheetHero(f, current.name + ' · ' + p.n, co.name, meta, 2) + '<div class="sbody">' +
-      '<div class="prog-bar"><div class="bar"><i id="progBar"></i></div><span><b>' + n + '</b> of ' + co.lessons.length + ' opened</span></div><h3>Lessons</h3>' +
+      '<div class="prog-bar"><div class="bar"><i id="progBar"></i></div><span>' + esc(L('{d} of {n} opened').replace('{d}', n).replace('{n}', co.lessons.length)) + '</span></div><h3>Lessons</h3>' +
       co.lessons.map(function (l, i) {
-        var seen = !!v['esempio-2627#' + (i + 1)];
+        var seen = !!v[key + '#' + (i + 1)];
         return '<button class="lesson ' + (seen ? 'seen' : '') + '" type="button" data-lesson="' + i + '" style="animation-delay:' + (.06 + i * .05) + 's">' +
           '<span class="lesson-n" aria-hidden="true">' + (i + 1) + '</span><span><span class="lesson-t">' + esc(l.title) + '</span><span class="lesson-m">Lesson ' + (i + 1) + ' · ' + (seen ? 'Opened' : 'Not opened yet') + '</span></span>' + ICON.go + '</button>';
-      }).join('') + '<p class="ex-note"><b>Example lesson.</b> The same real lecture (Paul Bloom, Introduction to Psychology, Open Yale Courses, CC BY-NC-SA 3.0) stands in for every course of this demo.</p>' + formats() + '</div>';
+      }).join('') + (co.key ? '' : '<p class="ex-note"><b>Example lesson.</b> The same real lecture (Paul Bloom, Introduction to Psychology, Open Yale Courses, CC BY-NC-SA 3.0) stands in for every course of this demo.</p>') + formats(co.key) + '</div>';
     paint(html, dir);
     requestAnimationFrame(function () { var b = $('#progBar'); if (b) b.style.width = (n / co.lessons.length * 100) + '%'; });
   }
   function emptyState(b, s) { return '<div class="sempty"><img src="img/brand/double-r-light.svg" alt=""><b>' + esc(b) + '</b><span>' + esc(s) + '</span></div>'; }
-  function formats() { return '<div class="formats"><h3>Every lesson includes</h3><ul><li>Video lesson by chapters</li><li>Transcript</li><li>Summary by topic</li><li>Reading settings</li><li>Mind map</li><li>Flashcards</li><li>Final Check</li><li>Concept board</li><li>Nine languages</li></ul></div>'; }
+  function formats(one) { return '<div class="formats"><h3>Every lesson includes</h3><ul><li>Video lesson by chapters</li><li>Transcript</li><li>Summary by topic</li><li>Reading settings</li><li>Mind map</li><li>Flashcards</li><li>Final Check</li><li>Concept board</li>' + (one ? '' : '<li>Nine languages</li>') + '</ul></div>'; }
   function paint(html, dir) {
     var sc = $('#sheetScroll');
     sc.innerHTML = '<div class="sstep' + (dir === 'back' ? ' back' : '') + '">' + html + '</div>';
@@ -399,11 +401,11 @@
     if (c) { sheetCtx.course = +c.dataset.course; renderCourseStep(); return; }
     var l = e.target.closest('[data-lesson]');
     if (l) {
-      var i = +l.dataset.lesson, d = new Date();
+      var i = +l.dataset.lesson, d = new Date(), co = sheetCtx.f.p[sheetCtx.i].courses[sheetCtx.course];
       var iso = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-      var v = visits(); v['esempio-2627#' + (i + 1)] = iso; ls.set('ums_visits', JSON.stringify(v));
+      var v = visits(); v[(co.key || 'esempio-2627') + '#' + (i + 1)] = iso; ls.set('ums_visits', JSON.stringify(v));
       try { sessionStorage.setItem('eok_in', '1'); sessionStorage.setItem('eok_back', current ? current.id : ''); } catch (e2) {}
-      var pp = sheetCtx.f.p[sheetCtx.i], co = pp.courses[sheetCtx.course];
+      var pp = sheetCtx.f.p[sheetCtx.i];
       var url = co.lessons[i].url.replace('brain.en.json', 'brain.' + (EOK.lang || 'en') + '.json') + '&lang=' + (EOK.lang || 'en') + '&u=' + encodeURIComponent(current.id) + '&un=' + encodeURIComponent(current.name_en || current.name) + '&p=' + encodeURIComponent(pp.n_en || pp.n) + '&pc=' + encodeURIComponent(pp.c) + '&c=' + encodeURIComponent(co.name_en || co.name);
       EOK.go(url);
     }

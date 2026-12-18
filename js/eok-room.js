@@ -44,11 +44,12 @@
 
   function build() {
     if (!host || host._room) return; host._room = 1;
+    var CO = E.course || null, BASE = CO ? CO.c.lang : 'en';   /* a real course, or the example lesson */
     var SRC = host.dataset.src || 'esempio-2627/brain-transcript.json', VID = host.dataset.video || 'video/brain-', END = +(host.dataset.end || 3198);
     var TR = null, CH = [], cur = 0, kc = -1, kp = -1, manual = 0, auto = 0;
     var KEY = 'eok_room_' + VID.replace(/\W/g, '');
     var board = []; try { board = JSON.parse(ls.get(KEY + '_board') || '[]') || []; } catch (e) {}
-    var LG = (E.lang && E.lang !== 'en') ? E.lang : '', ORIG = ls.get('eok_tr_orig') === '1', TREN = null, TRL = null, WTEN = null;
+    var LG = (!CO && E.lang && E.lang !== 'en') ? E.lang : '', ORIG = ls.get('eok_tr_orig') === '1', TREN = null, TRL = null, WTEN = null;
     var hlKey = function () { return KEY + '_hl' + (LG && !ORIG && TRL ? '_' + LG : ''); };
     var marks = {};
     var WT = null;   /* when each word is spoken, per chapter, measured on the audio */
@@ -63,10 +64,10 @@
       '<div class="rm-bar">' +
         '<div class="rm-dock" role="group" aria-label="' + esc(L('Panels')) + '"></div>' +
         '<div class="rm-acts"><button type="button" class="rm-dub" data-a="dub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span>' + esc(L('Dub')) + '</span><select aria-label="' + esc(L('Dubbing language')) + '">' +
-          [['en', 'English · original'], ['it', 'Italiano'], ['fr', 'Français'], ['es', 'Español'], ['de', 'Deutsch'], ['pl', 'Polski'], ['lt', 'Lietuvių'], ['bg', 'Български'], ['el', 'Ελληνικά']].map(function (l) { return '<option value="' + l[0] + '">' + l[1] + '</option>'; }).join('') + '</select></button>' +
+          (CO ? [['it', 'Italiano · originale'], ['en', 'English']] : [['en', 'English · original'], ['it', 'Italiano']]).concat([['fr', 'Français'], ['es', 'Español'], ['de', 'Deutsch'], ['pl', 'Polski'], ['lt', 'Lietuvių'], ['bg', 'Български'], ['el', 'Ελληνικά']]).map(function (l) { return '<option value="' + l[0] + '">' + l[1] + '</option>'; }).join('') + '</select></button>' +
         '<button type="button" class="rm-ghost" data-a="tidy">' + esc(L('Tidy up')) + '</button><button type="button" class="rm-help" data-a="help" aria-label="' + esc(L('How the room works')) + '">?</button></div>' +
       '</div>' +
-      '<nav class="rm-chapters" aria-label="' + esc(L('Chapters')) + '"><div class="rc-head"><b>' + esc(L('Chapters')) + '</b><span class="rc-now"></span></div><div class="rc-line" aria-hidden="true"></div><ol class="rm-chaps"></ol></nav>' +
+      '<nav class="rm-chapters" aria-label="' + esc(L('Chapters')) + '"><div class="rc-head"><b>' + esc(L('Chapters')) + '</b><span class="rc-now"></span>' + (CO ? '<span class="rc-arr"><button type="button" data-go="-1" aria-label="' + esc(L('Previous')) + '"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" data-go="1" aria-label="' + esc(L('Next')) + '"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></span>' : '') + '</div><div class="rc-line" aria-hidden="true"></div><ol class="rm-chaps"></ol></nav>' +
       '<div class="rm-desk" data-slots="3">' +
         '<section class="pann" data-pann="video"><div class="pann-h">' + GRIP + '<b>' + esc(NAMES.video) + '</b><span class="pann-sub" data-chn></span></div>' +
           '<div class="pann-b rm-vbody"><div class="rm-player" tabindex="-1"><video preload="metadata" playsinline controlslist="nodownload"></video>' +
@@ -88,13 +89,15 @@
       '<div class="rm-src"></div>' +
       '<div class="rm-float" role="toolbar"><button type="button" data-a="hl">' + esc(L('Highlight')) + '</button><button type="button" data-a="unhl" class="sec">' + esc(L('Remove')) + '</button></div>';
 
-    var desk = $('.rm-desk', host), video = $('video', host), trBox = $('.rm-tr', host), sheet = $('.rm-sheet', host), chaps = $('.rm-chaps', host), flt = $('.rm-float', host);
+    if (CO) { var vf = $('video', host), pv = E.panoptoVideo(CO.c.server); vf.parentNode.replaceChild(pv, vf); }
+    var desk = $('.rm-desk', host), video = CO ? pv : $('video', host), trBox = $('.rm-tr', host), sheet = $('.rm-sheet', host), chaps = $('.rm-chaps', host), flt = $('.rm-float', host);
 
     /* --- transcript: every word knows when it is spoken --- */
     /* the player's own controls: they work the same inside the page, in full screen and on a phone */
     (function () {
       var pl = $('.rm-player', host), vc = $('.vc', pl), q = function (k) { return $('[data-v="' + k + '"]', vc); };
       var fmt = function (t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); };
+      if (CO) video.classList.add('pv');
       var seeking = false, hideT = 0;
       function sync() { pl.classList.toggle('playing', !video.paused); q('play').setAttribute('aria-label', L(video.paused ? 'Play' : 'Pause')); }
       function time() { q('time').textContent = fmt(video.currentTime); q('dur').textContent = fmt(video.duration); if (!seeking && video.duration) q('seek').value = Math.round(video.currentTime / video.duration * 1000); q('seek').style.setProperty('--p', (q('seek').value / 10) + '%'); }
@@ -130,7 +133,7 @@
       pl.addEventListener('pointermove', wake); pl.addEventListener('pointerdown', wake); vc.addEventListener('focusin', wake);
       sync(); time(); vol(); wake();
     })();
-    var WRE_EN = /[A-Za-z][A-Za-z'\-]*|\d+/g, WRE_U = /[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu, WRE = WRE_EN;
+    var WRE_EN = /[A-Za-z][A-Za-z'\-]*|\d+/g, WRE_U = /[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu, WRE = CO ? WRE_U : WRE_EN;
     function nWords(text, re) { re.lastIndex = 0; var n = 0; while (re.exec(text)) n++; return n; }
     function words(text, ci, start) {   /* wraps each word in a span numbered within its chapter */
       var out = '', last = 0, k = start, m; WRE.lastIndex = 0;
@@ -154,10 +157,10 @@
     }
     function show() {
       var useL = !!(LG && TRL && !ORIG), d = useL ? TRL : TREN;
-      WRE = useL ? WRE_U : WRE_EN; WT = useL ? timesFor(TRL) : WTEN;
+      WRE = useL || CO ? WRE_U : WRE_EN; WT = useL ? timesFor(TRL) : WTEN;
       try { marks = JSON.parse(ls.get(hlKey()) || '{}') || {}; } catch (e) { marks = {}; }
-      CH = d.cap.map(function (c, i) { return { t: c.t, s: TREN.cap[i].s, e: i + 1 < TREN.cap.length ? TREN.cap[i + 1].s : END, par: c.par }; });
-      trBox.setAttribute('lang', useL ? LG : 'en'); trBox.classList.toggle('notranslate', true);
+      CH = d.cap.map(function (c, i) { return { t: c.t, v: c.v, o: c.o, s: TREN.cap[i].s, e: i + 1 < TREN.cap.length ? TREN.cap[i + 1].s : END, par: c.par }; });
+      trBox.setAttribute('lang', useL ? LG : BASE); trBox.classList.toggle('notranslate', true);
       trBox.innerHTML = CH.map(function (c, ci) {
         var k = 0;
         return '<button type="button" class="tr-cap" data-ci="' + ci + '"><span>' + String(ci + 1).padStart(2, '0') + ' · ' + mmss(c.s) + '</span><b>' + esc(c.t) + '</b></button>' +
@@ -174,9 +177,9 @@
       fetch(host.dataset.words || 'esempio-2627/brain-words.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
       LG ? fetch(SRC.replace(/\.json$/, '.' + LG + '.json')).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null)
     ]).then(function (res) {
-      var d = res[0]; WTEN = res[1]; TREN = d; TR = d;
+      var d = res[0]; WTEN = res[1]; if (d.fine) END = d.fine; TREN = d; TR = d;
       TRL = res[2] && res[2].cap && res[2].cap.length === d.cap.length && res[2].cap.every(function (c, i) { return c.par.length === d.cap[i].par.length; }) ? res[2] : null;
-      $('.rm-src', host).innerHTML = '<span class="rs-tag">' + esc(L('Example lesson')) + '</span><span class="rs-t">' + esc(L('Paul Bloom, Introduction to Psychology (PSYC 110), lecture 2.')) + ' ' + esc(d.fonte) + '.</span>';
+      $('.rm-src', host).innerHTML = CO ? '<span class="rs-tag">Panopto</span><span class="rs-t">' + esc(L('Recording on the university\'s Panopto. Automatic transcript.')) + '</span>' : '<span class="rs-tag">' + esc(L('Example lesson')) + '</span><span class="rs-t">' + esc(L('Paul Bloom, Introduction to Psychology (PSYC 110), lecture 2.')) + ' ' + esc(d.fonte) + '.</span>';
       show();
       chaps.innerHTML = CH.map(function (c, ci) {
         return '<li style="--w:' + (c.e - c.s) + '"><button type="button" data-ci="' + ci + '"><span class="cn">' + String(ci + 1).padStart(2, '0') + '</span><b class="ct">' + esc(c.t) + '</b><small>' + mmss(c.e - c.s) + '</small><i class="cbar"><i style="width:' + Math.round((watched[ci] || 0) * 100) + '%"></i></i><i class="cplay" aria-hidden="true"></i></button></li>';
@@ -189,7 +192,8 @@
     /* --- chapters: one file each; the strip, the line and the transcript follow the one playing --- */
     function load(ci, play, at) {
       cur = ci; ls.set(KEY + '_ch', ci);
-      video.src = VID + (ci + 1) + '.mp4'; video.poster = VID + (ci + 1) + '.jpg';
+      if (CO) { host.classList.toggle('rm-audio', !!TR.audio); video.clip({ v: CH[ci].v, o: CH[ci].o, d: CH[ci].e - CH[ci].s }, cover(ci)); }
+      else { video.src = VID + (ci + 1) + '.mp4'; video.poster = VID + (ci + 1) + '.jpg'; }
       if (at) video.addEventListener('loadedmetadata', function f() { video.removeEventListener('loadedmetadata', f); try { video.currentTime = Math.max(0, at - .15); } catch (e) {} }, { once: true });
       if (play) { var pr = video.play(); if (pr && pr.catch) pr.catch(function () {}); }
       $('[data-chn]', host).textContent = L('Chapter') + ' ' + (ci + 1) + ' / ' + CH.length + ' · ' + CH[ci].t;
@@ -199,7 +203,14 @@
       var li = $$('button', chaps)[ci]; if (li && chaps.scrollWidth > chaps.clientWidth) li.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
       manual = 0; curW = null; karaoke(true);
     }
+    /* a real course opens on an ERUA cover: the recording is fetched only when the reader presses play */
+    function cover(ci) {
+      return '<span class="pv-art" style="background-image:' + (E.artUrl ? E.artUrl(CO.key + CO.n, 'navy', 5, 3).replace(/"/g, "'") : 'none') + '"></span>' +
+        '<span class="pv-t">' + (TR.audio ? '<small>' + esc(L('Audio recording')) + '</small>' : '') + '<b>' + esc(CH[ci].t) + '</b></span>' +
+        '<span class="pv-wave" aria-hidden="true">' + new Array(25).join('<i></i>') + '</span><span class="pv-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>';
+    }
     $('.rc-line', host).addEventListener('click', function (e) { var sp = e.target.closest('[data-ci]'); if (sp) load(+sp.dataset.ci, true); });
+    if (CO) $('.rc-arr', host).addEventListener('click', function (e) { var b = e.target.closest('[data-go]'); if (b) chaps.scrollBy({ left: +b.dataset.go * chaps.clientWidth * .8, behavior: 'smooth' }); });
     chaps.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) load(+b.dataset.ci, true); });
     video.addEventListener('ended', function () { watched[cur] = 1; ls.set(KEY + '_w', JSON.stringify(watched)); paintW(); if (cur < CH.length - 1) load(cur + 1, true); });
     var lastSave = 0;
@@ -383,11 +394,11 @@
     render();
 
     /* --- panels: swap by dragging the header, hide with the eyes --- */
-    var ALL = ['tr', 'video', 'board'], AREAS = { 3: ['a', 'b', 'c'], 2: ['a', 'b'], 1: ['a'] };
+    var ALL = CO ? ['video', 'tr', 'board'] : ['tr', 'video', 'board'], LAY = CO ? 'eok_room_layout_co' : 'eok_room_layout2', AREAS = { 3: ['a', 'b', 'c'], 2: ['a', 'b'], 1: ['a'] };
     var SCR = { order: ALL.slice(), off: [] };
-    try { var sv = JSON.parse(ls.get('eok_room_layout2') || 'null'); if (sv && sv.order && sv.order.length === 3) SCR = { order: sv.order, off: (sv.off || []).filter(function (x) { return ALL.indexOf(x) >= 0; }) }; } catch (e) {}
+    try { var sv = JSON.parse(ls.get(LAY) || 'null'); if (sv && sv.order && sv.order.length === 3) SCR = { order: sv.order, off: (sv.off || []).filter(function (x) { return ALL.indexOf(x) >= 0; }) }; } catch (e) {}
     if (SCR.off.length >= 3) SCR.off = [];
-    function save() { ls.set('eok_room_layout2', JSON.stringify(SCR)); }
+    function save() { ls.set(LAY, JSON.stringify(SCR)); }
     function snap() { var f = {}; $$('.pann', desk).forEach(function (p) { if (!p.classList.contains('off')) f[p.dataset.pann] = p.getBoundingClientRect(); }); return f; }
     function apply(anim) {
       var vis = SCR.order.filter(function (id) { return SCR.off.indexOf(id) < 0; }), before = anim ? snap() : null;
@@ -434,11 +445,11 @@
       if (a === 'copy') { serialise(); var t = board.map(function (c) { return c.t === 'q' ? '“' + c.q + '”' + (c.n ? '\n→ ' + c.n : '') : c.x; }).join('\n\n'); try { navigator.clipboard.writeText(t).then(function () { b.textContent = L('Copied'); setTimeout(function () { b.textContent = L('Copy'); }, 1600); }, function () {}); } catch (x) {} }
     });
     var dubSel = $('.rm-dub select', host);
-    dubSel.addEventListener('change', function () { var v = dubSel.value, name = dubSel.options[dubSel.selectedIndex].text; if (v !== 'en') { dubOpen(name); dubSel.value = 'en'; } });
+    dubSel.addEventListener('change', function () { var v = dubSel.value, name = dubSel.options[dubSel.selectedIndex].text; if (v !== BASE) { dubOpen(name); dubSel.value = BASE; } });
     $('.rm-dub', host).addEventListener('click', function (e) { if (e.target.tagName !== 'SELECT' && e.target.tagName !== 'OPTION') dubOpen(null); });
     function dubOpen(name) {
       E.modal({ kicker: L('Dubbing · coming in the full version'), title: name ? L('This lecture in') + ' ' + name : L('Every lecture, in every language of the alliance'), art: E.waveArt(name || 'IT · FR · ES · DE · PL · LT · BG · EL'),
-        html: '<p>' + esc(L('The goal of the full version is dubbing: you hear the lecture in your language, read by one standard voice, the same for every language, at the pace of the original, so the transcript and the chapters still match.')) + '</p><p>' + esc(L('In this demo you hear the original English. The lesson texts are already translated into the nine languages of the alliance.')) + '</p>' });
+        html: '<p>' + esc(L('The goal of the full version is dubbing: you hear the lecture in your language, read by one standard voice, the same for every language, at the pace of the original, so the transcript and the chapters still match.')) + '</p><p>' + esc(CO ? L('In this demo you hear the original Italian.') : L('In this demo you hear the original English. The lesson texts are already translated into the nine languages of the alliance.')) + '</p>' });
     }
 
     /* --- the tutorial, in ERUA colours --- */
